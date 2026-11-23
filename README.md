@@ -2,7 +2,12 @@
 
 **A leakage-aware, statistically controlled benchmark on RiceLeafDiseaseBD**
 
-Sheikh Hossain Bin Bakhtiar, Sheikh Hasan Bin Bakhtiar, Humaira Habib Usha
+Sheikh Hossain Bin Bakhtiar ([@sheikhhossainn](https://github.com/sheikhhossainn)),
+Sheikh Hasan Bin Bakhtiar, Humaira Habib Usha
+
+GitHub contributors: [@sheikhhossainn](https://github.com/sheikhhossainn) ·
+[@Humaira022](https://github.com/Humaira022) · [@mahihasan909-gif](https://github.com/mahihasan909-gif)
+
 Department of Computer Science and Engineering, East West University, Dhaka, Bangladesh
 
 Manuscript (draft, target journal *Smart Agricultural Technology*): [`paper/main.pdf`](paper/main.pdf) · LaTeX source: [`paper/main.tex`](paper/main.tex)
@@ -67,7 +72,7 @@ Our Kaggle kernels read the dataset from `shahiismyname/riceleafdiseasebd-datase
 
 ## What we did
 
-### 1. Audited the data (notebooks 01, 07, 10)
+### 1. Audited the data (notebooks [01](kaggle/01_audit_folds/audit_folds.ipynb), [07](kaggle/07_eda/eda.ipynb), [10](kaggle/10_preprocessing/preprocessing.ipynb))
 
 - **Burst groups.** Two same-class images are linked if their 64-bit perceptual hashes differ in at most
   8 bits, **or** they are consecutive shots less than or equal to 10 s apart. Connected components give
@@ -197,7 +202,7 @@ in-domain seed spread, so single-run shift results are provisional.
 - **Box-guided training** (classification loss plus a heatmap loss against box masks) raises the Grad-CAM
   pointing-game score from 0.363 to 0.400, but macro-F1 changes by -0.007 and the effect on device shift is
   inconclusive across seeds.
-- **Grad-CAM** (notebook 09): attention energy inside lesion boxes is 0.170 against 0.070 expected by chance for
+- **Grad-CAM** (notebook [09](kaggle/09_xai/xai.ipynb)): attention energy inside lesion boxes is 0.170 against 0.070 expected by chance for
   ConvNeXtV2-T. Blanking the five most-attended cells lowers the predicted-class probability by 0.35, versus 0.03
   for five random cells. On wrong predictions, ConvNeXtV2-T and EfficientNet-B0 put more attention on the image
   border (+0.07 and +0.06); Swin-T does not.
@@ -224,34 +229,34 @@ Each folder under `kaggle/` is one Kaggle kernel (`shahiismyname/rld-NN-...`). I
 Kaggle, the `.py` source it was generated from, `kernel-metadata.json` (which lists the dataset and upstream
 kernels it consumes), and an `output/` folder pulled back from Kaggle.
 
-| # | Folder | What it does |
+| # | Notebook | What it does |
 |---|---|---|
-| 01 | `01_audit_folds` | Perceptual-hash and capture-time **burst groups**, frozen P0/P1/P2/P3 splits (`folds.csv`), cross-class duplicate pairs, audit figures |
-| 02 | `02_baseline_convnext` | Early single-fold pilot. **Superseded** by 11 to 14 |
-| 03 | `03_cv_resolution` | ConvNeXtV2-T grouped 5-fold at 224 and 384 px (512 px on fold 0), reading 1024 px originals |
-| 04 | `04_lesion_bench` | Earlier pipeline: **oracle lesion-crop** model and first backbone benchmark |
-| 05 | `05_detector_pipeline` | Earlier pipeline: **YOLO11n detector** then crop classifier (the realistic version of 04) |
-| 06 | `06_box_supervised` | Earlier pipeline: box-supervised heatmap model, heatmap-guided crops, low-confidence detector rescue |
-| 07 | `07_eda` | Exploratory analysis: inventory, class balance, duplicates, confounds, shortcut baselines |
-| 08 | `08_stats` | Final **statistical comparison** of the seven models: group bootstrap, Holm, calibration, error analysis, fusion |
-| 09 | `09_xai` | **Grad-CAM** alignment, faithfulness (deletion) and the leakage test. `xai_followup.*` is a local-only CPU follow-up (placebo, border use, Holm) |
-| 10 | `10_preprocessing` | Box class-ID fix, one-time resize cache, final grouped folds, normalisation statistics |
-| 11 | `11_models` | **Seven-backbone benchmark** on P1, one shared recipe |
-| 12 | `12_ablation` | One-factor-at-a-time ablation: random split, no augmentation, 128 px, 320 px |
-| 13 | `13_robustness` | **Label noise** (re-score, retrain, confident learning) and **three-seed** robustness |
-| 14 | `14_domain_shift` | **Temporal, device and external-dataset** shift with paired and size-matched controls |
-| 15 | `15_box_guided` | **Box-guided training** vs an identical control, pointing game, shift transfer |
+| 01 | [`audit_folds.ipynb`](kaggle/01_audit_folds/audit_folds.ipynb) · [`.py`](kaggle/01_audit_folds/audit_folds.py) · [outputs](kaggle/01_audit_folds/output) | Perceptual-hash and capture-time **burst groups**, frozen P0/P1/P2/P3 splits (`folds.csv`), cross-class duplicate pairs, audit figures |
+| 02 | [`baseline.ipynb`](kaggle/02_baseline_convnext/baseline.ipynb) · [`.py`](kaggle/02_baseline_convnext/baseline.py) · [outputs](kaggle/02_baseline_convnext/output) | Early single-fold pilot. **Superseded** by 11 to 14 |
+| 03 | [`cv_resolution.ipynb`](kaggle/03_cv_resolution/cv_resolution.ipynb) · [`.py`](kaggle/03_cv_resolution/cv_resolution.py) · [outputs](kaggle/03_cv_resolution/output) | ConvNeXtV2-T grouped 5-fold at 224 and 384 px (512 px on fold 0), reading 1024 px originals |
+| 04 | [`lesion_bench.ipynb`](kaggle/04_lesion_bench/lesion_bench.ipynb) · [outputs](kaggle/04_lesion_bench/output) | Earlier pipeline: **oracle lesion-crop** model and first backbone benchmark |
+| 05 | [`detector_pipeline.ipynb`](kaggle/05_detector_pipeline/detector_pipeline.ipynb) · [outputs](kaggle/05_detector_pipeline/output) | Earlier pipeline: **YOLO11n detector** then crop classifier (the realistic version of 04) |
+| 06 | [`box_supervised.ipynb`](kaggle/06_box_supervised/box_supervised.ipynb) · [outputs](kaggle/06_box_supervised/output) | Earlier pipeline: box-supervised heatmap model, heatmap-guided crops, low-confidence detector rescue |
+| 07 | [`eda.ipynb`](kaggle/07_eda/eda.ipynb) · [`.py`](kaggle/07_eda/eda.py) · [outputs](kaggle/07_eda/output) | Exploratory analysis: inventory, class balance, duplicates, confounds, shortcut baselines |
+| 08 | [`stats.ipynb`](kaggle/08_stats/stats.ipynb) · [`.py`](kaggle/08_stats/stats.py) · [outputs](kaggle/08_stats/output) | Final **statistical comparison** of the seven models: group bootstrap, Holm, calibration, error analysis, fusion |
+| 09 | [`xai.ipynb`](kaggle/09_xai/xai.ipynb) · [`.py`](kaggle/09_xai/xai.py) · [outputs](kaggle/09_xai/output) | **Grad-CAM** alignment, faithfulness (deletion) and the leakage test. [`xai_followup.ipynb`](kaggle/09_xai/xai_followup.ipynb) is a local-only CPU follow-up (placebo, border use, Holm) |
+| 10 | [`preprocessing.ipynb`](kaggle/10_preprocessing/preprocessing.ipynb) · [`.py`](kaggle/10_preprocessing/preprocessing.py) · [outputs](kaggle/10_preprocessing/output) | Box class-ID fix, one-time resize cache, final grouped folds, normalisation statistics |
+| 11 | [`models.ipynb`](kaggle/11_models/models.ipynb) · [`.py`](kaggle/11_models/models.py) · [outputs](kaggle/11_models/output) | **Seven-backbone benchmark** on P1, one shared recipe |
+| 12 | [`ablation.ipynb`](kaggle/12_ablation/ablation.ipynb) · [`.py`](kaggle/12_ablation/ablation.py) · [outputs](kaggle/12_ablation/output) | One-factor-at-a-time ablation: random split, no augmentation, 128 px, 320 px |
+| 13 | [`robustness.ipynb`](kaggle/13_robustness/robustness.ipynb) · [`.py`](kaggle/13_robustness/robustness.py) · [outputs](kaggle/13_robustness/output) | **Label noise** (re-score, retrain, confident learning) and **three-seed** robustness |
+| 14 | [`domain_shift.ipynb`](kaggle/14_domain_shift/domain_shift.ipynb) · [`.py`](kaggle/14_domain_shift/domain_shift.py) · [outputs](kaggle/14_domain_shift/output) | **Temporal, device and external-dataset** shift with paired and size-matched controls |
+| 15 | [`box_guided.ipynb`](kaggle/15_box_guided/box_guided.ipynb) · [`.py`](kaggle/15_box_guided/box_guided.py) · [outputs](kaggle/15_box_guided/output) | **Box-guided training** vs an identical control, pointing game, shift transfer |
 
 Other folders:
 
-- `kaggle/analysis/` : local CPU scripts. `audit_checks.py` builds the group-sensitivity table,
+- [`kaggle/analysis/`](kaggle/analysis) : local CPU scripts. `audit_checks.py` builds the group-sensitivity table,
   `analyse_cv.py` analyses the earlier pipeline's out-of-fold predictions (fusion, ensembles, confident
   learning), and `make_paper_data.py` / `make_paper_figures.py` export the numbers and figures used in the paper.
-- `kaggle/src/` : worker scripts for kernels 05 and 06. Training runs in a separate process per GPU, because
+- [`kaggle/src/`](kaggle/src) : worker scripts for kernels [05](kaggle/src/rld05_worker.py) and [06](kaggle/src/rld06_worker.py). Training runs in a separate process per GPU, because
   forking from Jupyter deadlocked the data loader.
-- `kaggle/tools/py2nb.py` : converts the `.py` sources into `.ipynb` kernels.
-- `paper/` : manuscript source (`main.tex`, `refs.bib`), figures and the data behind them.
-- `Research_Plan.md`, `Related_Work_Matrix.md` : planning notes and the related-work comparison.
+- [`kaggle/tools/py2nb.py`](kaggle/tools/py2nb.py) : converts the `.py` sources into `.ipynb` kernels.
+- [`paper/`](paper) : manuscript source (`main.tex`, `refs.bib`), figures and the data behind them.
+- [`Research_Plan.md`](Research_Plan.md), [`Related_Work_Matrix.md`](Related_Work_Matrix.md) : planning notes and the related-work comparison.
 
 Notebooks 04 to 06 come from an **earlier pipeline** that reads the 1024 px originals, so the lesion-crop,
 detector and heatmap comparisons use that pipeline's own global baseline and are not comparable to the
@@ -301,6 +306,8 @@ released artefacts.
 
 - **Dataset:** RiceLeafDiseaseBD v2, CC BY 4.0, <https://doi.org/10.17632/86s4jzj2m4.2>. Please cite the dataset
   authors if you use it.
+- **Authors and contributors:** [@sheikhhossainn](https://github.com/sheikhhossainn),
+  [@Humaira022](https://github.com/Humaira022), [@mahihasan909-gif](https://github.com/mahihasan909-gif).
 - **Compute:** Kaggle Notebooks (Tesla T4).
 - **Code and derived data in this repository:** groups, folds, notebooks and figure data from this study.
   A licence has not been chosen yet.

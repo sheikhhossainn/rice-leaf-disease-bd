@@ -261,35 +261,35 @@ Row 4: the auxiliary lesion heatmap. Some v2 boxes sit on background vegetation,
 ## Repository map: the 15 notebooks
 
 Each folder under `kaggle/` is one Kaggle kernel (`shahiismyname/rld-NN-...`). It holds the `.ipynb` that ran on
-Kaggle, the `.py` source it was generated from, `kernel-metadata.json` (which lists the dataset and upstream
+Kaggle, `kernel-metadata.json` (which lists the dataset and upstream
 kernels it consumes), and an `output/` folder pulled back from Kaggle.
 
 | # | Notebook | What it does |
 |---|---|---|
-| 01 | [`audit_folds.ipynb`](kaggle/01_audit_folds/audit_folds.ipynb) · [`.py`](kaggle/01_audit_folds/audit_folds.py) · [outputs](kaggle/01_audit_folds/output) | Perceptual-hash and capture-time **burst groups**, frozen P0/P1/P2/P3 splits (`folds.csv`), cross-class duplicate pairs, audit figures |
-| 02 | [`baseline.ipynb`](kaggle/02_baseline_convnext/baseline.ipynb) · [`.py`](kaggle/02_baseline_convnext/baseline.py) · [outputs](kaggle/02_baseline_convnext/output) | Early single-fold pilot. **Superseded** by 11 to 14 |
-| 03 | [`cv_resolution.ipynb`](kaggle/03_cv_resolution/cv_resolution.ipynb) · [`.py`](kaggle/03_cv_resolution/cv_resolution.py) · [outputs](kaggle/03_cv_resolution/output) | ConvNeXtV2-T grouped 5-fold at 224 and 384 px (512 px on fold 0), reading 1024 px originals |
+| 01 | [`audit_folds.ipynb`](kaggle/01_audit_folds/audit_folds.ipynb) · [outputs](kaggle/01_audit_folds/output) | Perceptual-hash and capture-time **burst groups**, frozen P0/P1/P2/P3 splits (`folds.csv`), cross-class duplicate pairs, audit figures |
+| 02 | [`baseline.ipynb`](kaggle/02_baseline_convnext/baseline.ipynb) · [outputs](kaggle/02_baseline_convnext/output) | Early single-fold pilot. **Superseded** by 11 to 14 |
+| 03 | [`cv_resolution.ipynb`](kaggle/03_cv_resolution/cv_resolution.ipynb) · [outputs](kaggle/03_cv_resolution/output) | ConvNeXtV2-T grouped 5-fold at 224 and 384 px (512 px on fold 0), reading 1024 px originals |
 | 04 | [`lesion_bench.ipynb`](kaggle/04_lesion_bench/lesion_bench.ipynb) · [outputs](kaggle/04_lesion_bench/output) | Earlier pipeline: **oracle lesion-crop** model and first backbone benchmark |
 | 05 | [`detector_pipeline.ipynb`](kaggle/05_detector_pipeline/detector_pipeline.ipynb) · [outputs](kaggle/05_detector_pipeline/output) | Earlier pipeline: **YOLO11n detector** then crop classifier (the realistic version of 04) |
 | 06 | [`box_supervised.ipynb`](kaggle/06_box_supervised/box_supervised.ipynb) · [outputs](kaggle/06_box_supervised/output) | Earlier pipeline: box-supervised heatmap model, heatmap-guided crops, low-confidence detector rescue |
-| 07 | [`eda.ipynb`](kaggle/07_eda/eda.ipynb) · [`.py`](kaggle/07_eda/eda.py) · [outputs](kaggle/07_eda/output) | Exploratory analysis: inventory, class balance, duplicates, confounds, shortcut baselines |
-| 08 | [`stats.ipynb`](kaggle/08_stats/stats.ipynb) · [`.py`](kaggle/08_stats/stats.py) · [outputs](kaggle/08_stats/output) | Final **statistical comparison** of the seven models: group bootstrap, Holm, calibration, error analysis, fusion |
-| 09 | [`xai.ipynb`](kaggle/09_xai/xai.ipynb) · [`.py`](kaggle/09_xai/xai.py) · [outputs](kaggle/09_xai/output) | **Grad-CAM** alignment, faithfulness (deletion) and the leakage test. [`xai_followup.ipynb`](kaggle/09_xai/xai_followup.ipynb) is a local-only CPU follow-up (placebo, border use, Holm) |
-| 10 | [`preprocessing.ipynb`](kaggle/10_preprocessing/preprocessing.ipynb) · [`.py`](kaggle/10_preprocessing/preprocessing.py) · [outputs](kaggle/10_preprocessing/output) | Box class-ID fix, one-time resize cache, final grouped folds, normalisation statistics |
-| 11 | [`models.ipynb`](kaggle/11_models/models.ipynb) · [`.py`](kaggle/11_models/models.py) · [outputs](kaggle/11_models/output) | **Seven-backbone benchmark** on P1, one shared recipe |
-| 12 | [`ablation.ipynb`](kaggle/12_ablation/ablation.ipynb) · [`.py`](kaggle/12_ablation/ablation.py) · [outputs](kaggle/12_ablation/output) | One-factor-at-a-time ablation: random split, no augmentation, 128 px, 320 px |
-| 13 | [`robustness.ipynb`](kaggle/13_robustness/robustness.ipynb) · [`.py`](kaggle/13_robustness/robustness.py) · [outputs](kaggle/13_robustness/output) | **Label noise** (re-score, retrain, confident learning) and **three-seed** robustness |
-| 14 | [`domain_shift.ipynb`](kaggle/14_domain_shift/domain_shift.ipynb) · [`.py`](kaggle/14_domain_shift/domain_shift.py) · [outputs](kaggle/14_domain_shift/output) | **Temporal, device and external-dataset** shift with paired and size-matched controls |
-| 15 | [`box_guided.ipynb`](kaggle/15_box_guided/box_guided.ipynb) · [`.py`](kaggle/15_box_guided/box_guided.py) · [outputs](kaggle/15_box_guided/output) | **Box-guided training** vs an identical control, pointing game, shift transfer |
+| 07 | [`eda.ipynb`](kaggle/07_eda/eda.ipynb) · [outputs](kaggle/07_eda/output) | Exploratory analysis: inventory, class balance, duplicates, confounds, shortcut baselines |
+| 08 | [`stats.ipynb`](kaggle/08_stats/stats.ipynb) · [outputs](kaggle/08_stats/output) | Final **statistical comparison** of the seven models: group bootstrap, Holm, calibration, error analysis, fusion |
+| 09 | [`xai.ipynb`](kaggle/09_xai/xai.ipynb) · [outputs](kaggle/09_xai/output) | **Grad-CAM** alignment, faithfulness (deletion) and the leakage test. [`xai_followup.ipynb`](kaggle/09_xai/xai_followup.ipynb) is a local-only CPU follow-up (placebo, border use, Holm) |
+| 10 | [`preprocessing.ipynb`](kaggle/10_preprocessing/preprocessing.ipynb) · [outputs](kaggle/10_preprocessing/output) | Box class-ID fix, one-time resize cache, final grouped folds, normalisation statistics |
+| 11 | [`models.ipynb`](kaggle/11_models/models.ipynb) · [outputs](kaggle/11_models/output) | **Seven-backbone benchmark** on P1, one shared recipe |
+| 12 | [`ablation.ipynb`](kaggle/12_ablation/ablation.ipynb) · [outputs](kaggle/12_ablation/output) | One-factor-at-a-time ablation: random split, no augmentation, 128 px, 320 px |
+| 13 | [`robustness.ipynb`](kaggle/13_robustness/robustness.ipynb) · [outputs](kaggle/13_robustness/output) | **Label noise** (re-score, retrain, confident learning) and **three-seed** robustness |
+| 14 | [`domain_shift.ipynb`](kaggle/14_domain_shift/domain_shift.ipynb) · [outputs](kaggle/14_domain_shift/output) | **Temporal, device and external-dataset** shift with paired and size-matched controls |
+| 15 | [`box_guided.ipynb`](kaggle/15_box_guided/box_guided.ipynb) · [outputs](kaggle/15_box_guided/output) | **Box-guided training** vs an identical control, pointing game, shift transfer |
 
 Other folders:
 
 - [`kaggle/analysis/`](kaggle/analysis) : local CPU scripts. `audit_checks.py` builds the group-sensitivity table,
   `analyse_cv.py` analyses the earlier pipeline's out-of-fold predictions (fusion, ensembles, confident
-  learning), and `make_paper_data.py` / `make_paper_figures.py` export the numbers and figures used in the paper.
+  learning), and `make_paper_data.py` / `make_paper_figures.py` export the numbers and figures used in the paper. [`kaggle/08_stats/run_local.py`](kaggle/08_stats/run_local.py)
+  runs a notebook's code cells locally for testing.
 - [`kaggle/src/`](kaggle/src) : worker scripts for kernels [05](kaggle/src/rld05_worker.py) and [06](kaggle/src/rld06_worker.py). Training runs in a separate process per GPU, because
   forking from Jupyter deadlocked the data loader.
-- [`kaggle/tools/py2nb.py`](kaggle/tools/py2nb.py) : converts the `.py` sources into `.ipynb` kernels.
 - [`paper/`](paper) : manuscript source (`main.tex`, `refs.bib`), figures and the data behind them.
 - [`Research_Plan.md`](Research_Plan.md), [`Related_Work_Matrix.md`](Related_Work_Matrix.md) : planning notes and the related-work comparison.
 
@@ -395,7 +395,7 @@ RiceLeafDiseaseBD v2, <https://doi.org/10.17632/86s4jzj2m4.2>.
 
 | What | Licence |
 |---|---|
-| **Code**: notebooks, `.py` sources, analysis and tool scripts | [MIT](LICENSE) |
+| **Code**: notebooks, analysis and helper scripts | [MIT](LICENSE) |
 | **Outputs, figures, splits and groups, notes, this README** | [CC BY 4.0](LICENSE-OUTPUTS.md) |
 
 Credit the authors if you reuse the outputs. Figures that show dataset images stay attributed to the dataset's

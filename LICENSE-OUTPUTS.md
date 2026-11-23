@@ -16,7 +16,7 @@ licence and indicate if changes were made.
 - Figures and figure data under `paper/figures/`
 - Planning notes (`Research_Plan.md`, `Related_Work_Matrix.md`) and the README
 
-The **source code** (`.py`, `.ipynb`, scripts under `kaggle/analysis`, `kaggle/src`, `kaggle/tools`) is under the
+The **source code** (`.ipynb` notebooks and the scripts under `kaggle/analysis`, `kaggle/src` and `kaggle/08_stats`) is under the
 MIT licence, see [`LICENSE`](LICENSE).
 
 ## Exceptions

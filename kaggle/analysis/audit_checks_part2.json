@@ -1,0 +1,103 @@
+{
+ "pair_graph_components": 61,
+ "pair_graph_max_matching": 70,
+ "pairs": 139,
+ "agreement_counts": [
+  {
+   "model": "ConvNeXtV2-T",
+   "partner_in_training": {
+    "n": 136,
+    "folder": 43,
+    "partner": 76
+   },
+   "partner_in_same_test_fold": {
+    "n": 48,
+    "folder": 17,
+    "partner": 11
+   }
+  },
+  {
+   "model": "Swin-T",
+   "partner_in_training": {
+    "n": 136,
+    "folder": 45,
+    "partner": 68
+   },
+   "partner_in_same_test_fold": {
+    "n": 48,
+    "folder": 24,
+    "partner": 15
+   }
+  },
+  {
+   "model": "DINOv2_ViT-S",
+   "partner_in_training": {
+    "n": 136,
+    "folder": 48,
+    "partner": 63
+   },
+   "partner_in_same_test_fold": {
+    "n": 48,
+    "folder": 23,
+    "partner": 25
+   }
+  },
+  {
+   "model": "ResNet-50",
+   "partner_in_training": {
+    "n": 136,
+    "folder": 51,
+    "partner": 61
+   },
+   "partner_in_same_test_fold": {
+    "n": 48,
+    "folder": 18,
+    "partner": 19
+   }
+  },
+  {
+   "model": "EfficientNetV2-S",
+   "partner_in_training": {
+    "n": 136,
+    "folder": 43,
+    "partner": 80
+   },
+   "partner_in_same_test_fold": {
+    "n": 48,
+    "folder": 19,
+    "partner": 23
+   }
+  },
+  {
+   "model": "EfficientNet-B0",
+   "partner_in_training": {
+    "n": 136,
+    "folder": 32,
+    "partner": 88
+   },
+   "partner_in_same_test_fold": {
+    "n": 48,
+    "folder": 14,
+    "partner": 19
+   }
+  },
+  {
+   "model": "MobileNetV3-L",
+   "partner_in_training": {
+    "n": 136,
+    "folder": 34,
+    "partner": 82
+   },
+   "partner_in_same_test_fold": {
+    "n": 48,
+    "folder": 22,
+    "partner": 22
+   }
+  }
+ ],
+ "P3_purged": {
+  "n": 596,
+  "with_hash_link_to_test": 0,
+  "in_group_with_test": 596
+ }
+}

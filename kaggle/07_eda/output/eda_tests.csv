@@ -1,0 +1,15 @@
+test,stat,p,effect,p_holm
+"JPEG file size by class (Kruskal-Wallis, group means)",52.02259828646507,5.337512283235291e-10,eps2=0.021,2.6687561416176455e-09
+class counts vs uniform (chi-square GOF),983.941549800389,1.8005427340465954e-210,imbalance ratio 3.10,1.9805970074512549e-209
+"boxes per image by class (Kruskal-Wallis, group means)",64.08891606633796,4.0028317320621775e-13,eps2=0.033,2.4016990392373063e-12
+"brightness by class (Kruskal-Wallis, group means)",16.206685918740824,0.006278094361549259,eps2=0.005,0.006278094361549259
+"contrast by class (Kruskal-Wallis, group means)",67.5171342954872,3.3645788838381457e-13,eps2=0.029,2.355205218686702e-12
+"saturation by class (Kruskal-Wallis, group means)",51.85080489524825,5.788550756130426e-10,eps2=0.021,2.6687561416176455e-09
+"greenness by class (Kruskal-Wallis, group means)",169.56392672607765,9.03942835814119e-35,eps2=0.075,8.13548552232707e-34
+"sharpness by class (Kruskal-Wallis, group means)",38.70093155318535,2.7277962961414713e-07,eps2=0.015,5.455592592282943e-07
+"entropy by class (Kruskal-Wallis, group means)",92.21134528593679,2.3046622550095484e-18,eps2=0.040,1.8437298040076387e-17
+outlier rate vs class (chi-square),171.153083804784,4.14062470744182e-35,Cramer V=0.132,4.14062470744182e-34
+class vs date (chi-square),6422.225798978064,0.0,Cramer V=0.363,0.0
+class vs device (chi-square),1870.2124922260632,0.0,Cramer V=0.309,0.0
+class vs orient (chi-square),1072.8980980941728,9.885724166506958e-230,Cramer V=0.331,1.186286899980835e-228
+"time of day by class (Kruskal-Wallis, group means)",50.64772835564694,1.0211885872385247e-09,eps2=0.021,3.063565761715574e-09

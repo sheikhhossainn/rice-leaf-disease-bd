@@ -1,0 +1,12 @@
+finding,decision
+"0 unreadable, 1 released size(s)",resize once to a fixed cache size; no cleaning step needed
+file size differs by class (eps2 0.02),re-encode every image the same way in the cache
+classes imbalanced (3.1x),"report macro-F1 / MCC, stratify folds by class"
+box class IDs permuted in v2,take the box class from the image folder (remap)
+64% of boxes < 8 px at 224 px,test input resolution in the ablation (128 / 224 / 320)
+0 class pairs differ strongly in colour/brightness,colour jitter in augmentation; check shortcut baselines
+"2% outliers (dark/blurry), not corrupt",keep them; brightness/contrast jitter
+class tied to date/device (V up to 0.36),also report temporal (P2) and device (P3) hold-outs
+random split leaks 89% of test images,use StratifiedGroupKFold on near-duplicate groups (P1)
+139 cross-class near-duplicate pairs,"flag as label-noise candidates; keep, analyse errors"
+"trivial features score far above chance, more under P0",never report random-split results as the main number

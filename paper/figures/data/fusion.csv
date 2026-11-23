@@ -1,0 +1,5 @@
+variant,macro_f1,ci_lo,ci_hi,diff,diff_lo,diff_hi,p_boot
+Global ConvNeXtV2-T,0.7511,0.7297,0.7707,0.0000,0.0000,0.0000,1.0000
+Lesion crops alone,0.6232,0.5995,0.6459,-0.1278,-0.1520,-0.1041,0.0000
+5-backbone ensemble,0.7641,0.7412,0.7856,0.0130,0.0019,0.0242,0.0270
+Global + lesion crops,0.7669,0.7455,0.7859,0.0158,0.0078,0.0240,0.0000

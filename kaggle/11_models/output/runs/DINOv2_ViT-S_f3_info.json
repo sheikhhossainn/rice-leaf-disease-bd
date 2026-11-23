@@ -1,0 +1,11 @@
+{
+ "model": "DINOv2 ViT-S",
+ "fold": 3,
+ "split": "fold_P1",
+ "params_m": 21.63111,
+ "latency_ms": 6.87408447265625,
+ "throughput": 719.131669440298,
+ "minutes": 7.57084842522939,
+ "best_val_f1": 0.7348520814553781,
+ "test_macro_f1": 0.7028361857697579
+}

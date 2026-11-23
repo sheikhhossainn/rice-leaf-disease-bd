@@ -1,0 +1,7 @@
+{
+ "condition": "no augmentation",
+ "fold": 2,
+ "minutes": 15.922403236230215,
+ "best_val_f1": 0.7337369927311368,
+ "test_macro_f1": 0.7337504911184617
+}

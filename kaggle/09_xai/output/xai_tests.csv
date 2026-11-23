@@ -1,0 +1,19 @@
+question,test,value,ci_lo,ci_hi,p_boot,extra
+random split inflates?,"accuracy(has near-copy) - accuracy(no near-copy), P0 test set",0.18606573317775177,0.12525114809634733,0.2489587571096361,0.0005,class-adjusted odds ratio 3.83; n copy/no copy = 1714/240
+which model is better?,"macro-F1 ConvNeXtV2-T - Swin-T (fold 0, paired)",0.0017098345944817073,-0.03662103145697778,0.03439745990715721,0.993,
+which model is better?,"macro-F1 ConvNeXtV2-T - EfficientNet-B0 (fold 0, paired)",0.08633348377114658,0.051493080166297694,0.12294066664950275,0.0005,
+does the model look at lesions?,"energy in boxes - chance, ConvNeXtV2-T",0.10020379889129959,0.08432135102979992,0.11573739315570163,0.001,observed 0.170 vs chance 0.070
+does the model look at lesions?,"pointing game - chance, ConvNeXtV2-T",0.23149938315664154,0.1817134896980262,0.2823888472373075,0.001,observed 0.302 vs chance 0.070
+does the model look at lesions?,"energy in boxes - chance, Swin-T",0.03775105514421729,0.031919745016106706,0.04329077897779743,0.001,observed 0.108 vs chance 0.070
+does the model look at lesions?,"pointing game - chance, Swin-T",0.18556063482108895,0.14115284788507587,0.22938290889538215,0.001,observed 0.256 vs chance 0.070
+does the model look at lesions?,"energy in boxes - chance, EfficientNet-B0",0.05822589093051081,0.04610196284174983,0.0720431699639557,0.001,observed 0.128 vs chance 0.070
+does the model look at lesions?,"pointing game - chance, EfficientNet-B0",0.17024771870923808,0.13478820293712543,0.2135082208980074,0.001,observed 0.240 vs chance 0.070
+does the better model look at lesions more?,energy in boxes ConvNeXtV2-T - Swin-T,0.0624527437470823,0.05134800424201297,0.07388843317494719,0.001,
+does the better model look at lesions more?,energy in boxes ConvNeXtV2-T - EfficientNet-B0,0.04197790796078877,0.030228662122874627,0.05450336536157718,0.001,
+are errors explained by looking away from lesions?,odds ratio of an error per +1 SD log lift (class-adjusted),0.7908404645377729,0.6223132605599336,0.9752460246655178,0.02666666666666667,OR < 1: looking at lesions lowers the error risk
+is Grad-CAM faithful?,"drop(top-5 cells) - drop(5 random cells), ConvNeXtV2-T",0.31874278253209337,0.2896571960602929,0.3489902207450533,0.001,0.350 vs 0.031
+is Grad-CAM faithful?,"drop(top-5 cells) - drop(5 random cells), Swin-T",0.27111005824508877,0.24200951680942817,0.3021931737142026,0.001,0.298 vs 0.027
+is Grad-CAM faithful?,"drop(top-5 cells) - drop(5 random cells), EfficientNet-B0",0.28314926098420073,0.26023247725259696,0.3098686296230208,0.001,0.389 vs 0.106
+does the model use the background?,"border energy - chance, ConvNeXtV2-T",-0.23033591956784744,-0.25042325441040875,-0.21039918630514587,0.001,correct 0.243 / wrong 0.312
+does the model use the background?,"border energy - chance, Swin-T",-0.19155477083587116,-0.20102796635627904,-0.18224739071067664,0.001,correct 0.301 / wrong 0.290
+does the model use the background?,"border energy - chance, EfficientNet-B0",-0.16886393559180513,-0.19723208726743882,-0.1428801573459244,0.001,correct 0.300 / wrong 0.363

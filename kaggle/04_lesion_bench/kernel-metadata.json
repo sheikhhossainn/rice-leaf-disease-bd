@@ -1,0 +1,13 @@
+{
+  "id": "shahiismyname/rld-04-lesion-bench",
+  "title": "RLD 04 Lesion Bench",
+  "code_file": "lesion_bench.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["shahiismyname/riceleafdiseasebd-dataset"],
+  "competition_sources": [],
+  "kernel_sources": ["shahiismyname/rld-01-audit-folds", "shahiismyname/rld-03-cv-resolution"]
+}

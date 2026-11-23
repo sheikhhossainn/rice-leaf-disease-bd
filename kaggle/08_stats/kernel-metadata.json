@@ -1,0 +1,13 @@
+{
+  "id": "shahiismyname/rld-08-stats",
+  "title": "RLD 08 Stats",
+  "code_file": "stats.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["shahiismyname/rld-01-audit-folds", "shahiismyname/rld-04-lesion-bench", "shahiismyname/rld-07-eda", "shahiismyname/rld-10-preprocessing", "shahiismyname/rld-11-models"]
+}

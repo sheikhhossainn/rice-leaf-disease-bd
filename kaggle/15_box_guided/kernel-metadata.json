@@ -1,0 +1,19 @@
+{
+  "id": "shahiismyname/rld-15-box-guided",
+  "title": "RLD 15 Box Guided",
+  "code_file": "box_guided.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "aksharpujara/dhan-shomadhan-rice-leaf-diseases-dataset",
+    "vbookshelf/rice-leaf-diseases",
+    "minhhuy2810/rice-diseases-image-dataset"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "shahiismyname/rld-10-preprocessing"
+  ]
+}

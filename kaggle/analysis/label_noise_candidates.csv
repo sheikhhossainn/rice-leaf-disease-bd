@@ -1,0 +1,845 @@
+stem,given,likely,p_given,p_likely
+rice_tungro_1512,Rice Tungro,Brown Spot,0.0086,0.8304
+sheath_blight_1683,Sheath Blight,Rice Tungro,0.0144,0.9368
+sheath_blight_1684,Sheath Blight,Rice Tungro,0.0146,0.9359
+sheath_blight_1661,Sheath Blight,Blast,0.0146,0.8868
+sheath_blight_1660,Sheath Blight,Blast,0.0152,0.9414
+sheath_blight_1662,Sheath Blight,Blast,0.0152,0.9173
+brown_spot_258,Brown Spot,Sheath Blight,0.0153,0.9183
+sheath_blight_1019,Sheath Blight,Rice Tungro,0.016,0.9003
+brown_spot_46,Brown Spot,Rice Tungro,0.0162,0.9255
+sheath_blight_555,Sheath Blight,Rice Tungro,0.0164,0.9302
+sheath_blight_1679,Sheath Blight,Rice Tungro,0.0171,0.9113
+sheath_blight_91,Sheath Blight,Blast,0.0173,0.9354
+brown_spot_263,Brown Spot,Healthy,0.0174,0.869
+rice_tungro_403,Rice Tungro,Sheath Blight,0.0174,0.9215
+sheath_blight_1664,Sheath Blight,Blast,0.0179,0.8936
+rice_tungro_514,Rice Tungro,Sheath Blight,0.018,0.915
+sheath_blight_1663,Sheath Blight,Blast,0.0186,0.8662
+brown_spot_615,Brown Spot,Healthy,0.0187,0.7887
+healthy_1377,Healthy,Brown Spot,0.0187,0.9161
+leaf_smut_347,Leaf Smut,Healthy,0.0195,0.9047
+sheath_blight_1678,Sheath Blight,Rice Tungro,0.0199,0.9128
+healthy_1378,Healthy,Brown Spot,0.0201,0.9012
+sheath_blight_1665,Sheath Blight,Blast,0.0204,0.8706
+leaf_smut_340,Leaf Smut,Healthy,0.0207,0.8885
+leaf_smut_339,Leaf Smut,Healthy,0.021,0.8989
+sheath_blight_1711,Sheath Blight,Brown Spot,0.0219,0.7559
+sheath_blight_74,Sheath Blight,Blast,0.022,0.9292
+leaf_smut_336,Leaf Smut,Healthy,0.0221,0.9149
+brown_spot_312,Brown Spot,Sheath Blight,0.0221,0.8637
+sheath_blight_808,Sheath Blight,Healthy,0.0224,0.8966
+sheath_blight_1713,Sheath Blight,Brown Spot,0.0225,0.7295
+healthy_746,Healthy,Sheath Blight,0.0229,0.895
+leaf_smut_335,Leaf Smut,Healthy,0.023,0.9174
+sheath_blight_254,Sheath Blight,Rice Tungro,0.0239,0.9081
+sheath_blight_1716,Sheath Blight,Brown Spot,0.0243,0.6934
+brown_spot_2156,Brown Spot,Rice Tungro,0.0246,0.9118
+rice_tungro_1884,Rice Tungro,Brown Spot,0.0255,0.9039
+blast_696,Blast,Leaf Smut,0.0258,0.7367
+leaf_smut_334,Leaf Smut,Healthy,0.0259,0.9104
+leaf_smut_346,Leaf Smut,Healthy,0.0259,0.8838
+brown_spot_353,Brown Spot,Sheath Blight,0.026,0.8982
+brown_spot_323,Brown Spot,Rice Tungro,0.0261,0.8919
+rice_tungro_1909,Rice Tungro,Brown Spot,0.0268,0.8955
+rice_tungro_1910,Rice Tungro,Brown Spot,0.0277,0.9057
+sheath_blight_1682,Sheath Blight,Rice Tungro,0.0278,0.9
+brown_spot_2154,Brown Spot,Rice Tungro,0.0282,0.9042
+rice_tungro_1906,Rice Tungro,Brown Spot,0.0283,0.9048
+leaf_smut_280,Leaf Smut,Blast,0.0284,0.6165
+rice_tungro_1907,Rice Tungro,Brown Spot,0.0287,0.9056
+sheath_blight_1715,Sheath Blight,Brown Spot,0.0294,0.6286
+blast_1226,Blast,Rice Tungro,0.0295,0.8998
+sheath_blight_1631,Sheath Blight,Brown Spot,0.0297,0.6597
+rice_tungro_416,Rice Tungro,Blast,0.0299,0.6205
+brown_spot_2153,Brown Spot,Rice Tungro,0.0303,0.9068
+healthy_1355,Healthy,Brown Spot,0.0304,0.7399
+leaf_smut_345,Leaf Smut,Healthy,0.0307,0.7865
+blast_990,Blast,Brown Spot,0.0311,0.8209
+brown_spot_290,Brown Spot,Healthy,0.0313,0.8967
+leaf_smut_288,Leaf Smut,Rice Tungro,0.0313,0.8331
+blast_664,Blast,Brown Spot,0.0314,0.8472
+rice_tungro_1903,Rice Tungro,Brown Spot,0.0314,0.9033
+sheath_blight_1712,Sheath Blight,Brown Spot,0.0315,0.6224
+rice_tungro_610,Rice Tungro,Leaf Smut,0.0316,0.5026
+blast_957,Blast,Rice Tungro,0.032,0.8311
+leaf_smut_322,Leaf Smut,Healthy,0.0326,0.9152
+blast_232,Blast,Leaf Smut,0.0327,0.7135
+rice_tungro_1904,Rice Tungro,Brown Spot,0.0328,0.8701
+blast_960,Blast,Rice Tungro,0.0334,0.8332
+leaf_smut_338,Leaf Smut,Healthy,0.0335,0.8544
+rice_tungro_622,Rice Tungro,Brown Spot,0.0336,0.7596
+rice_tungro_1905,Rice Tungro,Brown Spot,0.0338,0.8812
+brown_spot_143,Brown Spot,Sheath Blight,0.034,0.8967
+brown_spot_2152,Brown Spot,Rice Tungro,0.0352,0.8852
+healthy_1371,Healthy,Brown Spot,0.0356,0.8467
+blast_996,Blast,Brown Spot,0.0361,0.8595
+blast_1235,Blast,Brown Spot,0.0362,0.6871
+healthy_1359,Healthy,Brown Spot,0.0362,0.7175
+leaf_smut_256,Leaf Smut,Brown Spot,0.0364,0.9047
+blast_964,Blast,Rice Tungro,0.0376,0.825
+leaf_smut_662,Leaf Smut,Brown Spot,0.038,0.8657
+blast_961,Blast,Rice Tungro,0.0384,0.86
+healthy_1352,Healthy,Brown Spot,0.0385,0.7641
+blast_995,Blast,Brown Spot,0.0386,0.8706
+brown_spot_765,Brown Spot,Blast,0.0391,0.6236
+blast_994,Blast,Brown Spot,0.0393,0.8417
+sheath_blight_1714,Sheath Blight,Brown Spot,0.0398,0.6254
+leaf_smut_343,Leaf Smut,Healthy,0.0399,0.7777
+rice_tungro_941,Rice Tungro,Brown Spot,0.0403,0.6953
+leaf_smut_344,Leaf Smut,Healthy,0.0404,0.7752
+brown_spot_804,Brown Spot,Rice Tungro,0.0405,0.8777
+blast_869,Blast,Leaf Smut,0.0406,0.7673
+rice_tungro_2,Rice Tungro,Sheath Blight,0.0411,0.875
+rice_tungro_2003,Rice Tungro,Brown Spot,0.0412,0.7207
+sheath_blight_1321,Sheath Blight,Rice Tungro,0.0413,0.8861
+rice_tungro_298,Rice Tungro,Leaf Smut,0.0413,0.3999
+blast_963,Blast,Rice Tungro,0.0415,0.8466
+blast_1230,Blast,Rice Tungro,0.042,0.7768
+rice_tungro_711,Rice Tungro,Leaf Smut,0.0425,0.4918
+rice_tungro_333,Rice Tungro,Blast,0.0428,0.7162
+brown_spot_303,Brown Spot,Rice Tungro,0.043,0.8447
+rice_tungro_17,Rice Tungro,Blast,0.0433,0.5923
+rice_tungro_612,Rice Tungro,Brown Spot,0.0434,0.683
+rice_tungro_2004,Rice Tungro,Brown Spot,0.0435,0.7581
+rice_tungro_1462,Rice Tungro,Brown Spot,0.0436,0.8563
+blast_986,Blast,Brown Spot,0.0438,0.7728
+leaf_smut_663,Leaf Smut,Brown Spot,0.0439,0.8603
+blast_930,Blast,Brown Spot,0.0444,0.9069
+rice_tungro_2002,Rice Tungro,Brown Spot,0.0448,0.7837
+rice_tungro_910,Rice Tungro,Blast,0.0448,0.714
+brown_spot_2155,Brown Spot,Rice Tungro,0.0449,0.8915
+leaf_smut_324,Leaf Smut,Healthy,0.0451,0.7851
+leaf_smut_700,Leaf Smut,Blast,0.0453,0.6894
+sheath_blight_192,Sheath Blight,Healthy,0.0456,0.7947
+blast_929,Blast,Brown Spot,0.0458,0.9086
+rice_tungro_1908,Rice Tungro,Brown Spot,0.0458,0.8927
+blast_1228,Blast,Rice Tungro,0.0462,0.7923
+rice_tungro_5,Rice Tungro,Blast,0.0463,0.8107
+rice_tungro_2005,Rice Tungro,Brown Spot,0.0466,0.7971
+blast_954,Blast,Rice Tungro,0.0469,0.7919
+healthy_1385,Healthy,Brown Spot,0.0474,0.8469
+sheath_blight_1133,Sheath Blight,Rice Tungro,0.0475,0.8919
+blast_933,Blast,Brown Spot,0.0476,0.8709
+leaf_smut_661,Leaf Smut,Brown Spot,0.0482,0.8449
+blast_1301,Blast,Healthy,0.0485,0.758
+blast_1152,Blast,Rice Tungro,0.0488,0.756
+brown_spot_9,Brown Spot,Leaf Smut,0.0499,0.7799
+rice_tungro_388,Rice Tungro,Sheath Blight,0.0504,0.8746
+healthy_1353,Healthy,Brown Spot,0.0507,0.7185
+blast_989,Blast,Brown Spot,0.0508,0.8022
+leaf_smut_327,Leaf Smut,Healthy,0.051,0.7803
+brown_spot_393,Brown Spot,Rice Tungro,0.0514,0.8203
+leaf_smut_703,Leaf Smut,Blast,0.0515,0.5492
+blast_1234,Blast,Brown Spot,0.0515,0.6388
+rice_tungro_1820,Rice Tungro,Blast,0.0521,0.7515
+leaf_smut_360,Leaf Smut,Healthy,0.0525,0.7626
+healthy_1376,Healthy,Brown Spot,0.0525,0.8016
+blast_992,Blast,Brown Spot,0.0526,0.7597
+leaf_smut_649,Leaf Smut,Brown Spot,0.0528,0.797
+blast_1236,Blast,Brown Spot,0.0531,0.6448
+blast_984,Blast,Brown Spot,0.0532,0.8133
+blast_1229,Blast,Rice Tungro,0.0536,0.8003
+blast_1233,Blast,Brown Spot,0.0536,0.6425
+leaf_smut_660,Leaf Smut,Brown Spot,0.054,0.8263
+blast_962,Blast,Rice Tungro,0.054,0.8526
+sheath_blight_1633,Sheath Blight,Blast,0.0541,0.647
+healthy_1379,Healthy,Brown Spot,0.0545,0.6763
+sheath_blight_839,Sheath Blight,Healthy,0.0553,0.8811
+blast_1088,Blast,Rice Tungro,0.0557,0.8476
+blast_1115,Blast,Brown Spot,0.056,0.8724
+sheath_blight_703,Sheath Blight,Healthy,0.0563,0.8275
+blast_153,Blast,Leaf Smut,0.0565,0.5347
+brown_spot_722,Brown Spot,Rice Tungro,0.0565,0.8349
+sheath_blight_1018,Sheath Blight,Rice Tungro,0.0568,0.8569
+leaf_smut_317,Leaf Smut,Healthy,0.0568,0.758
+blast_958,Blast,Rice Tungro,0.0576,0.7733
+healthy_1356,Healthy,Brown Spot,0.0577,0.7092
+blast_426,Blast,Rice Tungro,0.0577,0.8507
+blast_1151,Blast,Rice Tungro,0.0578,0.7493
+blast_969,Blast,Brown Spot,0.0579,0.8767
+rice_tungro_2054,Rice Tungro,Blast,0.058,0.69
+rice_tungro_528,Rice Tungro,Brown Spot,0.0584,0.7186
+leaf_smut_704,Leaf Smut,Blast,0.059,0.5517
+healthy_48,Healthy,Brown Spot,0.0601,0.7521
+healthy_1387,Healthy,Brown Spot,0.0601,0.8652
+rice_tungro_1883,Rice Tungro,Brown Spot,0.0601,0.8606
+blast_973,Blast,Brown Spot,0.0602,0.8584
+blast_643,Blast,Brown Spot,0.0604,0.6097
+blast_976,Blast,Brown Spot,0.0607,0.8748
+blast_991,Blast,Brown Spot,0.0613,0.7808
+blast_1232,Blast,Brown Spot,0.0618,0.6191
+blast_385,Blast,Leaf Smut,0.0618,0.7283
+leaf_smut_707,Leaf Smut,Blast,0.062,0.599
+leaf_smut_651,Leaf Smut,Brown Spot,0.0622,0.7656
+rice_tungro_938,Rice Tungro,Brown Spot,0.0629,0.812
+blast_503,Blast,Brown Spot,0.0629,0.8583
+leaf_smut_664,Leaf Smut,Brown Spot,0.0632,0.8483
+brown_spot_1372,Brown Spot,Rice Tungro,0.0633,0.831
+blast_1262,Blast,Brown Spot,0.0635,0.8468
+rice_tungro_577,Rice Tungro,Blast,0.0635,0.7318
+leaf_smut_650,Leaf Smut,Brown Spot,0.0644,0.7744
+healthy_707,Healthy,Brown Spot,0.0651,0.7429
+blast_1116,Blast,Brown Spot,0.0651,0.8492
+brown_spot_833,Brown Spot,Leaf Smut,0.0654,0.6396
+brown_spot_671,Brown Spot,Blast,0.0655,0.754
+blast_1002,Blast,Brown Spot,0.0655,0.7316
+blast_988,Blast,Brown Spot,0.0657,0.7644
+sheath_blight_558,Sheath Blight,Rice Tungro,0.066,0.7556
+sheath_blight_1132,Sheath Blight,Rice Tungro,0.0663,0.8705
+sheath_blight_1565,Sheath Blight,Healthy,0.0664,0.8443
+sheath_blight_439,Sheath Blight,Rice Tungro,0.0664,0.812
+healthy_1358,Healthy,Brown Spot,0.067,0.6557
+blast_189,Blast,Rice Tungro,0.0682,0.8642
+rice_tungro_302,Rice Tungro,Blast,0.0682,0.8795
+rice_tungro_1489,Rice Tungro,Brown Spot,0.0704,0.6703
+rice_tungro_2006,Rice Tungro,Brown Spot,0.0706,0.7871
+leaf_smut_702,Leaf Smut,Blast,0.071,0.6115
+brown_spot_672,Brown Spot,Blast,0.0711,0.7612
+rice_tungro_445,Rice Tungro,Blast,0.0716,0.7483
+blast_959,Blast,Rice Tungro,0.0718,0.7836
+leaf_smut_183,Leaf Smut,Brown Spot,0.072,0.6854
+leaf_smut_172,Leaf Smut,Blast,0.0723,0.8666
+blast_987,Blast,Brown Spot,0.0723,0.7252
+healthy_1348,Healthy,Brown Spot,0.0724,0.7927
+blast_970,Blast,Brown Spot,0.0724,0.822
+leaf_smut_659,Leaf Smut,Brown Spot,0.0729,0.8281
+healthy_1315,Healthy,Brown Spot,0.0729,0.8432
+rice_tungro_258,Rice Tungro,Blast,0.0731,0.8335
+sheath_blight_3,Sheath Blight,Rice Tungro,0.0735,0.8562
+brown_spot_1797,Brown Spot,Rice Tungro,0.0736,0.76
+brown_spot_711,Brown Spot,Rice Tungro,0.0736,0.8218
+leaf_smut_667,Leaf Smut,Brown Spot,0.0736,0.6454
+rice_tungro_439,Rice Tungro,Brown Spot,0.0739,0.6924
+healthy_1354,Healthy,Brown Spot,0.074,0.7006
+blast_985,Blast,Brown Spot,0.0746,0.7233
+blast_968,Blast,Brown Spot,0.0748,0.8287
+rice_tungro_957,Rice Tungro,Blast,0.075,0.6533
+healthy_1384,Healthy,Brown Spot,0.0751,0.7305
+blast_993,Blast,Brown Spot,0.0755,0.7028
+brown_spot_832,Brown Spot,Leaf Smut,0.0759,0.7056
+blast_1150,Blast,Rice Tungro,0.076,0.7177
+brown_spot_853,Brown Spot,Leaf Smut,0.076,0.4133
+blast_975,Blast,Brown Spot,0.0762,0.8381
+brown_spot_805,Brown Spot,Rice Tungro,0.0762,0.8418
+blast_854,Blast,Rice Tungro,0.0765,0.8477
+healthy_1372,Healthy,Brown Spot,0.0769,0.7895
+leaf_smut_333,Leaf Smut,Healthy,0.0773,0.8363
+leaf_smut_706,Leaf Smut,Blast,0.0774,0.572
+blast_977,Blast,Brown Spot,0.0776,0.8398
+blast_1227,Blast,Rice Tungro,0.0778,0.7629
+blast_1149,Blast,Rice Tungro,0.0781,0.7069
+brown_spot_920,Brown Spot,Leaf Smut,0.0787,0.5911
+sheath_blight_1668,Sheath Blight,Brown Spot,0.0788,0.7126
+blast_982,Blast,Brown Spot,0.0789,0.7258
+leaf_smut_691,Leaf Smut,Blast,0.079,0.8064
+sheath_blight_521,Sheath Blight,Brown Spot,0.0795,0.6404
+brown_spot_911,Brown Spot,Rice Tungro,0.0797,0.8595
+leaf_smut_705,Leaf Smut,Blast,0.0802,0.5244
+brown_spot_912,Brown Spot,Rice Tungro,0.0807,0.8556
+rice_tungro_1821,Rice Tungro,Blast,0.0811,0.5503
+rice_tungro_213,Rice Tungro,Sheath Blight,0.0811,0.8099
+rice_tungro_2007,Rice Tungro,Brown Spot,0.0817,0.7856
+rice_tungro_22,Rice Tungro,Brown Spot,0.0822,0.6606
+sheath_blight_1520,Sheath Blight,Healthy,0.0824,0.7936
+blast_1087,Blast,Rice Tungro,0.0827,0.8387
+blast_809,Blast,Brown Spot,0.0832,0.7162
+leaf_smut_658,Leaf Smut,Brown Spot,0.0843,0.781
+leaf_smut_648,Leaf Smut,Brown Spot,0.0843,0.7224
+leaf_smut_672,Leaf Smut,Blast,0.085,0.6486
+leaf_smut_279,Leaf Smut,Brown Spot,0.085,0.6014
+brown_spot_1042,Brown Spot,Rice Tungro,0.0851,0.7898
+blast_655,Blast,Leaf Smut,0.0853,0.416
+leaf_smut_267,Leaf Smut,Brown Spot,0.0856,0.7239
+blast_1016,Blast,Brown Spot,0.0858,0.6022
+rice_tungro_2055,Rice Tungro,Blast,0.086,0.6473
+healthy_1351,Healthy,Brown Spot,0.0863,0.7102
+rice_tungro_613,Rice Tungro,Blast,0.0863,0.8014
+rice_tungro_1422,Rice Tungro,Brown Spot,0.0871,0.7963
+rice_tungro_1421,Rice Tungro,Brown Spot,0.0878,0.752
+leaf_smut_482,Leaf Smut,Brown Spot,0.0879,0.6676
+blast_1238,Blast,Brown Spot,0.0881,0.6405
+blast_1111,Blast,Rice Tungro,0.0882,0.8144
+rice_tungro_413,Rice Tungro,Brown Spot,0.0884,0.8036
+brown_spot_828,Brown Spot,Blast,0.0885,0.6085
+brown_spot_411,Brown Spot,Leaf Smut,0.0887,0.8293
+leaf_smut_291,Leaf Smut,Brown Spot,0.0888,0.7626
+blast_1240,Blast,Brown Spot,0.0889,0.7479
+rice_tungro_209,Rice Tungro,Leaf Smut,0.0898,0.4247
+brown_spot_1263,Brown Spot,Rice Tungro,0.0901,0.7136
+blast_1263,Blast,Brown Spot,0.0903,0.7058
+leaf_smut_481,Leaf Smut,Brown Spot,0.0905,0.6802
+blast_1117,Blast,Brown Spot,0.0909,0.7886
+blast_692,Blast,Rice Tungro,0.0911,0.7453
+healthy_1357,Healthy,Brown Spot,0.0924,0.7181
+rice_tungro_578,Rice Tungro,Blast,0.0924,0.6815
+rice_tungro_1552,Rice Tungro,Brown Spot,0.0926,0.7391
+healthy_1325,Healthy,Brown Spot,0.0929,0.7918
+leaf_smut_265,Leaf Smut,Brown Spot,0.0932,0.7693
+leaf_smut_108,Leaf Smut,Blast,0.0937,0.8127
+blast_1,Blast,Sheath Blight,0.0937,0.815
+blast_891,Blast,Brown Spot,0.0939,0.7918
+rice_tungro_1882,Rice Tungro,Brown Spot,0.0943,0.8288
+brown_spot_1795,Brown Spot,Rice Tungro,0.0947,0.74
+healthy_1317,Healthy,Brown Spot,0.095,0.8041
+brown_spot_1044,Brown Spot,Rice Tungro,0.0965,0.8166
+rice_tungro_24,Rice Tungro,Blast,0.097,0.6583
+leaf_smut_500,Leaf Smut,Brown Spot,0.0972,0.8192
+rice_tungro_384,Rice Tungro,Brown Spot,0.0973,0.685
+blast_1118,Blast,Brown Spot,0.0973,0.8213
+blast_1272,Blast,Brown Spot,0.0975,0.7338
+sheath_blight_76,Sheath Blight,Blast,0.0977,0.7962
+rice_tungro_932,Rice Tungro,Blast,0.0982,0.8391
+blast_312,Blast,Leaf Smut,0.0985,0.8067
+blast_971,Blast,Brown Spot,0.0987,0.8206
+leaf_smut_471,Leaf Smut,Brown Spot,0.099,0.6366
+blast_644,Blast,Leaf Smut,0.0995,0.4853
+healthy_690,Healthy,Brown Spot,0.1003,0.7213
+rice_tungro_1825,Rice Tungro,Blast,0.1007,0.6329
+blast_983,Blast,Brown Spot,0.1008,0.7047
+brown_spot_2177,Brown Spot,Blast,0.1009,0.563
+leaf_smut_647,Leaf Smut,Brown Spot,0.101,0.6564
+rice_tungro_1490,Rice Tungro,Brown Spot,0.1011,0.6166
+leaf_smut_494,Leaf Smut,Brown Spot,0.1015,0.8333
+healthy_1381,Healthy,Brown Spot,0.1015,0.7722
+rice_tungro_2052,Rice Tungro,Blast,0.1017,0.5972
+leaf_smut_248,Leaf Smut,Brown Spot,0.1018,0.7208
+leaf_smut_688,Leaf Smut,Blast,0.102,0.729
+rice_tungro_548,Rice Tungro,Blast,0.1027,0.5379
+blast_972,Blast,Brown Spot,0.1032,0.8022
+healthy_1350,Healthy,Brown Spot,0.1035,0.7196
+blast_646,Blast,Leaf Smut,0.1036,0.4196
+rice_tungro_1492,Rice Tungro,Brown Spot,0.1037,0.634
+rice_tungro_1423,Rice Tungro,Brown Spot,0.104,0.7705
+leaf_smut_37,Leaf Smut,Brown Spot,0.1042,0.663
+rice_tungro_841,Rice Tungro,Blast,0.1043,0.8313
+sheath_blight_1578,Sheath Blight,Leaf Smut,0.1044,0.4375
+rice_tungro_2008,Rice Tungro,Brown Spot,0.1056,0.6907
+leaf_smut_496,Leaf Smut,Brown Spot,0.1059,0.82
+healthy_708,Healthy,Leaf Smut,0.1059,0.6583
+rice_tungro_963,Rice Tungro,Blast,0.1065,0.5061
+blast_282,Blast,Brown Spot,0.1066,0.6643
+blast_274,Blast,Brown Spot,0.1069,0.7834
+leaf_smut_682,Leaf Smut,Blast,0.107,0.7162
+healthy_1386,Healthy,Brown Spot,0.1074,0.7622
+brown_spot_921,Brown Spot,Leaf Smut,0.1075,0.5363
+healthy_1383,Healthy,Brown Spot,0.1082,0.762
+blast_525,Blast,Leaf Smut,0.1104,0.719
+blast_693,Blast,Leaf Smut,0.1108,0.7399
+leaf_smut_321,Leaf Smut,Healthy,0.1114,0.7606
+blast_1274,Blast,Brown Spot,0.1119,0.6854
+blast_497,Blast,Leaf Smut,0.1123,0.7555
+healthy_1316,Healthy,Brown Spot,0.1123,0.7687
+leaf_smut_538,Leaf Smut,Blast,0.1123,0.6453
+leaf_smut_683,Leaf Smut,Blast,0.1126,0.652
+brown_spot_38,Brown Spot,Leaf Smut,0.1129,0.5016
+blast_280,Blast,Leaf Smut,0.1136,0.6869
+blast_648,Blast,Leaf Smut,0.1137,0.5021
+leaf_smut_657,Leaf Smut,Brown Spot,0.1139,0.7462
+rice_tungro_1420,Rice Tungro,Brown Spot,0.1141,0.6987
+leaf_smut_426,Leaf Smut,Brown Spot,0.1146,0.6313
+blast_1271,Blast,Brown Spot,0.1152,0.7743
+blast_1089,Blast,Rice Tungro,0.1153,0.7829
+blast_1265,Blast,Brown Spot,0.1158,0.607
+leaf_smut_501,Leaf Smut,Brown Spot,0.1166,0.7755
+sheath_blight_528,Sheath Blight,Blast,0.1169,0.7059
+healthy_1349,Healthy,Brown Spot,0.1175,0.7402
+rice_tungro_1579,Rice Tungro,Brown Spot,0.1181,0.6141
+brown_spot_990,Brown Spot,Rice Tungro,0.1182,0.7536
+rice_tungro_164,Rice Tungro,Blast,0.1182,0.8303
+leaf_smut_692,Leaf Smut,Blast,0.1186,0.7143
+brown_spot_1043,Brown Spot,Rice Tungro,0.1193,0.7761
+brown_spot_1045,Brown Spot,Rice Tungro,0.1195,0.785
+leaf_smut_479,Leaf Smut,Brown Spot,0.1196,0.6915
+healthy_57,Healthy,Brown Spot,0.1199,0.7197
+blast_90,Blast,Leaf Smut,0.1206,0.7434
+leaf_smut_150,Leaf Smut,Blast,0.1212,0.7199
+blast_1098,Blast,Leaf Smut,0.1212,0.6909
+blast_978,Blast,Brown Spot,0.1213,0.7903
+rice_tungro_2009,Rice Tungro,Brown Spot,0.1215,0.6676
+brown_spot_608,Brown Spot,Leaf Smut,0.1226,0.6279
+healthy_1375,Healthy,Brown Spot,0.1229,0.7403
+brown_spot_1478,Brown Spot,Rice Tungro,0.1231,0.8097
+brown_spot_944,Brown Spot,Leaf Smut,0.1234,0.4588
+brown_spot_802,Brown Spot,Leaf Smut,0.1235,0.497
+rice_tungro_183,Rice Tungro,Brown Spot,0.1236,0.7637
+healthy_679,Healthy,Brown Spot,0.124,0.602
+blast_1163,Blast,Brown Spot,0.1242,0.649
+blast_928,Blast,Brown Spot,0.1242,0.8233
+leaf_smut_206,Leaf Smut,Rice Tungro,0.1246,0.7404
+blast_1219,Blast,Brown Spot,0.1247,0.6819
+healthy_1324,Healthy,Brown Spot,0.1254,0.7459
+rice_tungro_1824,Rice Tungro,Blast,0.1259,0.6444
+leaf_smut_690,Leaf Smut,Blast,0.1259,0.6683
+leaf_smut_689,Leaf Smut,Blast,0.126,0.7204
+blast_1225,Blast,Brown Spot,0.1263,0.6576
+healthy_666,Healthy,Rice Tungro,0.1266,0.7439
+blast_1239,Blast,Brown Spot,0.1267,0.6923
+blast_1241,Blast,Brown Spot,0.1268,0.6111
+leaf_smut_684,Leaf Smut,Blast,0.1268,0.6547
+sheath_blight_146,Sheath Blight,Brown Spot,0.1274,0.6595
+brown_spot_689,Brown Spot,Blast,0.1274,0.5123
+blast_163,Blast,Leaf Smut,0.128,0.5457
+blast_1273,Blast,Brown Spot,0.128,0.6794
+rice_tungro_1400,Rice Tungro,Blast,0.1282,0.7929
+sheath_blight_1634,Sheath Blight,Blast,0.1292,0.6764
+sheath_blight_560,Sheath Blight,Brown Spot,0.1294,0.7131
+rice_tungro_1399,Rice Tungro,Blast,0.1303,0.7942
+leaf_smut_487,Leaf Smut,Brown Spot,0.1305,0.6724
+blast_974,Blast,Brown Spot,0.1309,0.7737
+blast_649,Blast,Leaf Smut,0.131,0.5104
+blast_927,Blast,Brown Spot,0.131,0.7998
+brown_spot_104,Brown Spot,Blast,0.1328,0.6679
+blast_205,Blast,Brown Spot,0.1329,0.7424
+brown_spot_125,Brown Spot,Leaf Smut,0.1332,0.5454
+brown_spot_116,Brown Spot,Leaf Smut,0.1335,0.7462
+blast_1104,Blast,Leaf Smut,0.1335,0.5514
+rice_tungro_1551,Rice Tungro,Brown Spot,0.1339,0.6721
+leaf_smut_424,Leaf Smut,Brown Spot,0.1347,0.6132
+rice_tungro_1458,Rice Tungro,Brown Spot,0.1348,0.772
+brown_spot_1564,Brown Spot,Leaf Smut,0.1351,0.5263
+sheath_blight_152,Sheath Blight,Blast,0.1355,0.562
+leaf_smut_480,Leaf Smut,Brown Spot,0.1371,0.6523
+leaf_smut_23,Leaf Smut,Blast,0.1374,0.7664
+leaf_smut_234,Leaf Smut,Brown Spot,0.1377,0.7321
+healthy_1373,Healthy,Brown Spot,0.138,0.7286
+rice_tungro_712,Rice Tungro,Brown Spot,0.1385,0.6099
+leaf_smut_478,Leaf Smut,Brown Spot,0.1398,0.7079
+brown_spot_2165,Brown Spot,Blast,0.14,0.5085
+blast_1224,Blast,Brown Spot,0.1408,0.6892
+leaf_smut_541,Leaf Smut,Brown Spot,0.1412,0.6285
+healthy_1318,Healthy,Brown Spot,0.1417,0.7438
+brown_spot_14,Brown Spot,Leaf Smut,0.1419,0.4796
+leaf_smut_431,Leaf Smut,Brown Spot,0.142,0.6233
+leaf_smut_505,Leaf Smut,Brown Spot,0.1421,0.7401
+blast_1180,Blast,Brown Spot,0.1428,0.7683
+sheath_blight_1635,Sheath Blight,Blast,0.1432,0.6303
+leaf_smut_507,Leaf Smut,Brown Spot,0.1437,0.6856
+blast_979,Blast,Brown Spot,0.1437,0.7678
+leaf_smut_686,Leaf Smut,Blast,0.1438,0.6883
+brown_spot_834,Brown Spot,Leaf Smut,0.1441,0.6387
+healthy_1374,Healthy,Brown Spot,0.1441,0.6743
+brown_spot_397,Brown Spot,Leaf Smut,0.1444,0.646
+rice_tungro_1425,Rice Tungro,Brown Spot,0.1453,0.7165
+rice_tungro_920,Rice Tungro,Blast,0.146,0.7845
+healthy_1382,Healthy,Brown Spot,0.1461,0.7513
+blast_145,Blast,Leaf Smut,0.1464,0.7279
+brown_spot_492,Brown Spot,Leaf Smut,0.1465,0.689
+rice_tungro_18,Rice Tungro,Blast,0.1469,0.7771
+rice_tungro_1418,Rice Tungro,Blast,0.1476,0.716
+healthy_1319,Healthy,Brown Spot,0.1484,0.7348
+rice_tungro_1879,Rice Tungro,Brown Spot,0.1489,0.7058
+healthy_1322,Healthy,Brown Spot,0.1489,0.7423
+brown_spot_803,Brown Spot,Leaf Smut,0.1489,0.5497
+brown_spot_943,Brown Spot,Leaf Smut,0.1498,0.48
+healthy_10,Healthy,Leaf Smut,0.15,0.4837
+brown_spot_119,Brown Spot,Leaf Smut,0.15,0.5366
+blast_382,Blast,Leaf Smut,0.1506,0.7563
+blast_645,Blast,Leaf Smut,0.1508,0.3922
+brown_spot_1174,Brown Spot,Blast,0.1522,0.7236
+blast_1099,Blast,Leaf Smut,0.1524,0.6267
+sheath_blight_1640,Sheath Blight,Blast,0.1528,0.5143
+rice_tungro_925,Rice Tungro,Blast,0.1528,0.6932
+brown_spot_946,Brown Spot,Leaf Smut,0.1529,0.5489
+blast_260,Blast,Leaf Smut,0.153,0.4202
+blast_1165,Blast,Brown Spot,0.1532,0.6166
+leaf_smut_697,Leaf Smut,Brown Spot,0.1545,0.6865
+blast_270,Blast,Brown Spot,0.1546,0.7451
+healthy_1259,Healthy,Leaf Smut,0.1546,0.5351
+healthy_1361,Healthy,Brown Spot,0.1559,0.7066
+rice_tungro_600,Rice Tungro,Leaf Smut,0.1559,0.4215
+blast_980,Blast,Brown Spot,0.156,0.7695
+blast_1183,Blast,Brown Spot,0.1561,0.673
+rice_tungro_2195,Rice Tungro,Blast,0.1562,0.7083
+brown_spot_520,Brown Spot,Leaf Smut,0.1573,0.7033
+rice_tungro_1457,Rice Tungro,Brown Spot,0.1575,0.6154
+brown_spot_550,Brown Spot,Leaf Smut,0.1578,0.5834
+rice_tungro_2050,Rice Tungro,Blast,0.1579,0.5262
+leaf_smut_502,Leaf Smut,Brown Spot,0.158,0.7286
+leaf_smut_421,Leaf Smut,Brown Spot,0.1584,0.6625
+leaf_smut_504,Leaf Smut,Brown Spot,0.1585,0.7366
+rice_tungro_303,Rice Tungro,Blast,0.1585,0.7621
+brown_spot_128,Brown Spot,Blast,0.1588,0.7122
+blast_1091,Blast,Leaf Smut,0.1591,0.6218
+leaf_smut_497,Leaf Smut,Brown Spot,0.1595,0.7416
+healthy_722,Healthy,Brown Spot,0.1597,0.6566
+leaf_smut_468,Leaf Smut,Brown Spot,0.1598,0.6084
+rice_tungro_152,Rice Tungro,Blast,0.1601,0.7279
+leaf_smut_503,Leaf Smut,Brown Spot,0.1602,0.7586
+healthy_1312,Healthy,Brown Spot,0.1602,0.7011
+rice_tungro_1419,Rice Tungro,Brown Spot,0.1604,0.6617
+rice_tungro_2194,Rice Tungro,Blast,0.162,0.6664
+brown_spot_386,Brown Spot,Blast,0.1622,0.5153
+blast_1277,Blast,Brown Spot,0.1644,0.6801
+sheath_blight_1576,Sheath Blight,Leaf Smut,0.1645,0.4016
+healthy_41,Healthy,Leaf Smut,0.1646,0.5277
+healthy_1388,Healthy,Brown Spot,0.1648,0.7515
+sheath_blight_1636,Sheath Blight,Blast,0.1649,0.6297
+brown_spot_61,Brown Spot,Leaf Smut,0.1649,0.5891
+healthy_1323,Healthy,Brown Spot,0.1652,0.7114
+sheath_blight_1579,Sheath Blight,Leaf Smut,0.1658,0.4148
+leaf_smut_314,Leaf Smut,Brown Spot,0.1664,0.662
+blast_1270,Blast,Brown Spot,0.1668,0.7153
+rice_tungro_1881,Rice Tungro,Brown Spot,0.1674,0.691
+blast_1223,Blast,Brown Spot,0.1676,0.6884
+blast_1289,Blast,Rice Tungro,0.1684,0.7096
+blast_191,Blast,Rice Tungro,0.1689,0.7391
+brown_spot_21,Brown Spot,Leaf Smut,0.1689,0.5508
+blast_309,Blast,Leaf Smut,0.1693,0.7391
+blast_615,Blast,Leaf Smut,0.1701,0.5089
+healthy_1320,Healthy,Brown Spot,0.1714,0.7111
+rice_tungro_1725,Rice Tungro,Brown Spot,0.1721,0.7391
+brown_spot_646,Brown Spot,Rice Tungro,0.1722,0.7376
+blast_1097,Blast,Leaf Smut,0.1722,0.6499
+blast_1222,Blast,Brown Spot,0.1724,0.7101
+blast_630,Blast,Rice Tungro,0.1727,0.7221
+healthy_1261,Healthy,Leaf Smut,0.1731,0.4359
+leaf_smut_287,Leaf Smut,Brown Spot,0.1737,0.618
+brown_spot_211,Brown Spot,Leaf Smut,0.1741,0.7165
+leaf_smut_250,Leaf Smut,Brown Spot,0.1742,0.6826
+sheath_blight_535,Sheath Blight,Leaf Smut,0.1742,0.3932
+rice_tungro_1874,Rice Tungro,Brown Spot,0.1744,0.7661
+healthy_1321,Healthy,Brown Spot,0.1745,0.7041
+healthy_1313,Healthy,Brown Spot,0.1753,0.6401
+rice_tungro_1424,Rice Tungro,Brown Spot,0.1754,0.6649
+rice_tungro_2048,Rice Tungro,Blast,0.1763,0.5976
+rice_tungro_2047,Rice Tungro,Blast,0.1763,0.5836
+blast_1096,Blast,Leaf Smut,0.1763,0.6089
+healthy_1295,Healthy,Leaf Smut,0.1773,0.4597
+sheath_blight_1637,Sheath Blight,Blast,0.1773,0.6024
+blast_890,Blast,Brown Spot,0.1774,0.6829
+healthy_687,Healthy,Brown Spot,0.1777,0.6448
+leaf_smut_670,Leaf Smut,Brown Spot,0.1781,0.6463
+blast_616,Blast,Leaf Smut,0.1781,0.4533
+rice_tungro_1724,Rice Tungro,Brown Spot,0.1788,0.7017
+brown_spot_2136,Brown Spot,Rice Tungro,0.1792,0.7068
+rice_tungro_110,Rice Tungro,Blast,0.1795,0.7335
+blast_310,Blast,Leaf Smut,0.18,0.7144
+rice_tungro_335,Rice Tungro,Brown Spot,0.1802,0.6361
+blast_141,Blast,Leaf Smut,0.1809,0.6282
+blast_1101,Blast,Leaf Smut,0.181,0.6239
+sheath_blight_1574,Sheath Blight,Leaf Smut,0.1824,0.4869
+brown_spot_855,Brown Spot,Blast,0.1829,0.5365
+brown_spot_229,Brown Spot,Leaf Smut,0.183,0.6355
+blast_262,Blast,Leaf Smut,0.1836,0.7036
+brown_spot_163,Brown Spot,Leaf Smut,0.1846,0.6237
+healthy_1314,Healthy,Brown Spot,0.1846,0.6979
+brown_spot_181,Brown Spot,Leaf Smut,0.1847,0.6009
+leaf_smut_678,Leaf Smut,Blast,0.185,0.5738
+healthy_1311,Healthy,Brown Spot,0.1851,0.6157
+rice_tungro_1398,Rice Tungro,Blast,0.1852,0.7408
+brown_spot_628,Brown Spot,Leaf Smut,0.1854,0.4717
+rice_tungro_1923,Rice Tungro,Brown Spot,0.1856,0.6648
+brown_spot_1070,Brown Spot,Blast,0.1862,0.6515
+brown_spot_7,Brown Spot,Blast,0.1877,0.6701
+brown_spot_1071,Brown Spot,Blast,0.1878,0.6166
+brown_spot_676,Brown Spot,Leaf Smut,0.1881,0.4241
+sheath_blight_1624,Sheath Blight,Blast,0.1884,0.515
+brown_spot_825,Brown Spot,Leaf Smut,0.1886,0.3922
+blast_651,Blast,Leaf Smut,0.1886,0.3961
+rice_tungro_1924,Rice Tungro,Brown Spot,0.1893,0.6829
+leaf_smut_495,Leaf Smut,Brown Spot,0.1894,0.7177
+brown_spot_1981,Brown Spot,Blast,0.1895,0.648
+blast_887,Blast,Leaf Smut,0.1895,0.6596
+leaf_smut_510,Leaf Smut,Brown Spot,0.1904,0.733
+blast_1020,Blast,Brown Spot,0.1908,0.6217
+leaf_smut_508,Leaf Smut,Brown Spot,0.1919,0.7213
+leaf_smut_200,Leaf Smut,Brown Spot,0.1925,0.6638
+brown_spot_1485,Brown Spot,Rice Tungro,0.1925,0.7291
+brown_spot_945,Brown Spot,Leaf Smut,0.1927,0.5325
+leaf_smut_685,Leaf Smut,Blast,0.1931,0.6944
+leaf_smut_138,Leaf Smut,Brown Spot,0.1941,0.6817
+leaf_smut_499,Leaf Smut,Brown Spot,0.1954,0.6827
+leaf_smut_192,Leaf Smut,Blast,0.1958,0.6581
+rice_tungro_2153,Rice Tungro,Brown Spot,0.1966,0.6347
+blast_1220,Blast,Brown Spot,0.1974,0.6675
+blast_1092,Blast,Leaf Smut,0.1975,0.5575
+brown_spot_1599,Brown Spot,Rice Tungro,0.1975,0.7157
+brown_spot_932,Brown Spot,Leaf Smut,0.1981,0.6545
+blast_1093,Blast,Leaf Smut,0.1986,0.6222
+brown_spot_168,Brown Spot,Leaf Smut,0.199,0.656
+blast_905,Blast,Leaf Smut,0.1996,0.3845
+rice_tungro_427,Rice Tungro,Blast,0.2002,0.6403
+brown_spot_844,Brown Spot,Blast,0.2023,0.5463
+blast_336,Blast,Brown Spot,0.2038,0.6661
+brown_spot_949,Brown Spot,Leaf Smut,0.204,0.4689
+brown_spot_922,Brown Spot,Leaf Smut,0.2047,0.6569
+brown_spot_931,Brown Spot,Leaf Smut,0.2054,0.671
+blast_614,Blast,Leaf Smut,0.2054,0.4808
+brown_spot_190,Brown Spot,Leaf Smut,0.2057,0.4845
+brown_spot_1563,Brown Spot,Leaf Smut,0.2066,0.6678
+blast_629,Blast,Rice Tungro,0.2072,0.711
+blast_1221,Blast,Brown Spot,0.2076,0.6252
+leaf_smut_477,Leaf Smut,Brown Spot,0.2084,0.648
+brown_spot_831,Brown Spot,Leaf Smut,0.2098,0.5357
+sheath_blight_11,Sheath Blight,Blast,0.2099,0.6325
+brown_spot_654,Brown Spot,Blast,0.2108,0.5717
+rice_tungro_284,Rice Tungro,Blast,0.2109,0.6905
+brown_spot_669,Brown Spot,Leaf Smut,0.2111,0.7008
+brown_spot_1069,Brown Spot,Blast,0.2117,0.6586
+blast_617,Blast,Leaf Smut,0.2123,0.5141
+healthy_1258,Healthy,Leaf Smut,0.2138,0.4544
+brown_spot_1270,Brown Spot,Blast,0.2161,0.6775
+brown_spot_130,Brown Spot,Blast,0.2164,0.5632
+blast_142,Blast,Leaf Smut,0.2183,0.4278
+brown_spot_667,Brown Spot,Leaf Smut,0.2186,0.398
+rice_tungro_1880,Rice Tungro,Brown Spot,0.2186,0.6276
+brown_spot_241,Brown Spot,Leaf Smut,0.219,0.608
+brown_spot_866,Brown Spot,Leaf Smut,0.2195,0.5377
+blast_754,Blast,Brown Spot,0.2198,0.6102
+healthy_22,Healthy,Leaf Smut,0.2208,0.4161
+rice_tungro_1922,Rice Tungro,Brown Spot,0.2212,0.6188
+rice_tungro_1459,Rice Tungro,Brown Spot,0.2212,0.6874
+brown_spot_750,Brown Spot,Leaf Smut,0.2213,0.6933
+brown_spot_193,Brown Spot,Leaf Smut,0.222,0.6528
+blast_192,Blast,Leaf Smut,0.2226,0.6506
+blast_1106,Blast,Leaf Smut,0.223,0.5793
+brown_spot_199,Brown Spot,Leaf Smut,0.2232,0.6793
+rice_tungro_1426,Rice Tungro,Brown Spot,0.2238,0.6175
+brown_spot_99,Brown Spot,Leaf Smut,0.224,0.4679
+brown_spot_58,Brown Spot,Leaf Smut,0.2254,0.5525
+rice_tungro_1723,Rice Tungro,Brown Spot,0.2258,0.6384
+leaf_smut_253,Leaf Smut,Brown Spot,0.2269,0.6673
+rice_tungro_1921,Rice Tungro,Brown Spot,0.2272,0.6431
+rice_tungro_2187,Rice Tungro,Brown Spot,0.2273,0.6783
+brown_spot_19,Brown Spot,Blast,0.2276,0.593
+healthy_874,Healthy,Leaf Smut,0.2283,0.3746
+brown_spot_1271,Brown Spot,Blast,0.2286,0.6518
+brown_spot_1055,Brown Spot,Blast,0.2287,0.5196
+sheath_blight_567,Sheath Blight,Brown Spot,0.2287,0.6576
+sheath_blight_1573,Sheath Blight,Leaf Smut,0.2291,0.4443
+brown_spot_653,Brown Spot,Blast,0.2293,0.5592
+brown_spot_47,Brown Spot,Leaf Smut,0.2301,0.5046
+rice_tungro_1877,Rice Tungro,Brown Spot,0.2303,0.7048
+blast_127,Blast,Leaf Smut,0.2306,0.618
+brown_spot_340,Brown Spot,Blast,0.2311,0.5441
+leaf_smut_652,Leaf Smut,Brown Spot,0.2313,0.6346
+brown_spot_801,Brown Spot,Leaf Smut,0.2331,0.3816
+brown_spot_867,Brown Spot,Leaf Smut,0.2332,0.597
+blast_1209,Blast,Brown Spot,0.2341,0.68
+brown_spot_939,Brown Spot,Leaf Smut,0.2355,0.3851
+brown_spot_745,Brown Spot,Leaf Smut,0.2358,0.674
+blast_1105,Blast,Leaf Smut,0.2362,0.535
+brown_spot_835,Brown Spot,Blast,0.2367,0.5061
+leaf_smut_498,Leaf Smut,Brown Spot,0.2369,0.6658
+blast_18,Blast,Leaf Smut,0.237,0.6449
+blast_1102,Blast,Leaf Smut,0.2384,0.5668
+leaf_smut_687,Leaf Smut,Blast,0.2393,0.5663
+blast_694,Blast,Leaf Smut,0.2418,0.6463
+brown_spot_515,Brown Spot,Leaf Smut,0.2426,0.5144
+brown_spot_902,Brown Spot,Leaf Smut,0.243,0.5126
+brown_spot_435,Brown Spot,Leaf Smut,0.2437,0.6033
+blast_243,Blast,Leaf Smut,0.2441,0.5038
+brown_spot_826,Brown Spot,Leaf Smut,0.2448,0.4237
+leaf_smut_171,Leaf Smut,Brown Spot,0.2449,0.6145
+brown_spot_198,Brown Spot,Blast,0.245,0.6055
+rice_tungro_651,Rice Tungro,Blast,0.2471,0.5274
+leaf_smut_391,Leaf Smut,Brown Spot,0.2474,0.6374
+leaf_smut_9,Leaf Smut,Blast,0.2484,0.6365
+blast_1103,Blast,Leaf Smut,0.2507,0.549
+rice_tungro_521,Rice Tungro,Brown Spot,0.2507,0.6104
+brown_spot_89,Brown Spot,Leaf Smut,0.2509,0.395
+brown_spot_352,Brown Spot,Blast,0.251,0.617
+blast_1094,Blast,Leaf Smut,0.2526,0.6191
+brown_spot_747,Brown Spot,Leaf Smut,0.2537,0.6326
+blast_162,Blast,Leaf Smut,0.255,0.4584
+blast_1095,Blast,Leaf Smut,0.2556,0.5883
+rice_tungro_529,Rice Tungro,Blast,0.2563,0.5987
+brown_spot_240,Brown Spot,Leaf Smut,0.2571,0.4758
+brown_spot_1553,Brown Spot,Leaf Smut,0.259,0.6303
+leaf_smut_114,Leaf Smut,Blast,0.2601,0.5905
+brown_spot_396,Brown Spot,Blast,0.2619,0.6095
+blast_380,Blast,Leaf Smut,0.2626,0.3866
+brown_spot_892,Brown Spot,Leaf Smut,0.2629,0.5147
+brown_spot_746,Brown Spot,Leaf Smut,0.2632,0.6311
+rice_tungro_21,Rice Tungro,Blast,0.2635,0.6294
+rice_tungro_1878,Rice Tungro,Brown Spot,0.2636,0.6651
+healthy_1390,Healthy,Brown Spot,0.2636,0.6573
+blast_886,Blast,Leaf Smut,0.2637,0.6244
+rice_tungro_16,Rice Tungro,Blast,0.2646,0.5381
+blast_783,Blast,Leaf Smut,0.2649,0.3893
+leaf_smut_390,Leaf Smut,Brown Spot,0.265,0.6333
+brown_spot_941,Brown Spot,Leaf Smut,0.2655,0.4036
+brown_spot_748,Brown Spot,Leaf Smut,0.266,0.6114
+brown_spot_868,Brown Spot,Leaf Smut,0.2664,0.5148
+brown_spot_365,Brown Spot,Leaf Smut,0.2673,0.4911
+rice_tungro_2186,Rice Tungro,Brown Spot,0.2677,0.6268
+brown_spot_940,Brown Spot,Leaf Smut,0.2682,0.4238
+blast_1100,Blast,Leaf Smut,0.2685,0.5409
+blast_215,Blast,Leaf Smut,0.2696,0.62
+brown_spot_59,Brown Spot,Leaf Smut,0.2699,0.5873
+rice_tungro_26,Rice Tungro,Blast,0.2702,0.5985
+brown_spot_2100,Brown Spot,Blast,0.2703,0.5418
+brown_spot_796,Brown Spot,Leaf Smut,0.2707,0.5142
+rice_tungro_1397,Rice Tungro,Blast,0.2715,0.6512
+blast_222,Blast,Leaf Smut,0.2719,0.566
+brown_spot_91,Brown Spot,Blast,0.2726,0.5852
+brown_spot_938,Brown Spot,Leaf Smut,0.273,0.3785
+brown_spot_925,Brown Spot,Leaf Smut,0.2732,0.579
+blast_950,Blast,Brown Spot,0.2738,0.6146
+blast_96,Blast,Leaf Smut,0.2742,0.4937
+rice_tungro_252,Rice Tungro,Brown Spot,0.2745,0.6208
+blast_1210,Blast,Brown Spot,0.2747,0.6217
+brown_spot_924,Brown Spot,Leaf Smut,0.2749,0.5448
+brown_spot_692,Brown Spot,Leaf Smut,0.2752,0.3894
+blast_608,Blast,Leaf Smut,0.2753,0.4974
+blast_289,Blast,Brown Spot,0.2757,0.6074
+brown_spot_2101,Brown Spot,Blast,0.2762,0.5537
+rice_tungro_20,Rice Tungro,Blast,0.2769,0.662
+brown_spot_862,Brown Spot,Leaf Smut,0.2769,0.5113
+blast_1181,Blast,Brown Spot,0.2775,0.6358
+blast_206,Blast,Leaf Smut,0.2782,0.4447
+rice_tungro_751,Rice Tungro,Blast,0.2782,0.6218
+blast_883,Blast,Leaf Smut,0.2793,0.6123
+brown_spot_865,Brown Spot,Leaf Smut,0.2796,0.536
+leaf_smut_178,Leaf Smut,Brown Spot,0.2796,0.6237
+brown_spot_863,Brown Spot,Leaf Smut,0.2806,0.5573
+leaf_smut_35,Leaf Smut,Brown Spot,0.2808,0.6316
+blast_860,Blast,Leaf Smut,0.2811,0.5441
+blast_283,Blast,Brown Spot,0.2813,0.6398
+brown_spot_399,Brown Spot,Leaf Smut,0.2828,0.6188
+healthy_711,Healthy,Leaf Smut,0.2829,0.4
+blast_609,Blast,Leaf Smut,0.284,0.5292
+blast_922,Blast,Leaf Smut,0.2847,0.6015
+blast_873,Blast,Leaf Smut,0.2866,0.4266
+brown_spot_1987,Brown Spot,Blast,0.2867,0.5756
+blast_881,Blast,Leaf Smut,0.2873,0.595
+brown_spot_129,Brown Spot,Leaf Smut,0.289,0.4316
+brown_spot_107,Brown Spot,Leaf Smut,0.289,0.579
+brown_spot_521,Brown Spot,Leaf Smut,0.2892,0.5442
+blast_180,Blast,Leaf Smut,0.29,0.5468
+brown_spot_1985,Brown Spot,Blast,0.2911,0.5614
+brown_spot_1983,Brown Spot,Blast,0.2919,0.6094
+brown_spot_106,Brown Spot,Leaf Smut,0.2925,0.405
+brown_spot_926,Brown Spot,Leaf Smut,0.2943,0.5792
+blast_885,Blast,Leaf Smut,0.2944,0.6091
+blast_882,Blast,Leaf Smut,0.2954,0.6038
+blast_279,Blast,Leaf Smut,0.2965,0.5532
+blast_493,Blast,Brown Spot,0.2969,0.623
+brown_spot_927,Brown Spot,Leaf Smut,0.2973,0.5742
+rice_tungro_1875,Rice Tungro,Brown Spot,0.2976,0.6359
+brown_spot_798,Brown Spot,Leaf Smut,0.2977,0.4462
+rice_tungro_2188,Rice Tungro,Brown Spot,0.298,0.6257
+blast_926,Blast,Brown Spot,0.2982,0.6217
+blast_527,Blast,Leaf Smut,0.2994,0.52
+blast_372,Blast,Leaf Smut,0.3,0.478
+healthy_1389,Healthy,Brown Spot,0.3015,0.6095
+brown_spot_560,Brown Spot,Leaf Smut,0.3018,0.5812
+brown_spot_947,Brown Spot,Leaf Smut,0.3033,0.4197
+blast_20,Blast,Leaf Smut,0.3034,0.5792
+brown_spot_1068,Brown Spot,Blast,0.3037,0.5572
+brown_spot_375,Brown Spot,Leaf Smut,0.3048,0.5473
+brown_spot_895,Brown Spot,Leaf Smut,0.3062,0.4732
+brown_spot_2066,Brown Spot,Blast,0.3062,0.5129
+brown_spot_1986,Brown Spot,Blast,0.3071,0.5316
+brown_spot_1269,Brown Spot,Blast,0.3082,0.55
+brown_spot_861,Brown Spot,Leaf Smut,0.3084,0.5201
+blast_856,Blast,Leaf Smut,0.3085,0.4707
+brown_spot_749,Brown Spot,Leaf Smut,0.3091,0.5491
+blast_364,Blast,Leaf Smut,0.3124,0.4901
+brown_spot_893,Brown Spot,Leaf Smut,0.3124,0.4629
+rice_tungro_153,Rice Tungro,Blast,0.3136,0.5361
+leaf_smut_101,Leaf Smut,Blast,0.3141,0.5747
+blast_880,Blast,Leaf Smut,0.3145,0.5499
+brown_spot_864,Brown Spot,Leaf Smut,0.316,0.519
+rice_tungro_1876,Rice Tungro,Brown Spot,0.3165,0.6123
+rice_tungro_214,Rice Tungro,Blast,0.3166,0.6303
+brown_spot_800,Brown Spot,Leaf Smut,0.3167,0.4609
+brown_spot_434,Brown Spot,Leaf Smut,0.3173,0.4325
+blast_872,Blast,Leaf Smut,0.3188,0.3931
+blast_146,Blast,Leaf Smut,0.3212,0.5397
+brown_spot_343,Brown Spot,Blast,0.3226,0.5317
+blast_17,Blast,Leaf Smut,0.3261,0.5657
+rice_tungro_1733,Rice Tungro,Blast,0.328,0.5544
+brown_spot_571,Brown Spot,Blast,0.328,0.5971
+leaf_smut_29,Leaf Smut,Blast,0.3284,0.5404
+blast_306,Blast,Leaf Smut,0.3292,0.417
+brown_spot_1982,Brown Spot,Blast,0.3298,0.5062
+brown_spot_407,Brown Spot,Leaf Smut,0.3302,0.4239
+rice_tungro_147,Rice Tungro,Blast,0.3311,0.5622
+brown_spot_762,Brown Spot,Leaf Smut,0.3316,0.5238
+blast_100,Blast,Leaf Smut,0.3366,0.5699
+healthy_960,Healthy,Leaf Smut,0.3368,0.4437
+brown_spot_744,Brown Spot,Leaf Smut,0.3376,0.4686
+brown_spot_741,Brown Spot,Leaf Smut,0.338,0.4816
+blast_101,Blast,Leaf Smut,0.339,0.4863
+brown_spot_594,Brown Spot,Blast,0.3394,0.5442
+leaf_smut_635,Leaf Smut,Blast,0.3399,0.534
+brown_spot_327,Brown Spot,Blast,0.3409,0.5133
+blast_830,Blast,Leaf Smut,0.3417,0.4615
+healthy_1260,Healthy,Leaf Smut,0.3423,0.4649
+brown_spot_928,Brown Spot,Leaf Smut,0.3425,0.5389
+blast_884,Blast,Leaf Smut,0.3439,0.5348
+brown_spot_691,Brown Spot,Leaf Smut,0.3448,0.4303
+brown_spot_439,Brown Spot,Leaf Smut,0.3464,0.5103
+brown_spot_478,Brown Spot,Leaf Smut,0.3475,0.4093
+brown_spot_743,Brown Spot,Leaf Smut,0.3498,0.5045
+brown_spot_379,Brown Spot,Leaf Smut,0.3518,0.5525
+blast_86,Blast,Leaf Smut,0.352,0.4093
+brown_spot_923,Brown Spot,Leaf Smut,0.3526,0.5181
+brown_spot_252,Brown Spot,Leaf Smut,0.3529,0.4784
+brown_spot_1320,Brown Spot,Blast,0.3548,0.5447
+brown_spot_15,Brown Spot,Leaf Smut,0.355,0.509
+blast_394,Blast,Leaf Smut,0.3612,0.3838
+brown_spot_1565,Brown Spot,Leaf Smut,0.3617,0.4762
+blast_834,Blast,Leaf Smut,0.3625,0.4149
+brown_spot_1114,Brown Spot,Blast,0.3627,0.5146
+brown_spot_690,Brown Spot,Leaf Smut,0.3642,0.449
+brown_spot_410,Brown Spot,Leaf Smut,0.3642,0.5502
+brown_spot_1748,Brown Spot,Blast,0.3701,0.5636
+rice_tungro_855,Rice Tungro,Blast,0.3728,0.5539
+blast_851,Blast,Leaf Smut,0.3729,0.3878
+blast_921,Blast,Leaf Smut,0.3742,0.513
+brown_spot_930,Brown Spot,Leaf Smut,0.3785,0.4904
+rice_tungro_39,Rice Tungro,Blast,0.3787,0.5609
+blast_607,Blast,Leaf Smut,0.3799,0.4468
+blast_833,Blast,Leaf Smut,0.3841,0.3841
+blast_311,Blast,Leaf Smut,0.3858,0.4173
+brown_spot_742,Brown Spot,Leaf Smut,0.3863,0.5045
+brown_spot_695,Brown Spot,Leaf Smut,0.3867,0.4796
+blast_831,Blast,Leaf Smut,0.3868,0.4236
+brown_spot_189,Brown Spot,Leaf Smut,0.3922,0.3962
+brown_spot_929,Brown Spot,Leaf Smut,0.3937,0.4809
+rice_tungro_11,Rice Tungro,Blast,0.3948,0.5036
+blast_405,Blast,Leaf Smut,0.3963,0.3963
+brown_spot_133,Brown Spot,Leaf Smut,0.3995,0.4747
+brown_spot_1325,Brown Spot,Blast,0.4011,0.5307
+brown_spot_693,Brown Spot,Leaf Smut,0.4023,0.4925
+brown_spot_286,Brown Spot,Leaf Smut,0.4025,0.4691
+brown_spot_1067,Brown Spot,Blast,0.4035,0.5056
+brown_spot_539,Brown Spot,Leaf Smut,0.4038,0.4688
+blast_818,Blast,Leaf Smut,0.4046,0.4077
+brown_spot_361,Brown Spot,Leaf Smut,0.4088,0.4598
+brown_spot_830,Brown Spot,Leaf Smut,0.4103,0.4103
+brown_spot_115,Brown Spot,Leaf Smut,0.4193,0.4193
+blast_858,Blast,Leaf Smut,0.4233,0.465
+brown_spot_120,Brown Spot,Leaf Smut,0.427,0.427
+blast_121,Blast,Leaf Smut,0.4272,0.4314
+brown_spot_413,Brown Spot,Leaf Smut,0.4326,0.4326
+blast_15,Blast,Leaf Smut,0.4342,0.4342
+brown_spot_466,Brown Spot,Leaf Smut,0.4397,0.4397
+brown_spot_666,Brown Spot,Leaf Smut,0.4423,0.4551
+brown_spot_1648,Brown Spot,Leaf Smut,0.446,0.446
+brown_spot_122,Brown Spot,Leaf Smut,0.4465,0.4465
+blast_857,Blast,Leaf Smut,0.4481,0.4481
+brown_spot_145,Brown Spot,Leaf Smut,0.45,0.45
+brown_spot_465,Brown Spot,Leaf Smut,0.4504,0.4504
+brown_spot_295,Brown Spot,Leaf Smut,0.4552,0.4552
+brown_spot_362,Brown Spot,Leaf Smut,0.4623,0.4623
+brown_spot_109,Brown Spot,Leaf Smut,0.4669,0.4669
+blast_220,Blast,Leaf Smut,0.4701,0.4701
+brown_spot_389,Brown Spot,Leaf Smut,0.4733,0.4733
+blast_22,Blast,Leaf Smut,0.4812,0.4812
+blast_789,Blast,Leaf Smut,0.4838,0.4838
+blast_253,Blast,Leaf Smut,0.4863,0.4863
+brown_spot_17,Brown Spot,Leaf Smut,0.4935,0.4935
+brown_spot_260,Brown Spot,Leaf Smut,0.4963,0.4963
+brown_spot_694,Brown Spot,Leaf Smut,0.4979,0.4979
+healthy_945,Healthy,Leaf Smut,0.4991,0.4991
+brown_spot_529,Brown Spot,Leaf Smut,0.5052,0.5052
+brown_spot_360,Brown Spot,Leaf Smut,0.5082,0.5082
+brown_spot_1180,Brown Spot,Leaf Smut,0.5101,0.5101
+brown_spot_1649,Brown Spot,Leaf Smut,0.5202,0.5202
+brown_spot_72,Brown Spot,Leaf Smut,0.5247,0.5247
+brown_spot_10,Brown Spot,Leaf Smut,0.531,0.531
+healthy_947,Healthy,Leaf Smut,0.5596,0.5596

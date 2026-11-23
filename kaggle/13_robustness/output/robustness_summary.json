@@ -1,0 +1,240 @@
+{
+ "label_noise": [
+  {
+   "model": "ConvNeXtV2-T",
+   "f1_all": 0.7510744007577251,
+   "f1_clean": 0.7582407521989903,
+   "change": 0.007166351441265206,
+   "ch_lo": 0.004566046271913376,
+   "ch_hi": 0.010141555470837728,
+   "p": 0.0005,
+   "flagged_acc_folder": 0.32608695652173914,
+   "flagged_acc_partner": 0.47282608695652173,
+   "flagged_other": 0.20108695652173914,
+   "acc_unflagged": 0.7853938445487741,
+   "p_holm": 0.0035,
+   "rank_all": 1,
+   "rank_clean": 1
+  },
+  {
+   "model": "Swin-T",
+   "f1_all": 0.7440001603592034,
+   "f1_clean": 0.7503999440593736,
+   "change": 0.006399783700170247,
+   "ch_lo": 0.0038322992401024743,
+   "ch_hi": 0.009273552275168783,
+   "p": 0.0005,
+   "flagged_acc_folder": 0.375,
+   "flagged_acc_partner": 0.45108695652173914,
+   "flagged_other": 0.17391304347826086,
+   "acc_unflagged": 0.7819509650495566,
+   "p_holm": 0.0035,
+   "rank_all": 2,
+   "rank_clean": 2
+  },
+  {
+   "model": "DINOv2 ViT-S",
+   "f1_all": 0.7291944693956677,
+   "f1_clean": 0.7350533710120314,
+   "change": 0.00585890161636371,
+   "ch_lo": 0.0031183665792082816,
+   "ch_hi": 0.009061367235653097,
+   "p": 0.0005,
+   "flagged_acc_folder": 0.3858695652173913,
+   "flagged_acc_partner": 0.4782608695652174,
+   "flagged_other": 0.13586956521739124,
+   "acc_unflagged": 0.7728742827334376,
+   "p_holm": 0.0035,
+   "rank_all": 3,
+   "rank_clean": 3
+  },
+  {
+   "model": "ResNet-50",
+   "f1_all": 0.728360310722087,
+   "f1_clean": 0.7344076210432554,
+   "change": 0.006047310321168453,
+   "ch_lo": 0.0033459346699475255,
+   "ch_hi": 0.00908739927685037,
+   "p": 0.0005,
+   "flagged_acc_folder": 0.375,
+   "flagged_acc_partner": 0.43478260869565216,
+   "flagged_other": 0.19021739130434784,
+   "acc_unflagged": 0.7782994261867501,
+   "p_holm": 0.0035,
+   "rank_all": 4,
+   "rank_clean": 4
+  },
+  {
+   "model": "EfficientNetV2-S",
+   "f1_all": 0.7051193571794313,
+   "f1_clean": 0.7112884562162738,
+   "change": 0.006169099036842485,
+   "ch_lo": 0.0037939012716467963,
+   "ch_hi": 0.009007978763932643,
+   "p": 0.0005,
+   "flagged_acc_folder": 0.33695652173913043,
+   "flagged_acc_partner": 0.5597826086956522,
+   "flagged_other": 0.1032608695652174,
+   "acc_unflagged": 0.7471048513302034,
+   "p_holm": 0.0035,
+   "rank_all": 5,
+   "rank_clean": 5
+  },
+  {
+   "model": "EfficientNet-B0",
+   "f1_all": 0.6504680581778971,
+   "f1_clean": 0.6578660103860023,
+   "change": 0.007397952208105241,
+   "ch_lo": 0.004933352774469097,
+   "ch_hi": 0.010108005744435497,
+   "p": 0.0005,
+   "flagged_acc_folder": 0.25,
+   "flagged_acc_partner": 0.5815217391304348,
+   "flagged_other": 0.1684782608695652,
+   "acc_unflagged": 0.7017214397496088,
+   "p_holm": 0.0035,
+   "rank_all": 6,
+   "rank_clean": 6
+  },
+  {
+   "model": "MobileNetV3-L",
+   "f1_all": 0.6485566183471247,
+   "f1_clean": 0.6542183940573747,
+   "change": 0.00566177571024995,
+   "ch_lo": 0.0030391112323451485,
+   "ch_hi": 0.00820824237210933,
+   "p": 0.0005,
+   "flagged_acc_folder": 0.30434782608695654,
+   "flagged_acc_partner": 0.5652173913043478,
+   "flagged_other": 0.13043478260869568,
+   "acc_unflagged": 0.6999478351591027,
+   "p_holm": 0.0035,
+   "rank_all": 7,
+   "rank_clean": 7
+  }
+ ],
+ "kendall_tau": 1.0,
+ "clean_retrain": {
+  "f1_trained_with": 0.7582407521989903,
+  "f1_trained_without": 0.7533163823961061,
+  "delta": -0.004924369802884243,
+  "ci_lo": -0.015728597927547393,
+  "ci_hi": 0.005764709393373812,
+  "p": 0.397,
+  "per_class_delta": {
+   "Healthy": -0.0036343642298583,
+   "Blast": 0.008703982030488722,
+   "BrownSpot": -0.004252772774670621,
+   "LeafSmut": -0.03358642832349884,
+   "Tungro": 0.0008187957997400908,
+   "ShBlight": 0.002404568680492991
+  },
+  "seed_f1_clean": [
+   0.7582407521989903,
+   0.7419117524438134,
+   0.7560146854794355
+  ],
+  "seed_sd": 0.008855171052853076,
+  "outside_seed_range": false,
+  "verdict": "no effect beyond seed noise"
+ },
+ "seed_summary": [
+  {
+   "model": "ConvNeXtV2-T",
+   "mean": 0.745128579694903,
+   "std": 0.008428126427699988,
+   "min": 0.7354834338560429,
+   "max": 0.7510744007577251,
+   "count": 3,
+   "seed_ensemble_f1": 0.7582520407484051
+  },
+  {
+   "model": "Swin-T",
+   "mean": 0.7428708248685384,
+   "std": 0.0038471186891715784,
+   "min": 0.7385854349862121,
+   "max": 0.7460268792602,
+   "count": 3,
+   "seed_ensemble_f1": 0.7573446911110469
+  },
+  {
+   "model": "ResNet-50",
+   "mean": 0.7181824939453594,
+   "std": 0.009027174497646452,
+   "min": 0.7111445053494414,
+   "max": 0.728360310722087,
+   "count": 3,
+   "seed_ensemble_f1": 0.7234595187736858
+  }
+ ],
+ "pairwise": [
+  {
+   "a": "ConvNeXtV2-T",
+   "b": "Swin-T",
+   "delta": 0.0022577548263645886,
+   "ci_lo": -0.007905838839284385,
+   "ci_hi": 0.012207116451826485,
+   "p": 0.667,
+   "per_seed": [
+    0.0070742403985217805,
+    -0.010543445404157081,
+    0.010242469484729066
+   ],
+   "same_sign": false,
+   "p_holm": 0.667,
+   "verdict": "tied"
+  },
+  {
+   "a": "ConvNeXtV2-T",
+   "b": "ResNet-50",
+   "delta": 0.026946085749543602,
+   "ci_lo": 0.011709851464135779,
+   "ci_hi": 0.04192304782721214,
+   "p": 0.0005,
+   "per_seed": [
+    0.02271409003563818,
+    0.024338928506601465,
+    0.033785238706391496
+   ],
+   "same_sign": true,
+   "p_holm": 0.0015,
+   "verdict": "different"
+  },
+  {
+   "a": "Swin-T",
+   "b": "ResNet-50",
+   "delta": 0.024688330923179014,
+   "ci_lo": 0.01269874059786118,
+   "ci_hi": 0.03664843851133047,
+   "p": 0.0005,
+   "per_seed": [
+    0.0156398496371164,
+    0.034882373910758546,
+    0.02354276922166243
+   ],
+   "same_sign": true,
+   "p_holm": 0.0015,
+   "verdict": "different"
+  }
+ ],
+ "anova_eta_sq": {
+  "C(model)": 0.4209155954190788,
+  "C(fold)": 0.03986832001598365,
+  "C(seed)": 0.061429091152873205,
+  "Residual": 0.47778699341206426
+ },
+ "summary": [
+  "Label noise: 139 cross-class near-duplicate pairs, 184 images (1.9%).",
+  "Re-scoring without them changes macro-F1 by +0.006 to +0.007; ranking Kendall tau = 1.00.",
+  "On flagged images models agree with the near-duplicate's (other) label 51% of the time on average.",
+  "Retraining ConvNeXtV2-T without them: -0.005 macro-F1 (95% CI -0.016 to +0.006, p = 0.397); seed SD 0.009 -> no effect beyond seed noise.",
+  "ConvNeXtV2-T: 3 seeds, mean macro-F1 0.745 (SD 0.008, range 0.735-0.751).",
+  "Swin-T: 3 seeds, mean macro-F1 0.743 (SD 0.004, range 0.739-0.746).",
+  "ResNet-50: 3 seeds, mean macro-F1 0.718 (SD 0.009, range 0.711-0.728).",
+  "ConvNeXtV2-T vs Swin-T: +0.002 seed-averaged (95% CI -0.008 to +0.012, Holm p = 0.667) -> tied.",
+  "ConvNeXtV2-T vs ResNet-50: +0.027 seed-averaged (95% CI +0.012 to +0.042, Holm p = 0.002) -> different.",
+  "Swin-T vs ResNet-50: +0.025 seed-averaged (95% CI +0.013 to +0.037, Holm p = 0.002) -> different.",
+  "Variance shares (eta-squared): model 0.42, fold 0.04, seed 0.06, Residual 0.48"
+ ],
+ "minutes": 409.39074648618697
+}

@@ -1,0 +1,7 @@
+{
+ "condition": "random split (P0)",
+ "fold": 1,
+ "minutes": 16.52110797961553,
+ "best_val_f1": 0.9044830032843348,
+ "test_macro_f1": 0.8953229478594835
+}

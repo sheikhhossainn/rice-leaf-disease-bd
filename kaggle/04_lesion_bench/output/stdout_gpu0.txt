@@ -1,0 +1,349 @@
+[   0.1m] images 9769, with boxes 7608, crop side median 96px
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   0.5m] [gpu0] == crop_convnextv2_t_f0: train 6956 val 875 test 1938
+[   0.5m] [gpu0]   crop_convnextv2_t_f0 ep 1 step 0/217 (0.1 min)
+/kaggle/working/rld_worker.py:148: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+[   1.7m] [gpu0]   crop_convnextv2_t_f0 ep 1 step 50/217 (1.2 min)
+[   2.6m] [gpu0]   crop_convnextv2_t_f0 ep 1 step 100/217 (2.2 min)
+[   3.4m] [gpu0]   crop_convnextv2_t_f0 ep 1 step 150/217 (3.0 min)
+[   4.1m] [gpu0]   crop_convnextv2_t_f0 ep 1 step 200/217 (3.7 min)
+[   5.0m] [gpu0]   crop_convnextv2_t_f0 ep  1 loss 1.5373 val_f1 0.4901
+[   7.6m] [gpu0]   crop_convnextv2_t_f0 ep  2 loss 1.2890 val_f1 0.6289
+[  10.2m] [gpu0]   crop_convnextv2_t_f0 ep  3 loss 1.2253 val_f1 0.5719
+[  12.8m] [gpu0]   crop_convnextv2_t_f0 ep  4 loss 1.1689 val_f1 0.5928
+[  15.3m] [gpu0]   crop_convnextv2_t_f0 ep  5 loss 1.1392 val_f1 0.6319
+[  17.9m] [gpu0]   crop_convnextv2_t_f0 ep  6 loss 1.0896 val_f1 0.6812
+[  20.5m] [gpu0]   crop_convnextv2_t_f0 ep  7 loss 1.0830 val_f1 0.6397
+[  23.1m] [gpu0]   crop_convnextv2_t_f0 ep  8 loss 1.0499 val_f1 0.6480
+[  25.7m] [gpu0]   crop_convnextv2_t_f0 ep  9 loss 1.0358 val_f1 0.6586
+[  28.3m] [gpu0]   crop_convnextv2_t_f0 ep 10 loss 1.0031 val_f1 0.6602
+[  30.8m] [gpu0]   crop_convnextv2_t_f0 ep 11 loss 0.9972 val_f1 0.6597
+[  33.4m] [gpu0]   crop_convnextv2_t_f0 ep 12 loss 0.9921 val_f1 0.6632
+[  34.6m] [gpu0]   TEST crop_convnextv2_t_f0: acc 0.6502 macroF1 0.5944 (34 min)
+[  34.6m] [gpu0] == crop_convnextv2_t_f2: train 7033 val 743 test 1993
+[  34.6m] [gpu0]   crop_convnextv2_t_f2 ep 1 step 0/219 (0.0 min)
+/kaggle/working/rld_worker.py:148: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+[  35.1m] [gpu0]   crop_convnextv2_t_f2 ep 1 step 50/219 (0.5 min)
+[  35.6m] [gpu0]   crop_convnextv2_t_f2 ep 1 step 100/219 (1.0 min)
+[  36.0m] [gpu0]   crop_convnextv2_t_f2 ep 1 step 150/219 (1.4 min)
+[  36.5m] [gpu0]   crop_convnextv2_t_f2 ep 1 step 200/219 (1.9 min)
+[  37.1m] [gpu0]   crop_convnextv2_t_f2 ep  1 loss 1.5346 val_f1 0.5368
+[  39.6m] [gpu0]   crop_convnextv2_t_f2 ep  2 loss 1.2896 val_f1 0.5856
+[  42.1m] [gpu0]   crop_convnextv2_t_f2 ep  3 loss 1.2114 val_f1 0.5946
+[  44.6m] [gpu0]   crop_convnextv2_t_f2 ep  4 loss 1.1742 val_f1 0.5507
+[  47.1m] [gpu0]   crop_convnextv2_t_f2 ep  5 loss 1.1412 val_f1 0.5958
+[  49.6m] [gpu0]   crop_convnextv2_t_f2 ep  6 loss 1.1009 val_f1 0.5848
+[  52.1m] [gpu0]   crop_convnextv2_t_f2 ep  7 loss 1.0864 val_f1 0.5729
+[  54.6m] [gpu0]   crop_convnextv2_t_f2 ep  8 loss 1.0502 val_f1 0.5825
+[  57.0m] [gpu0]   crop_convnextv2_t_f2 ep  9 loss 1.0263 val_f1 0.6034
+[  59.6m] [gpu0]   crop_convnextv2_t_f2 ep 10 loss 1.0080 val_f1 0.6224
+[  62.1m] [gpu0]   crop_convnextv2_t_f2 ep 11 loss 0.9873 val_f1 0.6186
+[  64.5m] [gpu0]   crop_convnextv2_t_f2 ep 12 loss 0.9854 val_f1 0.6150
+[  65.6m] [gpu0]   TEST crop_convnextv2_t_f2: acc 0.7055 macroF1 0.6364 (31 min)
+[  65.6m] [gpu0] == crop_convnextv2_t_f4: train 6837 val 680 test 2252
+[  65.7m] [gpu0]   crop_convnextv2_t_f4 ep 1 step 0/213 (0.0 min)
+/kaggle/working/rld_worker.py:148: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+[  66.1m] [gpu0]   crop_convnextv2_t_f4 ep 1 step 50/213 (0.5 min)
+[  66.6m] [gpu0]   crop_convnextv2_t_f4 ep 1 step 100/213 (1.0 min)
+[  67.1m] [gpu0]   crop_convnextv2_t_f4 ep 1 step 150/213 (1.4 min)
+[  67.5m] [gpu0]   crop_convnextv2_t_f4 ep 1 step 200/213 (1.9 min)
+[  68.0m] [gpu0]   crop_convnextv2_t_f4 ep  1 loss 1.5390 val_f1 0.4530
+[  70.2m] [gpu0]   crop_convnextv2_t_f4 ep  2 loss 1.2803 val_f1 0.5365
+[  72.4m] [gpu0]   crop_convnextv2_t_f4 ep  3 loss 1.2084 val_f1 0.5419
+[  74.7m] [gpu0]   crop_convnextv2_t_f4 ep  4 loss 1.1678 val_f1 0.5608
+[  76.9m] [gpu0]   crop_convnextv2_t_f4 ep  5 loss 1.1417 val_f1 0.5652
+[  79.1m] [gpu0]   crop_convnextv2_t_f4 ep  6 loss 1.1045 val_f1 0.5615
+[  81.4m] [gpu0]   crop_convnextv2_t_f4 ep  7 loss 1.0836 val_f1 0.5238
+[  83.6m] [gpu0]   crop_convnextv2_t_f4 ep  8 loss 1.0518 val_f1 0.5272
+[  85.8m] [gpu0]   crop_convnextv2_t_f4 ep  9 loss 1.0275 val_f1 0.5174
+[  88.0m] [gpu0]   crop_convnextv2_t_f4 ep 10 loss 1.0274 val_f1 0.5487
+[  90.3m] [gpu0]   crop_convnextv2_t_f4 ep 11 loss 0.9979 val_f1 0.5420
+[  92.5m] [gpu0]   crop_convnextv2_t_f4 ep 12 loss 0.9843 val_f1 0.5490
+[  93.6m] [gpu0]   TEST crop_convnextv2_t_f4: acc 0.6989 macroF1 0.6439 (28 min)
+[  93.7m] [gpu0] == global_resnet50_f2: train 7033 val 743 test 1993
+[  93.7m] [gpu0]   global_resnet50_f2 ep 1 step 0/219 (0.0 min)
+[  94.0m] [gpu0]   global_resnet50_f2 ep 1 step 50/219 (0.4 min)
+[  94.4m] [gpu0]   global_resnet50_f2 ep 1 step 100/219 (0.7 min)
+[  94.7m] [gpu0]   global_resnet50_f2 ep 1 step 150/219 (1.1 min)
+[  95.1m] [gpu0]   global_resnet50_f2 ep 1 step 200/219 (1.4 min)
+[  95.3m] [gpu0]   global_resnet50_f2 ep  1 loss 1.7639 val_f1 0.1844
+[  97.0m] [gpu0]   global_resnet50_f2 ep  2 loss 1.4809 val_f1 0.4745
+[  98.6m] [gpu0]   global_resnet50_f2 ep  3 loss 1.1059 val_f1 0.5525
+[ 100.3m] [gpu0]   global_resnet50_f2 ep  4 loss 0.9694 val_f1 0.6256
+[ 102.0m] [gpu0]   global_resnet50_f2 ep  5 loss 0.9030 val_f1 0.6395
+[ 103.6m] [gpu0]   global_resnet50_f2 ep  6 loss 0.8634 val_f1 0.6551
+[ 105.3m] [gpu0]   global_resnet50_f2 ep  7 loss 0.8406 val_f1 0.6460
+[ 107.0m] [gpu0]   global_resnet50_f2 ep  8 loss 0.8152 val_f1 0.6543
+[ 108.6m] [gpu0]   global_resnet50_f2 ep  9 loss 0.8019 val_f1 0.6594
+[ 110.3m] [gpu0]   global_resnet50_f2 ep 10 loss 0.7918 val_f1 0.6585
+[ 111.9m] [gpu0]   global_resnet50_f2 ep 11 loss 0.7930 val_f1 0.6665
+[ 113.6m] [gpu0]   global_resnet50_f2 ep 12 loss 0.7957 val_f1 0.6621
+[ 113.8m] [gpu0]   TEST global_resnet50_f2: acc 0.7627 macroF1 0.7314 (20 min)
+[ 113.9m] [gpu0] == global_resnet50_f4: train 6837 val 680 test 2252
+[ 113.9m] [gpu0]   global_resnet50_f4 ep 1 step 0/213 (0.0 min)
+[ 114.2m] [gpu0]   global_resnet50_f4 ep 1 step 50/213 (0.4 min)
+[ 114.6m] [gpu0]   global_resnet50_f4 ep 1 step 100/213 (0.7 min)
+[ 114.9m] [gpu0]   global_resnet50_f4 ep 1 step 150/213 (1.1 min)
+[ 115.3m] [gpu0]   global_resnet50_f4 ep 1 step 200/213 (1.4 min)
+[ 115.5m] [gpu0]   global_resnet50_f4 ep  1 loss 1.7667 val_f1 0.1176
+[ 117.1m] [gpu0]   global_resnet50_f4 ep  2 loss 1.4922 val_f1 0.4142
+[ 118.7m] [gpu0]   global_resnet50_f4 ep  3 loss 1.1222 val_f1 0.5766
+[ 120.4m] [gpu0]   global_resnet50_f4 ep  4 loss 0.9767 val_f1 0.6347
+[ 122.0m] [gpu0]   global_resnet50_f4 ep  5 loss 0.9270 val_f1 0.6803
+[ 123.7m] [gpu0]   global_resnet50_f4 ep  6 loss 0.8819 val_f1 0.6724
+[ 125.3m] [gpu0]   global_resnet50_f4 ep  7 loss 0.8478 val_f1 0.6683
+[ 126.9m] [gpu0]   global_resnet50_f4 ep  8 loss 0.8407 val_f1 0.6708
+[ 128.6m] [gpu0]   global_resnet50_f4 ep  9 loss 0.8174 val_f1 0.6797
+[ 130.2m] [gpu0]   global_resnet50_f4 ep 10 loss 0.8135 val_f1 0.6787
+[ 131.8m] [gpu0]   global_resnet50_f4 ep 11 loss 0.8061 val_f1 0.6854
+[ 133.5m] [gpu0]   global_resnet50_f4 ep 12 loss 0.8016 val_f1 0.6820
+[ 133.8m] [gpu0]   TEST global_resnet50_f4: acc 0.7940 macroF1 0.7450 (20 min)
+[ 133.8m] [gpu0] == global_effnetv2_s_f1: train 7075 val 864 test 1830
+[ 133.9m] [gpu0]   global_effnetv2_s_f1 ep 1 step 0/221 (0.0 min)
+/kaggle/working/rld_worker.py:148: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+[ 134.2m] [gpu0]   global_effnetv2_s_f1 ep 1 step 50/221 (0.4 min)
+[ 134.6m] [gpu0]   global_effnetv2_s_f1 ep 1 step 100/221 (0.8 min)
+[ 135.0m] [gpu0]   global_effnetv2_s_f1 ep 1 step 150/221 (1.2 min)
+[ 135.4m] [gpu0]   global_effnetv2_s_f1 ep 1 step 200/221 (1.5 min)
+[ 135.7m] [gpu0]   global_effnetv2_s_f1 ep  1 loss 4.9494 val_f1 0.4204
+[ 137.5m] [gpu0]   global_effnetv2_s_f1 ep  2 loss 1.4528 val_f1 0.5101
+[ 139.3m] [gpu0]   global_effnetv2_s_f1 ep  3 loss 1.0522 val_f1 0.6157
+[ 141.1m] [gpu0]   global_effnetv2_s_f1 ep  4 loss 0.9538 val_f1 0.6696
+[ 142.9m] [gpu0]   global_effnetv2_s_f1 ep  5 loss 0.8803 val_f1 0.6969
+[ 144.7m] [gpu0]   global_effnetv2_s_f1 ep  6 loss 0.8172 val_f1 0.7090
+[ 146.5m] [gpu0]   global_effnetv2_s_f1 ep  7 loss 0.7884 val_f1 0.7318
+[ 148.2m] [gpu0]   global_effnetv2_s_f1 ep  8 loss 0.7615 val_f1 0.7263
+[ 150.0m] [gpu0]   global_effnetv2_s_f1 ep  9 loss 0.7479 val_f1 0.7278
+[ 151.8m] [gpu0]   global_effnetv2_s_f1 ep 10 loss 0.7323 val_f1 0.7338
+[ 153.6m] [gpu0]   global_effnetv2_s_f1 ep 11 loss 0.7231 val_f1 0.7332
+[ 155.4m] [gpu0]   global_effnetv2_s_f1 ep 12 loss 0.7234 val_f1 0.7366
+[ 155.7m] [gpu0]   TEST global_effnetv2_s_f1: acc 0.7366 macroF1 0.6974 (22 min)
+[ 155.7m] [gpu0] == global_effnetv2_s_f3: train 7147 val 866 test 1756
+[ 155.7m] [gpu0]   global_effnetv2_s_f3 ep 1 step 0/223 (0.0 min)
+/kaggle/working/rld_worker.py:148: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+[ 156.1m] [gpu0]   global_effnetv2_s_f3 ep 1 step 50/223 (0.4 min)
+[ 156.4m] [gpu0]   global_effnetv2_s_f3 ep 1 step 100/223 (0.8 min)
+[ 156.8m] [gpu0]   global_effnetv2_s_f3 ep 1 step 150/223 (1.1 min)
+[ 157.2m] [gpu0]   global_effnetv2_s_f3 ep 1 step 200/223 (1.5 min)
+[ 157.5m] [gpu0]   global_effnetv2_s_f3 ep  1 loss 5.0803 val_f1 0.4541
+[ 159.3m] [gpu0]   global_effnetv2_s_f3 ep  2 loss 1.4514 val_f1 0.5649
+[ 161.1m] [gpu0]   global_effnetv2_s_f3 ep  3 loss 1.0693 val_f1 0.6527
+[ 162.9m] [gpu0]   global_effnetv2_s_f3 ep  4 loss 0.9487 val_f1 0.6600
+[ 164.7m] [gpu0]   global_effnetv2_s_f3 ep  5 loss 0.8759 val_f1 0.6846
+[ 166.5m] [gpu0]   global_effnetv2_s_f3 ep  6 loss 0.8345 val_f1 0.6852
+[ 168.3m] [gpu0]   global_effnetv2_s_f3 ep  7 loss 0.8001 val_f1 0.6933
+[ 170.1m] [gpu0]   global_effnetv2_s_f3 ep  8 loss 0.7726 val_f1 0.7014
+[ 172.0m] [gpu0]   global_effnetv2_s_f3 ep  9 loss 0.7428 val_f1 0.7011
+[ 173.8m] [gpu0]   global_effnetv2_s_f3 ep 10 loss 0.7321 val_f1 0.7130
+[ 175.5m] [gpu0]   global_effnetv2_s_f3 ep 11 loss 0.7288 val_f1 0.6942
+[ 177.3m] [gpu0]   global_effnetv2_s_f3 ep 12 loss 0.7248 val_f1 0.6973
+[ 177.6m] [gpu0]   TEST global_effnetv2_s_f3: acc 0.7528 macroF1 0.6953 (22 min)
+[ 177.7m] [gpu0] == global_swin_t_f0: train 6956 val 875 test 1938
+[ 177.7m] [gpu0]   global_swin_t_f0 ep 1 step 0/217 (0.0 min)
+[ 178.1m] [gpu0]   global_swin_t_f0 ep 1 step 50/217 (0.4 min)
+[ 178.4m] [gpu0]   global_swin_t_f0 ep 1 step 100/217 (0.8 min)
+[ 178.8m] [gpu0]   global_swin_t_f0 ep 1 step 150/217 (1.2 min)
+[ 179.2m] [gpu0]   global_swin_t_f0 ep 1 step 200/217 (1.5 min)
+[ 179.4m] [gpu0]   global_swin_t_f0 ep  1 loss 1.2811 val_f1 0.7220
+[ 181.2m] [gpu0]   global_swin_t_f0 ep  2 loss 0.8354 val_f1 0.6496
+[ 183.0m] [gpu0]   global_swin_t_f0 ep  3 loss 0.7435 val_f1 0.7532
+[ 184.7m] [gpu0]   global_swin_t_f0 ep  4 loss 0.6902 val_f1 0.6963
+[ 186.5m] [gpu0]   global_swin_t_f0 ep  5 loss 0.6634 val_f1 0.7446
+[ 188.3m] [gpu0]   global_swin_t_f0 ep  6 loss 0.6351 val_f1 0.7324
+[ 190.1m] [gpu0]   global_swin_t_f0 ep  7 loss 0.5987 val_f1 0.7295
+[ 191.9m] [gpu0]   global_swin_t_f0 ep  8 loss 0.5841 val_f1 0.7269
+[ 193.6m] [gpu0]   global_swin_t_f0 ep  9 loss 0.5619 val_f1 0.7311
+[ 195.4m] [gpu0]   global_swin_t_f0 ep 10 loss 0.5457 val_f1 0.7452
+[ 197.2m] [gpu0]   global_swin_t_f0 ep 11 loss 0.5409 val_f1 0.7426
+[ 199.0m] [gpu0]   global_swin_t_f0 ep 12 loss 0.5362 val_f1 0.7449
+[ 199.3m] [gpu0]   TEST global_swin_t_f0: acc 0.7709 macroF1 0.7543 (22 min)
+[ 199.3m] [gpu0] == global_swin_t_f2: train 7033 val 743 test 1993
+[ 199.3m] [gpu0]   global_swin_t_f2 ep 1 step 0/219 (0.0 min)
+[ 199.7m] [gpu0]   global_swin_t_f2 ep 1 step 50/219 (0.4 min)
+[ 200.1m] [gpu0]   global_swin_t_f2 ep 1 step 100/219 (0.8 min)
+[ 200.5m] [gpu0]   global_swin_t_f2 ep 1 step 150/219 (1.2 min)
+[ 200.8m] [gpu0]   global_swin_t_f2 ep 1 step 200/219 (1.5 min)
+[ 201.1m] [gpu0]   global_swin_t_f2 ep  1 loss 1.2952 val_f1 0.5983
+[ 202.9m] [gpu0]   global_swin_t_f2 ep  2 loss 0.8226 val_f1 0.6404
+[ 204.7m] [gpu0]   global_swin_t_f2 ep  3 loss 0.7429 val_f1 0.6640
+[ 206.5m] [gpu0]   global_swin_t_f2 ep  4 loss 0.6826 val_f1 0.6243
+[ 208.3m] [gpu0]   global_swin_t_f2 ep  5 loss 0.6465 val_f1 0.6750
+[ 210.0m] [gpu0]   global_swin_t_f2 ep  6 loss 0.6185 val_f1 0.6375
+[ 211.8m] [gpu0]   global_swin_t_f2 ep  7 loss 0.5941 val_f1 0.6433
+[ 213.6m] [gpu0]   global_swin_t_f2 ep  8 loss 0.5797 val_f1 0.6186
+[ 215.3m] [gpu0]   global_swin_t_f2 ep  9 loss 0.5577 val_f1 0.6299
+[ 217.1m] [gpu0]   global_swin_t_f2 ep 10 loss 0.5454 val_f1 0.6326
+[ 218.8m] [gpu0]   global_swin_t_f2 ep 11 loss 0.5354 val_f1 0.6265
+[ 220.6m] [gpu0]   global_swin_t_f2 ep 12 loss 0.5295 val_f1 0.6258
+[ 220.9m] [gpu0]   TEST global_swin_t_f2: acc 0.7817 macroF1 0.7547 (22 min)
+[ 220.9m] [gpu0] == global_swin_t_f4: train 6837 val 680 test 2252
+[ 220.9m] [gpu0]   global_swin_t_f4 ep 1 step 0/213 (0.0 min)
+[ 221.3m] [gpu0]   global_swin_t_f4 ep 1 step 50/213 (0.4 min)
+[ 221.7m] [gpu0]   global_swin_t_f4 ep 1 step 100/213 (0.8 min)
+[ 222.1m] [gpu0]   global_swin_t_f4 ep 1 step 150/213 (1.2 min)
+[ 222.5m] [gpu0]   global_swin_t_f4 ep 1 step 200/213 (1.5 min)
+[ 222.7m] [gpu0]   global_swin_t_f4 ep  1 loss 1.2979 val_f1 0.6656
+[ 224.4m] [gpu0]   global_swin_t_f4 ep  2 loss 0.8376 val_f1 0.7081
+[ 226.1m] [gpu0]   global_swin_t_f4 ep  3 loss 0.7515 val_f1 0.6843
+[ 227.8m] [gpu0]   global_swin_t_f4 ep  4 loss 0.7090 val_f1 0.7088
+[ 229.6m] [gpu0]   global_swin_t_f4 ep  5 loss 0.6648 val_f1 0.6991
+[ 231.3m] [gpu0]   global_swin_t_f4 ep  6 loss 0.6315 val_f1 0.7013
+[ 233.0m] [gpu0]   global_swin_t_f4 ep  7 loss 0.6085 val_f1 0.7223
+[ 234.7m] [gpu0]   global_swin_t_f4 ep  8 loss 0.5848 val_f1 0.7177
+[ 236.4m] [gpu0]   global_swin_t_f4 ep  9 loss 0.5685 val_f1 0.7228
+[ 238.1m] [gpu0]   global_swin_t_f4 ep 10 loss 0.5501 val_f1 0.7065
+[ 239.8m] [gpu0]   global_swin_t_f4 ep 11 loss 0.5427 val_f1 0.7315
+[ 241.5m] [gpu0]   global_swin_t_f4 ep 12 loss 0.5377 val_f1 0.7346
+[ 241.9m] [gpu0]   TEST global_swin_t_f4: acc 0.7660 macroF1 0.7229 (21 min)
+[ 241.9m] [gpu0] == global_dinov2_vits14_f1: train 7075 val 864 test 1830
+[ 241.9m] [gpu0]   global_dinov2_vits14_f1 ep 1 step 0/221 (0.0 min)
+/kaggle/working/rld_worker.py:148: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+[ 242.3m] [gpu0]   global_dinov2_vits14_f1 ep 1 step 50/221 (0.4 min)
+[ 242.7m] [gpu0]   global_dinov2_vits14_f1 ep 1 step 100/221 (0.8 min)
+[ 243.0m] [gpu0]   global_dinov2_vits14_f1 ep 1 step 150/221 (1.1 min)
+[ 243.4m] [gpu0]   global_dinov2_vits14_f1 ep 1 step 200/221 (1.5 min)
+[ 243.7m] [gpu0]   global_dinov2_vits14_f1 ep  1 loss 1.4133 val_f1 0.5075
+[ 245.4m] [gpu0]   global_dinov2_vits14_f1 ep  2 loss 1.0895 val_f1 0.5775
+[ 247.1m] [gpu0]   global_dinov2_vits14_f1 ep  3 loss 0.9868 val_f1 0.5993
+[ 248.9m] [gpu0]   global_dinov2_vits14_f1 ep  4 loss 0.9621 val_f1 0.6024
+[ 250.7m] [gpu0]   global_dinov2_vits14_f1 ep  5 loss 0.8892 val_f1 0.6222
+[ 252.4m] [gpu0]   global_dinov2_vits14_f1 ep  6 loss 0.8386 val_f1 0.6285
+[ 254.2m] [gpu0]   global_dinov2_vits14_f1 ep  7 loss 0.7997 val_f1 0.7014
+[ 256.0m] [gpu0]   global_dinov2_vits14_f1 ep  8 loss 0.7460 val_f1 0.6922
+[ 257.7m] [gpu0]   global_dinov2_vits14_f1 ep  9 loss 0.7075 val_f1 0.7322
+[ 259.5m] [gpu0]   global_dinov2_vits14_f1 ep 10 loss 0.6683 val_f1 0.7310
+[ 261.2m] [gpu0]   global_dinov2_vits14_f1 ep 11 loss 0.6529 val_f1 0.7452
+[ 263.0m] [gpu0]   global_dinov2_vits14_f1 ep 12 loss 0.6341 val_f1 0.7442
+[ 263.2m] [gpu0]   TEST global_dinov2_vits14_f1: acc 0.7470 macroF1 0.7137 (21 min)
+[ 263.3m] [gpu0] == global_dinov2_vits14_f3: train 7147 val 866 test 1756
+[ 263.3m] [gpu0]   global_dinov2_vits14_f3 ep 1 step 0/223 (0.0 min)
+/kaggle/working/rld_worker.py:148: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+[ 263.6m] [gpu0]   global_dinov2_vits14_f3 ep 1 step 50/223 (0.4 min)
+[ 264.0m] [gpu0]   global_dinov2_vits14_f3 ep 1 step 100/223 (0.7 min)
+[ 264.4m] [gpu0]   global_dinov2_vits14_f3 ep 1 step 150/223 (1.1 min)
+[ 264.7m] [gpu0]   global_dinov2_vits14_f3 ep 1 step 200/223 (1.5 min)
+[ 265.0m] [gpu0]   global_dinov2_vits14_f3 ep  1 loss 1.4006 val_f1 0.6529
+[ 266.8m] [gpu0]   global_dinov2_vits14_f3 ep  2 loss 1.1057 val_f1 0.6616
+[ 268.5m] [gpu0]   global_dinov2_vits14_f3 ep  3 loss 1.0105 val_f1 0.7009
+[ 270.3m] [gpu0]   global_dinov2_vits14_f3 ep  4 loss 0.9606 val_f1 0.6567
+[ 272.1m] [gpu0]   global_dinov2_vits14_f3 ep  5 loss 0.9003 val_f1 0.6763
+[ 273.8m] [gpu0]   global_dinov2_vits14_f3 ep  6 loss 0.8571 val_f1 0.6908
+[ 275.6m] [gpu0]   global_dinov2_vits14_f3 ep  7 loss 0.8028 val_f1 0.6892
+[ 277.3m] [gpu0]   global_dinov2_vits14_f3 ep  8 loss 0.7613 val_f1 0.6898
+[ 279.0m] [gpu0]   global_dinov2_vits14_f3 ep  9 loss 0.7069 val_f1 0.6903
+[ 280.8m] [gpu0]   global_dinov2_vits14_f3 ep 10 loss 0.6716 val_f1 0.7031
+[ 282.5m] [gpu0]   global_dinov2_vits14_f3 ep 11 loss 0.6426 val_f1 0.7161
+[ 284.3m] [gpu0]   global_dinov2_vits14_f3 ep 12 loss 0.6325 val_f1 0.7177
+[ 284.5m] [gpu0]   TEST global_dinov2_vits14_f3: acc 0.7483 macroF1 0.6897 (21 min)
+[ 284.5m] [gpu0] == global_effnet_b0_f0: train 6956 val 875 test 1938
+[ 284.5m] [gpu0]   global_effnet_b0_f0 ep 1 step 0/217 (0.0 min)
+/kaggle/working/rld_worker.py:148: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+[ 285.0m] [gpu0]   global_effnet_b0_f0 ep 1 step 50/217 (0.5 min)
+[ 285.4m] [gpu0]   global_effnet_b0_f0 ep 1 step 100/217 (0.8 min)
+[ 285.7m] [gpu0]   global_effnet_b0_f0 ep 1 step 150/217 (1.2 min)
+[ 286.1m] [gpu0]   global_effnet_b0_f0 ep 1 step 200/217 (1.6 min)
+[ 286.3m] [gpu0]   global_effnet_b0_f0 ep  1 loss 2.7532 val_f1 0.3931
+[ 288.0m] [gpu0]   global_effnet_b0_f0 ep  2 loss 1.4857 val_f1 0.5013
+[ 289.8m] [gpu0]   global_effnet_b0_f0 ep  3 loss 1.1408 val_f1 0.5704
+[ 291.5m] [gpu0]   global_effnet_b0_f0 ep  4 loss 1.0013 val_f1 0.5845
+[ 293.1m] [gpu0]   global_effnet_b0_f0 ep  5 loss 0.8912 val_f1 0.5898
+[ 294.8m] [gpu0]   global_effnet_b0_f0 ep  6 loss 0.8274 val_f1 0.6287
+[ 296.5m] [gpu0]   global_effnet_b0_f0 ep  7 loss 0.7911 val_f1 0.6337
+[ 298.1m] [gpu0]   global_effnet_b0_f0 ep  8 loss 0.7574 val_f1 0.6298
+[ 299.8m] [gpu0]   global_effnet_b0_f0 ep  9 loss 0.7395 val_f1 0.6543
+[ 301.4m] [gpu0]   global_effnet_b0_f0 ep 10 loss 0.7281 val_f1 0.6467
+[ 303.1m] [gpu0]   global_effnet_b0_f0 ep 11 loss 0.7238 val_f1 0.6429
+[ 304.7m] [gpu0]   global_effnet_b0_f0 ep 12 loss 0.7331 val_f1 0.6555
+[ 305.0m] [gpu0]   TEST global_effnet_b0_f0: acc 0.6316 macroF1 0.6177 (20 min)
+[ 305.0m] [gpu0] == global_effnet_b0_f2: train 7033 val 743 test 1993
+[ 305.0m] [gpu0]   global_effnet_b0_f2 ep 1 step 0/219 (0.0 min)
+/kaggle/working/rld_worker.py:148: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+[ 305.3m] [gpu0]   global_effnet_b0_f2 ep 1 step 50/219 (0.4 min)
+[ 305.7m] [gpu0]   global_effnet_b0_f2 ep 1 step 100/219 (0.7 min)
+[ 306.0m] [gpu0]   global_effnet_b0_f2 ep 1 step 150/219 (1.1 min)
+[ 306.4m] [gpu0]   global_effnet_b0_f2 ep 1 step 200/219 (1.4 min)
+[ 306.6m] [gpu0]   global_effnet_b0_f2 ep  1 loss 2.7404 val_f1 0.3995
+[ 308.2m] [gpu0]   global_effnet_b0_f2 ep  2 loss 1.4857 val_f1 0.4939
+[ 309.9m] [gpu0]   global_effnet_b0_f2 ep  3 loss 1.1370 val_f1 0.5199
+[ 311.5m] [gpu0]   global_effnet_b0_f2 ep  4 loss 0.9930 val_f1 0.4995
+[ 313.1m] [gpu0]   global_effnet_b0_f2 ep  5 loss 0.8851 val_f1 0.5234
+[ 314.7m] [gpu0]   global_effnet_b0_f2 ep  6 loss 0.8266 val_f1 0.5505
+[ 316.4m] [gpu0]   global_effnet_b0_f2 ep  7 loss 0.7860 val_f1 0.5283
+[ 318.0m] [gpu0]   global_effnet_b0_f2 ep  8 loss 0.7554 val_f1 0.5523
+[ 319.6m] [gpu0]   global_effnet_b0_f2 ep  9 loss 0.7313 val_f1 0.5505
+[ 321.3m] [gpu0]   global_effnet_b0_f2 ep 10 loss 0.7246 val_f1 0.5650
+[ 322.9m] [gpu0]   global_effnet_b0_f2 ep 11 loss 0.7288 val_f1 0.5677
+[ 324.5m] [gpu0]   global_effnet_b0_f2 ep 12 loss 0.7147 val_f1 0.5639
+[ 324.8m] [gpu0]   TEST global_effnet_b0_f2: acc 0.6974 macroF1 0.6700 (20 min)
+[ 324.8m] [gpu0] == global_effnet_b0_f4: train 6837 val 680 test 2252
+[ 324.8m] [gpu0]   global_effnet_b0_f4 ep 1 step 0/213 (0.0 min)
+/kaggle/working/rld_worker.py:148: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+[ 325.2m] [gpu0]   global_effnet_b0_f4 ep 1 step 50/213 (0.4 min)
+[ 325.5m] [gpu0]   global_effnet_b0_f4 ep 1 step 100/213 (0.7 min)
+[ 325.8m] [gpu0]   global_effnet_b0_f4 ep 1 step 150/213 (1.1 min)
+[ 326.2m] [gpu0]   global_effnet_b0_f4 ep 1 step 200/213 (1.4 min)
+[ 326.4m] [gpu0]   global_effnet_b0_f4 ep  1 loss 2.7401 val_f1 0.3616
+[ 328.0m] [gpu0]   global_effnet_b0_f4 ep  2 loss 1.4928 val_f1 0.4609
+[ 329.5m] [gpu0]   global_effnet_b0_f4 ep  3 loss 1.1695 val_f1 0.5036
+[ 331.1m] [gpu0]   global_effnet_b0_f4 ep  4 loss 1.0087 val_f1 0.5443
+[ 332.7m] [gpu0]   global_effnet_b0_f4 ep  5 loss 0.9001 val_f1 0.5587
+[ 334.3m] [gpu0]   global_effnet_b0_f4 ep  6 loss 0.8503 val_f1 0.5620
+[ 335.9m] [gpu0]   global_effnet_b0_f4 ep  7 loss 0.8057 val_f1 0.5612
+[ 337.5m] [gpu0]   global_effnet_b0_f4 ep  8 loss 0.7714 val_f1 0.5678
+[ 339.1m] [gpu0]   global_effnet_b0_f4 ep  9 loss 0.7500 val_f1 0.5844
+[ 340.7m] [gpu0]   global_effnet_b0_f4 ep 10 loss 0.7414 val_f1 0.5812
+[ 342.3m] [gpu0]   global_effnet_b0_f4 ep 11 loss 0.7342 val_f1 0.5900
+[ 343.8m] [gpu0]   global_effnet_b0_f4 ep 12 loss 0.7325 val_f1 0.5873
+[ 344.2m] [gpu0]   TEST global_effnet_b0_f4: acc 0.7056 macroF1 0.6564 (19 min)
+[ 344.2m] [gpu0] == global_mobilenetv3_l_f1: train 7075 val 864 test 1830
+[ 344.2m] [gpu0]   global_mobilenetv3_l_f1 ep 1 step 0/221 (0.0 min)
+/kaggle/working/rld_worker.py:148: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+[ 344.5m] [gpu0]   global_mobilenetv3_l_f1 ep 1 step 50/221 (0.4 min)
+[ 344.9m] [gpu0]   global_mobilenetv3_l_f1 ep 1 step 100/221 (0.7 min)
+[ 345.2m] [gpu0]   global_mobilenetv3_l_f1 ep 1 step 150/221 (1.1 min)
+[ 345.6m] [gpu0]   global_mobilenetv3_l_f1 ep 1 step 200/221 (1.4 min)
+[ 345.8m] [gpu0]   global_mobilenetv3_l_f1 ep  1 loss 2.3138 val_f1 0.4026
+[ 347.5m] [gpu0]   global_mobilenetv3_l_f1 ep  2 loss 1.3832 val_f1 0.4691
+[ 349.1m] [gpu0]   global_mobilenetv3_l_f1 ep  3 loss 1.0822 val_f1 0.5116
+[ 350.8m] [gpu0]   global_mobilenetv3_l_f1 ep  4 loss 0.9593 val_f1 0.5381
+[ 352.4m] [gpu0]   global_mobilenetv3_l_f1 ep  5 loss 0.8871 val_f1 0.5878
+[ 354.0m] [gpu0]   global_mobilenetv3_l_f1 ep  6 loss 0.8171 val_f1 0.5829
+[ 355.6m] [gpu0]   global_mobilenetv3_l_f1 ep  7 loss 0.7954 val_f1 0.5929
+[ 357.3m] [gpu0]   global_mobilenetv3_l_f1 ep  8 loss 0.7600 val_f1 0.5964
+[ 358.9m] [gpu0]   global_mobilenetv3_l_f1 ep  9 loss 0.7489 val_f1 0.6039
+[ 360.5m] [gpu0]   global_mobilenetv3_l_f1 ep 10 loss 0.7344 val_f1 0.6027
+[ 362.2m] [gpu0]   global_mobilenetv3_l_f1 ep 11 loss 0.7279 val_f1 0.6094
+[ 363.8m] [gpu0]   global_mobilenetv3_l_f1 ep 12 loss 0.7270 val_f1 0.6179
+[ 364.0m] [gpu0]   TEST global_mobilenetv3_l_f1: acc 0.7000 macroF1 0.6421 (20 min)
+[ 364.1m] [gpu0] == global_mobilenetv3_l_f3: train 7147 val 866 test 1756
+[ 364.1m] [gpu0]   global_mobilenetv3_l_f3 ep 1 step 0/223 (0.0 min)
+/kaggle/working/rld_worker.py:148: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+[ 364.4m] [gpu0]   global_mobilenetv3_l_f3 ep 1 step 50/223 (0.4 min)
+[ 364.8m] [gpu0]   global_mobilenetv3_l_f3 ep 1 step 100/223 (0.7 min)
+[ 365.1m] [gpu0]   global_mobilenetv3_l_f3 ep 1 step 150/223 (1.0 min)
+[ 365.4m] [gpu0]   global_mobilenetv3_l_f3 ep 1 step 200/223 (1.4 min)
+[ 365.7m] [gpu0]   global_mobilenetv3_l_f3 ep  1 loss 2.3581 val_f1 0.4489
+[ 367.4m] [gpu0]   global_mobilenetv3_l_f3 ep  2 loss 1.3687 val_f1 0.5512
+[ 369.0m] [gpu0]   global_mobilenetv3_l_f3 ep  3 loss 1.0899 val_f1 0.5989
+[ 370.7m] [gpu0]   global_mobilenetv3_l_f3 ep  4 loss 0.9624 val_f1 0.6218
+[ 372.3m] [gpu0]   global_mobilenetv3_l_f3 ep  5 loss 0.8765 val_f1 0.6244
+[ 374.0m] [gpu0]   global_mobilenetv3_l_f3 ep  6 loss 0.8228 val_f1 0.6661
+[ 375.6m] [gpu0]   global_mobilenetv3_l_f3 ep  7 loss 0.7865 val_f1 0.6683
+[ 377.3m] [gpu0]   global_mobilenetv3_l_f3 ep  8 loss 0.7597 val_f1 0.6567
+[ 379.0m] [gpu0]   global_mobilenetv3_l_f3 ep  9 loss 0.7430 val_f1 0.6675
+[ 380.6m] [gpu0]   global_mobilenetv3_l_f3 ep 10 loss 0.7339 val_f1 0.6676
+[ 382.3m] [gpu0]   global_mobilenetv3_l_f3 ep 11 loss 0.7313 val_f1 0.6642
+[ 383.9m] [gpu0]   global_mobilenetv3_l_f3 ep 12 loss 0.7164 val_f1 0.6778
+[ 384.2m] [gpu0]   TEST global_mobilenetv3_l_f3: acc 0.7136 macroF1 0.6457 (20 min)

@@ -1,0 +1,132 @@
+[{"stream_name":"stderr","time":5.934089776,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":5.934131913,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":6.752908524,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.752938047,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.752941271,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.752943705,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.313983985,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.31401239,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.314017895,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.314021475,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":25.252723159,"data":"Tesla T4 | timm 1.0.30\n"}
+,{"stream_name":"stdout","time":132.409737081,"data":"cache (9769, 256, 256, 3), 1.9 GB, 100 s\n"}
+,{"stream_name":"stderr","time":133.138047974,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":133.138083441,"data":"\n"}
+,{"stream_name":"stderr","time":133.138088807,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":147.491660146,"data":"smoke epoch  1  loss 2.797  val macro-F1 0.080  (12 s)\n"}
+,{"stream_name":"stdout","time":147.986516915,"data":"smoke: TEST macro-F1 0.0329\n"}
+,{"stream_name":"stdout","time":150.088032015,"data":"SMOKE OK      run  row    p_pred  pred   del_top   del_rnd        stem    cls  label  group_id  correct  border_energy  border_chance  box_area  box_energy  pointing_hit\n"}
+,{"stream_name":"stdout","time":150.088063244,"data":"0  smoke    1  0.918950     2  0.278744  0.194899    blast_10  Blast      1         1    False       0.491734       0.489796  0.158960    0.161598           0.0\n"}
+,{"stream_name":"stdout","time":150.088087047,"data":"1  smoke   51  0.817747     0  0.798256  0.635523  blast_1044  Blast      1        10    False       0.372590       0.489796  0.100108    0.165170           0.0\n"}
+,{"stream_name":"stdout","time":150.088093385,"data":"2  smoke   52  0.872163     0  0.777161  0.259652  blast_1045  Blast      1        10    False       0.356896       0.489796  0.071050    0.119982           0.0\n"}
+,{"stream_name":"stdout","time":296.31637001,"data":"convnext_P1 epoch  1  loss 1.226  val macro-F1 0.653  (143 s)\n"}
+,{"stream_name":"stdout","time":435.647399898,"data":"convnext_P1 epoch  2  loss 0.827  val macro-F1 0.677  (139 s)\n"}
+,{"stream_name":"stdout","time":574.851937388,"data":"convnext_P1 epoch  3  loss 0.731  val macro-F1 0.731  (139 s)\n"}
+,{"stream_name":"stdout","time":714.540851962,"data":"convnext_P1 epoch  4  loss 0.685  val macro-F1 0.754  (140 s)\n"}
+,{"stream_name":"stdout","time":852.321340885,"data":"convnext_P1 epoch  5  loss 0.628  val macro-F1 0.772  (138 s)\n"}
+,{"stream_name":"stdout","time":990.576167916,"data":"convnext_P1 epoch  6  loss 0.610  val macro-F1 0.749  (138 s)\n"}
+,{"stream_name":"stdout","time":1133.283412564,"data":"convnext_P1 epoch  7  loss 0.579  val macro-F1 0.740  (143 s)\n"}
+,{"stream_name":"stdout","time":1272.267777522,"data":"convnext_P1 epoch  8  loss 0.565  val macro-F1 0.744  (139 s)\n"}
+,{"stream_name":"stdout","time":1411.954542128,"data":"convnext_P1 epoch  9  loss 0.545  val macro-F1 0.754  (140 s)\n"}
+,{"stream_name":"stdout","time":1551.139080071,"data":"convnext_P1 epoch 10  loss 0.524  val macro-F1 0.749  (139 s)\n"}
+,{"stream_name":"stdout","time":1690.659779116,"data":"convnext_P1 epoch 11  loss 0.522  val macro-F1 0.750  (140 s)\n"}
+,{"stream_name":"stdout","time":1829.200780864,"data":"convnext_P1 epoch 12  loss 0.515  val macro-F1 0.746  (139 s)\n"}
+,{"stream_name":"stdout","time":1836.907046392,"data":"convnext_P1: TEST macro-F1 0.7307\n"}
+,{"stream_name":"stdout","time":1985.108688478,"data":"swin_P1 epoch  1  loss 1.289  val macro-F1 0.709  (103 s)\n"}
+,{"stream_name":"stdout","time":2088.156694526,"data":"swin_P1 epoch  2  loss 0.839  val macro-F1 0.645  (103 s)\n"}
+,{"stream_name":"stdout","time":2191.082966991,"data":"swin_P1 epoch  3  loss 0.748  val macro-F1 0.666  (103 s)\n"}
+,{"stream_name":"stdout","time":2293.647366519,"data":"swin_P1 epoch  4  loss 0.703  val macro-F1 0.726  (103 s)\n"}
+,{"stream_name":"stdout","time":2396.958083144,"data":"swin_P1 epoch  5  loss 0.659  val macro-F1 0.724  (103 s)\n"}
+,{"stream_name":"stdout","time":2499.487271484,"data":"swin_P1 epoch  6  loss 0.632  val macro-F1 0.749  (103 s)\n"}
+,{"stream_name":"stdout","time":2602.024797324,"data":"swin_P1 epoch  7  loss 0.602  val macro-F1 0.747  (102 s)\n"}
+,{"stream_name":"stdout","time":2705.040623419,"data":"swin_P1 epoch  8  loss 0.576  val macro-F1 0.755  (103 s)\n"}
+,{"stream_name":"stdout","time":2808.060808113,"data":"swin_P1 epoch  9  loss 0.564  val macro-F1 0.750  (103 s)\n"}
+,{"stream_name":"stdout","time":2915.081202326,"data":"swin_P1 epoch 10  loss 0.545  val macro-F1 0.761  (107 s)\n"}
+,{"stream_name":"stdout","time":3019.663702768,"data":"swin_P1 epoch 11  loss 0.540  val macro-F1 0.760  (104 s)\n"}
+,{"stream_name":"stdout","time":3126.663058812,"data":"swin_P1 epoch 12  loss 0.534  val macro-F1 0.757  (107 s)\n"}
+,{"stream_name":"stdout","time":3133.383598223,"data":"swin_P1: TEST macro-F1 0.7298\n"}
+,{"stream_name":"stdout","time":3254.127091692,"data":"effb0_P1 epoch  1  loss 2.725  val macro-F1 0.385  (83 s)\n"}
+,{"stream_name":"stdout","time":3337.607659643,"data":"effb0_P1 epoch  2  loss 1.478  val macro-F1 0.549  (83 s)\n"}
+,{"stream_name":"stdout","time":3420.610974281,"data":"effb0_P1 epoch  3  loss 1.178  val macro-F1 0.535  (83 s)\n"}
+,{"stream_name":"stdout","time":3502.719828483,"data":"effb0_P1 epoch  4  loss 0.998  val macro-F1 0.599  (82 s)\n"}
+,{"stream_name":"stdout","time":3584.686021422,"data":"effb0_P1 epoch  5  loss 0.906  val macro-F1 0.627  (82 s)\n"}
+,{"stream_name":"stdout","time":3667.557091608,"data":"effb0_P1 epoch  6  loss 0.829  val macro-F1 0.630  (83 s)\n"}
+,{"stream_name":"stdout","time":3750.031036477,"data":"effb0_P1 epoch  7  loss 0.796  val macro-F1 0.658  (82 s)\n"}
+,{"stream_name":"stdout","time":3832.913396063,"data":"effb0_P1 epoch  8  loss 0.761  val macro-F1 0.662  (83 s)\n"}
+,{"stream_name":"stdout","time":3915.857456519,"data":"effb0_P1 epoch  9  loss 0.753  val macro-F1 0.662  (83 s)\n"}
+,{"stream_name":"stdout","time":3998.957551308,"data":"effb0_P1 epoch 10  loss 0.740  val macro-F1 0.663  (83 s)\n"}
+,{"stream_name":"stdout","time":4081.370003774,"data":"effb0_P1 epoch 11  loss 0.729  val macro-F1 0.663  (82 s)\n"}
+,{"stream_name":"stdout","time":4164.318740318,"data":"effb0_P1 epoch 12  loss 0.723  val macro-F1 0.666  (83 s)\n"}
+,{"stream_name":"stdout","time":4168.91625644,"data":"effb0_P1: TEST macro-F1 0.6439\n"}
+,{"stream_name":"stdout","time":4324.991238292,"data":"convnext_P0 epoch  1  loss 1.240  val macro-F1 0.652  (142 s)\n"}
+,{"stream_name":"stdout","time":4466.753284857,"data":"convnext_P0 epoch  2  loss 0.835  val macro-F1 0.777  (142 s)\n"}
+,{"stream_name":"stdout","time":4608.244968579,"data":"convnext_P0 epoch  3  loss 0.745  val macro-F1 0.766  (141 s)\n"}
+,{"stream_name":"stdout","time":4750.693952201,"data":"convnext_P0 epoch  4  loss 0.698  val macro-F1 0.760  (142 s)\n"}
+,{"stream_name":"stdout","time":4893.184634543,"data":"convnext_P0 epoch  5  loss 0.653  val macro-F1 0.739  (142 s)\n"}
+,{"stream_name":"stdout","time":5034.916326625,"data":"convnext_P0 epoch  6  loss 0.623  val macro-F1 0.785  (142 s)\n"}
+,{"stream_name":"stdout","time":5177.026920934,"data":"convnext_P0 epoch  7  loss 0.604  val macro-F1 0.741  (142 s)\n"}
+,{"stream_name":"stdout","time":5318.015080105,"data":"convnext_P0 epoch  8  loss 0.580  val macro-F1 0.741  (141 s)\n"}
+,{"stream_name":"stdout","time":5458.81747813,"data":"convnext_P0 epoch  9  loss 0.559  val macro-F1 0.761  (141 s)\n"}
+,{"stream_name":"stdout","time":5599.643123996,"data":"convnext_P0 epoch 10  loss 0.541  val macro-F1 0.757  (141 s)\n"}
+,{"stream_name":"stdout","time":5741.134889874,"data":"convnext_P0 epoch 11  loss 0.527  val macro-F1 0.743  (141 s)\n"}
+,{"stream_name":"stdout","time":5882.133982032,"data":"convnext_P0 epoch 12  loss 0.530  val macro-F1 0.754  (141 s)\n"}
+,{"stream_name":"stdout","time":5890.517806011,"data":"convnext_P0: TEST macro-F1 0.8575\n"}
+,{"stream_name":"stdout","time":5890.517836377,"data":"Part A done in 98 min\n"}
+,{"stream_name":"stdout","time":5897.546650938,"data":"{'random split (P0)': {'value': np.float64(0.8574799286754438), 'ci_lo': np.float64(0.8337033111966472), 'ci_hi': np.float64(0.8767190118463796), 'p_boot': 0.001}, 'grouped split (P1)': {'value': np.float64(0.731490050155463), 'ci_lo': np.float64(0.6803085024382023), 'ci_hi': np.float64(0.7719159422397032), 'p_boot': 0.001}} {'value': np.float64(0.18606573317775177), 'ci_lo': np.float64(0.12525114809634733), 'ci_hi': np.float64(0.2489587571096361), 'p_boot': 0.0005} class-adjusted OR 3.831146290880623\n"}
+,{"stream_name":"stdout","time":5900.086337486,"data":"                 macro_f1     acc\n"}
+,{"stream_name":"stdout","time":5900.086369702,"data":"ConvNeXtV2-T       0.7315  0.7564\n"}
+,{"stream_name":"stdout","time":5900.086375439,"data":"Swin-T             0.7298  0.7554\n"}
+,{"stream_name":"stdout","time":5900.086380593,"data":"EfficientNet-B0    0.6452  0.6656\n"}
+,{"stream_name":"stdout","time":5917.23271372,"data":"          model          metric  observed  chance  value  ci_lo  ci_hi  p_boot\n"}
+,{"stream_name":"stdout","time":5917.232760813,"data":"   ConvNeXtV2-T energy in boxes    0.1703  0.0701 0.1002 0.0843 0.1157   0.001\n"}
+,{"stream_name":"stdout","time":5917.232768538,"data":"   ConvNeXtV2-T   pointing game    0.3016  0.0701 0.2315 0.1817 0.2824   0.001\n"}
+,{"stream_name":"stdout","time":5917.232773841,"data":"         Swin-T energy in boxes    0.1078  0.0701 0.0378 0.0319 0.0433   0.001\n"}
+,{"stream_name":"stdout","time":5917.232778483,"data":"         Swin-T   pointing game    0.2557  0.0701 0.1856 0.1412 0.2294   0.001\n"}
+,{"stream_name":"stdout","time":5917.232783774,"data":"EfficientNet-B0 energy in boxes    0.1283  0.0701 0.0582 0.0461 0.0720   0.001\n"}
+,{"stream_name":"stdout","time":5917.232788873,"data":"EfficientNet-B0   pointing game    0.2403  0.0701 0.1702 0.1348 0.2135   0.001\n"}
+,{"stream_name":"stdout","time":5923.977575947,"data":"          model  drop_top  drop_random  value  ci_lo  ci_hi  p_boot\n"}
+,{"stream_name":"stdout","time":5923.977608694,"data":"   ConvNeXtV2-T    0.3500       0.0313 0.3187 0.2897 0.3490   0.001\n"}
+,{"stream_name":"stdout","time":5923.977613587,"data":"         Swin-T    0.2977       0.0266 0.2711 0.2420 0.3022   0.001\n"}
+,{"stream_name":"stdout","time":5923.97761712,"data":"EfficientNet-B0    0.3892       0.1060 0.2831 0.2602 0.3099   0.001\n"}
+,{"stream_name":"stdout","time":5926.711276693,"data":"          model  border  chance  border_correct  border_wrong   value   ci_lo   ci_hi  p_boot\n"}
+,{"stream_name":"stdout","time":5926.711306638,"data":"   ConvNeXtV2-T  0.2595  0.4898          0.2426        0.3118 -0.2303 -0.2504 -0.2104   0.001\n"}
+,{"stream_name":"stdout","time":5926.711311884,"data":"         Swin-T  0.2982  0.4898          0.3009        0.2900 -0.1916 -0.2010 -0.1822   0.001\n"}
+,{"stream_name":"stdout","time":5926.711330975,"data":"EfficientNet-B0  0.3209  0.4898          0.2998        0.3630 -0.1689 -0.1972 -0.1429   0.001\n"}
+,{"stream_name":"stdout","time":5935.316621594,"data":"                                          question                                                          test   value   ci_lo   ci_hi  p_boot                                                     extra\n"}
+,{"stream_name":"stdout","time":5935.316658433,"data":"                            random split inflates? accuracy(has near-copy) - accuracy(no near-copy), P0 test set  0.1861  0.1253  0.2490  0.0005 class-adjusted odds ratio 3.83; n copy/no copy = 1714/240\n"}
+,{"stream_name":"stdout","time":5935.316665098,"data":"                            which model is better?               macro-F1 ConvNeXtV2-T - Swin-T (fold 0, paired)  0.0017 -0.0366  0.0344  0.9930                                                          \n"}
+,{"stream_name":"stdout","time":5935.316669408,"data":"                            which model is better?      macro-F1 ConvNeXtV2-T - EfficientNet-B0 (fold 0, paired)  0.0863  0.0515  0.1229  0.0005                                                          \n"}
+,{"stream_name":"stdout","time":5935.316673855,"data":"                   does the model look at lesions?                        energy in boxes - chance, ConvNeXtV2-T  0.1002  0.0843  0.1157  0.0010                            observed 0.170 vs chance 0.070\n"}
+,{"stream_name":"stdout","time":5935.316678962,"data":"                   does the model look at lesions?                          pointing game - chance, ConvNeXtV2-T  0.2315  0.1817  0.2824  0.0010                            observed 0.302 vs chance 0.070\n"}
+,{"stream_name":"stdout","time":5935.316683286,"data":"                   does the model look at lesions?                              energy in boxes - chance, Swin-T  0.0378  0.0319  0.0433  0.0010                            observed 0.108 vs chance 0.070\n"}
+,{"stream_name":"stdout","time":5935.31668742,"data":"                   does the model look at lesions?                                pointing game - chance, Swin-T  0.1856  0.1412  0.2294  0.0010                            observed 0.256 vs chance 0.070\n"}
+,{"stream_name":"stdout","time":5935.316691333,"data":"                   does the model look at lesions?                     energy in boxes - chance, EfficientNet-B0  0.0582  0.0461  0.0720  0.0010                            observed 0.128 vs chance 0.070\n"}
+,{"stream_name":"stdout","time":5935.316695716,"data":"                   does the model look at lesions?                       pointing game - chance, EfficientNet-B0  0.1702  0.1348  0.2135  0.0010                            observed 0.240 vs chance 0.070\n"}
+,{"stream_name":"stdout","time":5935.31670217,"data":"       does the better model look at lesions more?                         energy in boxes ConvNeXtV2-T - Swin-T  0.0625  0.0513  0.0739  0.0010                                                          \n"}
+,{"stream_name":"stdout","time":5935.316719256,"data":"       does the better model look at lesions more?                energy in boxes ConvNeXtV2-T - EfficientNet-B0  0.0420  0.0302  0.0545  0.0010                                                          \n"}
+,{"stream_name":"stdout","time":5935.316723382,"data":"are errors explained by looking away from lesions?    odds ratio of an error per +1 SD log lift (class-adjusted)  0.7908  0.6223  0.9752  0.0267          OR \u003c 1: looking at lesions lowers the error risk\n"}
+,{"stream_name":"stdout","time":5935.316729371,"data":"                             is Grad-CAM faithful?        drop(top-5 cells) - drop(5 random cells), ConvNeXtV2-T  0.3187  0.2897  0.3490  0.0010                                            0.350 vs 0.031\n"}
+,{"stream_name":"stdout","time":5935.316737692,"data":"                             is Grad-CAM faithful?              drop(top-5 cells) - drop(5 random cells), Swin-T  0.2711  0.2420  0.3022  0.0010                                            0.298 vs 0.027\n"}
+,{"stream_name":"stdout","time":5935.316759474,"data":"                             is Grad-CAM faithful?     drop(top-5 cells) - drop(5 random cells), EfficientNet-B0  0.2831  0.2602  0.3099  0.0010                                            0.389 vs 0.106\n"}
+,{"stream_name":"stdout","time":5935.316764008,"data":"                does the model use the background?                          border energy - chance, ConvNeXtV2-T -0.2303 -0.2504 -0.2104  0.0010                               correct 0.243 / wrong 0.312\n"}
+,{"stream_name":"stdout","time":5935.316768533,"data":"                does the model use the background?                                border energy - chance, Swin-T -0.1916 -0.2010 -0.1822  0.0010                               correct 0.301 / wrong 0.290\n"}
+,{"stream_name":"stdout","time":5935.316772218,"data":"                does the model use the background?                       border energy - chance, EfficientNet-B0 -0.1689 -0.1972 -0.1429  0.0010                               correct 0.300 / wrong 0.363\n"}
+,{"stream_name":"stdout","time":5935.316776357,"data":"total 99 min\n"}
+,{"stream_name":"stderr","time":5941.59684623,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5941.596901105,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5941.755390526,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5941.755423393,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5942.512169134,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":5942.741812693,"data":"[NbConvertApp] Writing 6619235 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":5945.224077306,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5945.976710552,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":5945.976739525,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5945.977059596,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5945.977237346,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5945.978829565,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5945.979056305,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5945.979215253,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5945.97937689,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5945.979528917,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5945.979781898,"data":"[NbConvertApp] Writing 546058 bytes to __results__.html\n"}
+]

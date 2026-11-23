@@ -1,0 +1,118 @@
+[{"stream_name":"stderr","time":8.010331109,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.010381496,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.010387815,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.010391755,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.61813649,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.618181224,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.618186704,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.61819027,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.722632765,"data":"Writing /kaggle/working/rld_worker.py\n"}
+,{"stream_name":"stdout","time":14.799878101000001,"data":"GPUs 2, CPUs 4, loader workers/GPU 2, folds per GPU [[0, 2, 4], [1, 3]]\n"}
+,{"stream_name":"stdout","time":314.786381227,"data":"[   5.0m] gpu0: [   0.1m] [gpu0] == fold 0: train 6956 val 875 test 1938\n"}
+,{"stream_name":"stdout","time":314.787680298,"data":"[   5.0m] gpu1: [   0.1m] [gpu1] == fold 1: train 7075 val 864 test 1830\n"}
+,{"stream_name":"stdout","time":614.804223707,"data":"[  10.0m] gpu0: [   0.1m] [gpu0] == fold 0: train 6956 val 875 test 1938\n"}
+,{"stream_name":"stdout","time":614.805322731,"data":"[  10.0m] gpu1: [   0.1m] [gpu1] == fold 1: train 7075 val 864 test 1830\n"}
+,{"stream_name":"stdout","time":914.804695839,"data":"[  15.0m] gpu0: [   0.1m] [gpu0] == fold 0: train 6956 val 875 test 1938\n"}
+,{"stream_name":"stdout","time":914.80784657,"data":"[  15.0m] gpu1: [   0.1m] [gpu1] == fold 1: train 7075 val 864 test 1830\n"}
+,{"stream_name":"stdout","time":1214.80864181,"data":"[  20.0m] gpu0: [   0.1m] [gpu0] == fold 0: train 6956 val 875 test 1938\n"}
+,{"stream_name":"stdout","time":1214.810222336,"data":"[  20.0m] gpu1: [   0.1m] [gpu1] == fold 1: train 7075 val 864 test 1830\n"}
+,{"stream_name":"stdout","time":1514.814984244,"data":"[  25.0m] gpu0: [   0.1m] [gpu0] == fold 0: train 6956 val 875 test 1938\n"}
+,{"stream_name":"stdout","time":1514.816205782,"data":"[  25.0m] gpu1: [   0.1m] [gpu1] == fold 1: train 7075 val 864 test 1830\n"}
+,{"stream_name":"stdout","time":1814.820973128,"data":"[  30.0m] gpu0: [   0.1m] [gpu0] == fold 0: train 6956 val 875 test 1938\n"}
+,{"stream_name":"stdout","time":1814.822615659,"data":"[  30.0m] gpu1: [   0.1m] [gpu1] == fold 1: train 7075 val 864 test 1830\n"}
+,{"stream_name":"stdout","time":2114.82399255,"data":"[  35.0m] gpu0: [   0.1m] [gpu0] == fold 0: train 6956 val 875 test 1938\n"}
+,{"stream_name":"stdout","time":2114.825228063,"data":"[  35.0m] gpu1: [   0.1m] [gpu1] == fold 1: train 7075 val 864 test 1830\n"}
+,{"stream_name":"stdout","time":2414.823524628,"data":"[  40.0m] gpu0: [   0.1m] [gpu0] == fold 0: train 6956 val 875 test 1938\n"}
+,{"stream_name":"stdout","time":2414.826952634,"data":"[  40.0m] gpu1: [   0.1m] [gpu1] == fold 1: train 7075 val 864 test 1830\n"}
+,{"stream_name":"stdout","time":2714.829997087,"data":"[  45.0m] gpu0: [   0.1m] [gpu0] == fold 0: train 6956 val 875 test 1938\n"}
+,{"stream_name":"stdout","time":2714.832026825,"data":"[  45.0m] gpu1: [   0.1m] [gpu1] == fold 1: train 7075 val 864 test 1830\n"}
+,{"stream_name":"stdout","time":3014.841767867,"data":"[  50.0m] gpu0: [   0.1m] [gpu0] == fold 0: train 6956 val 875 test 1938\n"}
+,{"stream_name":"stdout","time":3014.852066639,"data":"[  50.0m] gpu1: [   0.1m] [gpu1] == fold 1: train 7075 val 864 test 1830\n"}
+,{"stream_name":"stdout","time":3314.837228383,"data":"[  55.0m] gpu0: [   0.1m] [gpu0] == fold 0: train 6956 val 875 test 1938\n"}
+,{"stream_name":"stdout","time":3314.838553085,"data":"[  55.0m] gpu1: [   0.1m] [gpu1] == fold 1: train 7075 val 864 test 1830\n"}
+,{"stream_name":"stdout","time":3614.840807112,"data":"[  60.0m] gpu0: [   0.1m] [gpu0] == fold 0: train 6956 val 875 test 1938\n"}
+,{"stream_name":"stdout","time":3614.849067573,"data":"[  60.0m] gpu1: [   0.1m] [gpu1] == fold 1: train 7075 val 864 test 1830\n"}
+,{"stream_name":"stdout","time":3914.838529666,"data":"[  65.0m] gpu0: [  64.9m] [gpu0] det f0: test images with \u003e=1 detection 994/1938; by class {'Healthy': 0.225, 'Blast': 0.7157190635451505, 'Brown Spot': 0.8125, 'Leaf Smut': 0.6567164179104478, 'Rice Tungro': 0.5276967930029155, 'Sheath Blight': 0.15680473372781065}\n"}
+,{"stream_name":"stdout","time":3914.839376972,"data":"[  65.0m] gpu1: [  64.7m] [gpu1] det f1: {'map50': 0.18404447318415265, 'map50_95': 0.0740137814250868, 'precision': 0.40589110381214294, 'recall': 0.2084623323013416}\n"}
+,{"stream_name":"stdout","time":4214.845886303,"data":"[  70.0m] gpu0: [  69.8m] [gpu0] crop f0 ep  2 loss 1.2898 val_f1 0.6353\n"}
+,{"stream_name":"stdout","time":4214.849777132,"data":"[  70.0m] gpu1: [  68.1m] [gpu1] crop f1 ep  1 loss 1.5328 val_f1 0.5144\n"}
+,{"stream_name":"stdout","time":4514.85297684,"data":"[  75.0m] gpu0: [  74.5m] [gpu0] crop f0 ep  4 loss 1.1823 val_f1 0.6414\n"}
+,{"stream_name":"stdout","time":4514.856109992,"data":"[  75.0m] gpu1: [  72.8m] [gpu1] crop f1 ep  3 loss 1.2249 val_f1 0.6467\n"}
+,{"stream_name":"stdout","time":4814.85999502,"data":"[  80.0m] gpu0: [  79.3m] [gpu0] crop f0 ep  6 loss 1.1053 val_f1 0.6403\n"}
+,{"stream_name":"stdout","time":4814.861450035,"data":"[  80.0m] gpu1: [  80.0m] [gpu1] crop f1 ep  6 loss 1.1128 val_f1 0.6881\n"}
+,{"stream_name":"stdout","time":5114.856339156,"data":"[  85.0m] gpu0: [  84.1m] [gpu0] crop f0 ep  8 loss 1.0471 val_f1 0.6615\n"}
+,{"stream_name":"stdout","time":5114.857864999,"data":"[  85.0m] gpu1: [  84.7m] [gpu1] crop f1 ep  8 loss 1.0715 val_f1 0.6762\n"}
+,{"stream_name":"stdout","time":5414.873943065,"data":"[  90.0m] gpu0: [  88.9m] [gpu0] crop f0 ep 10 loss 0.9950 val_f1 0.6611\n"}
+,{"stream_name":"stdout","time":5414.875240714,"data":"[  90.0m] gpu1: [  89.5m] [gpu1] crop f1 ep 10 loss 1.0279 val_f1 0.6844\n"}
+,{"stream_name":"stdout","time":5714.880996431,"data":"[  95.0m] gpu0: [  94.9m] [gpu0] crop f0 TEST [det boxes] macroF1 0.5882\n"}
+,{"stream_name":"stdout","time":5714.882593618,"data":"[  95.0m] gpu1: [  94.5m] [gpu1] crop f1 ep 12 loss 1.0074 val_f1 0.6950\n"}
+,{"stream_name":"stdout","time":6014.878548972,"data":"[ 100.0m] gpu0: [  96.0m] [gpu0] == fold 2: train 7033 val 743 test 1993\n"}
+,{"stream_name":"stdout","time":6014.879787809,"data":"[ 100.0m] gpu1: [  96.5m] [gpu1] == fold 3: train 7147 val 866 test 1756\n"}
+,{"stream_name":"stdout","time":6314.885487621,"data":"[ 105.0m] gpu0: [  96.0m] [gpu0] == fold 2: train 7033 val 743 test 1993\n"}
+,{"stream_name":"stdout","time":6314.886856176,"data":"[ 105.0m] gpu1: [  96.5m] [gpu1] == fold 3: train 7147 val 866 test 1756\n"}
+,{"stream_name":"stdout","time":6614.897938396,"data":"[ 110.0m] gpu0: [  96.0m] [gpu0] == fold 2: train 7033 val 743 test 1993\n"}
+,{"stream_name":"stdout","time":6614.899160444,"data":"[ 110.0m] gpu1: [  96.5m] [gpu1] == fold 3: train 7147 val 866 test 1756\n"}
+,{"stream_name":"stdout","time":6914.905403756,"data":"[ 115.0m] gpu0: [  96.0m] [gpu0] == fold 2: train 7033 val 743 test 1993\n"}
+,{"stream_name":"stdout","time":6914.906599147,"data":"[ 115.0m] gpu1: [  96.5m] [gpu1] == fold 3: train 7147 val 866 test 1756\n"}
+,{"stream_name":"stdout","time":7214.905604286,"data":"[ 120.0m] gpu0: [  96.0m] [gpu0] == fold 2: train 7033 val 743 test 1993\n"}
+,{"stream_name":"stdout","time":7214.906698852,"data":"[ 120.0m] gpu1: [  96.5m] [gpu1] == fold 3: train 7147 val 866 test 1756\n"}
+,{"stream_name":"stdout","time":7514.914971442,"data":"[ 125.0m] gpu0: [  96.0m] [gpu0] == fold 2: train 7033 val 743 test 1993\n"}
+,{"stream_name":"stdout","time":7514.91642243,"data":"[ 125.0m] gpu1: [  96.5m] [gpu1] == fold 3: train 7147 val 866 test 1756\n"}
+,{"stream_name":"stdout","time":7814.917761402,"data":"[ 130.0m] gpu0: [  96.0m] [gpu0] == fold 2: train 7033 val 743 test 1993\n"}
+,{"stream_name":"stdout","time":7814.922141833,"data":"[ 130.0m] gpu1: [  96.5m] [gpu1] == fold 3: train 7147 val 866 test 1756\n"}
+,{"stream_name":"stdout","time":8114.919892144,"data":"[ 135.0m] gpu0: [  96.0m] [gpu0] == fold 2: train 7033 val 743 test 1993\n"}
+,{"stream_name":"stdout","time":8114.922025595,"data":"[ 135.0m] gpu1: [  96.5m] [gpu1] == fold 3: train 7147 val 866 test 1756\n"}
+,{"stream_name":"stdout","time":8414.931981462,"data":"[ 140.0m] gpu0: [  96.0m] [gpu0] == fold 2: train 7033 val 743 test 1993\n"}
+,{"stream_name":"stdout","time":8414.935222596,"data":"[ 140.0m] gpu1: [  96.5m] [gpu1] == fold 3: train 7147 val 866 test 1756\n"}
+,{"stream_name":"stdout","time":8714.935722429,"data":"[ 145.0m] gpu0: [  96.0m] [gpu0] == fold 2: train 7033 val 743 test 1993\n"}
+,{"stream_name":"stdout","time":8714.940114228,"data":"[ 145.0m] gpu1: [  96.5m] [gpu1] == fold 3: train 7147 val 866 test 1756\n"}
+,{"stream_name":"stdout","time":9014.946935675,"data":"[ 150.0m] gpu0: [  96.0m] [gpu0] == fold 2: train 7033 val 743 test 1993\n"}
+,{"stream_name":"stdout","time":9014.948263096,"data":"[ 150.0m] gpu1: [  96.5m] [gpu1] == fold 3: train 7147 val 866 test 1756\n"}
+,{"stream_name":"stdout","time":9314.953784675,"data":"[ 155.0m] gpu0: [  96.0m] [gpu0] == fold 2: train 7033 val 743 test 1993\n"}
+,{"stream_name":"stdout","time":9314.954285952,"data":"[ 155.0m] gpu1: [  96.5m] [gpu1] == fold 3: train 7147 val 866 test 1756\n"}
+,{"stream_name":"stdout","time":9614.960057372,"data":"[ 160.0m] gpu0: [ 159.0m] [gpu0] crop f2 ep  1 loss 1.5411 val_f1 0.4933\n"}
+,{"stream_name":"stdout","time":9614.961224536,"data":"[ 160.0m] gpu1: [ 159.7m] [gpu1] crop f3 ep 1 step 150/223 (1.3 min)\n"}
+,{"stream_name":"stdout","time":9914.955853812,"data":"[ 165.0m] gpu0: [ 163.6m] [gpu0] crop f2 ep  3 loss 1.3735 val_f1 0.5806\n"}
+,{"stream_name":"stdout","time":9914.956545117,"data":"[ 165.0m] gpu1: [ 163.2m] [gpu1] crop f3 ep  2 loss 1.2879 val_f1 0.5833\n"}
+,{"stream_name":"stdout","time":10214.963460871,"data":"[ 170.0m] gpu0: [ 168.2m] [gpu0] crop f2 ep  5 loss 1.1455 val_f1 0.5725\n"}
+,{"stream_name":"stdout","time":10214.967957225,"data":"[ 170.0m] gpu1: [ 168.1m] [gpu1] crop f3 ep  4 loss 1.1661 val_f1 0.6362\n"}
+,{"stream_name":"stdout","time":10514.970998072,"data":"[ 175.0m] gpu0: [ 172.9m] [gpu0] crop f2 ep  7 loss 1.0922 val_f1 0.5865\n"}
+,{"stream_name":"stdout","time":10514.97508834,"data":"[ 175.0m] gpu1: [ 173.0m] [gpu1] crop f3 ep  6 loss 1.1074 val_f1 0.6327\n"}
+,{"stream_name":"stdout","time":10814.977595677,"data":"[ 180.0m] gpu0: [ 179.7m] [gpu0] crop f2 ep 10 loss 1.0220 val_f1 0.5936\n"}
+,{"stream_name":"stdout","time":10814.978869763,"data":"[ 180.0m] gpu1: [ 177.9m] [gpu1] crop f3 ep  8 loss 1.0611 val_f1 0.6293\n"}
+,{"stream_name":"stdout","time":11114.996041802,"data":"[ 185.0m] gpu0: [ 184.4m] [gpu0] crop f2 ep 12 loss 0.9917 val_f1 0.5978\n"}
+,{"stream_name":"stdout","time":11115.000616792,"data":"[ 185.0m] gpu1: [ 182.8m] [gpu1] crop f3 ep 10 loss 1.0107 val_f1 0.6470\n"}
+,{"stream_name":"stdout","time":11414.984253751,"data":"[ 190.0m] gpu0: [ 186.6m] [gpu0] SKIP fold 4: time budget reached\n"}
+,{"stream_name":"stdout","time":11414.985243958,"data":"[ 190.0m] gpu1: [ 188.8m] [gpu1] == fold 3 done in 92 min\n"}
+,{"stream_name":"stdout","time":11414.986556694,"data":"exit codes: [0, 0]\n"}
+,{"stream_name":"stdout","time":11415.376476803,"data":" fold  det_map50  det_recall  img_with_det  crop_det_f1  crop_gt_f1  minutes\n"}
+,{"stream_name":"stdout","time":11415.376505757,"data":"    0     0.1774      0.2053        0.5129       0.5882      0.6511  95.8611\n"}
+,{"stream_name":"stdout","time":11415.376512142,"data":"    1     0.1840      0.2085        0.4470       0.5636      0.6113  96.3201\n"}
+,{"stream_name":"stdout","time":11415.376517221,"data":"    2     0.1483      0.1828        0.4285       0.5717      0.6466  90.6101\n"}
+,{"stream_name":"stdout","time":11415.376533762,"data":"    3     0.2113      0.2185        0.3565       0.5456      0.5889  92.3849\n"}
+,{"stream_name":"stdout","time":11415.376538968,"data":"\n"}
+,{"stream_name":"stdout","time":11415.376543469,"data":"MEAN\n"}
+,{"stream_name":"stdout","time":11415.376547697,"data":" fold             1.5000\n"}
+,{"stream_name":"stdout","time":11415.376552011,"data":"det_map50        0.1803\n"}
+,{"stream_name":"stdout","time":11415.376557273,"data":"det_recall       0.2037\n"}
+,{"stream_name":"stdout","time":11415.376561875,"data":"img_with_det     0.4362\n"}
+,{"stream_name":"stdout","time":11415.376566335,"data":"crop_det_f1      0.5673\n"}
+,{"stream_name":"stdout","time":11415.37657059,"data":"crop_gt_f1       0.6245\n"}
+,{"stream_name":"stdout","time":11415.37657468,"data":"minutes         93.7941\n"}
+,{"stream_name":"stdout","time":11415.376579495,"data":"\n"}
+,{"stream_name":"stdout","time":11415.376584112,"data":"Detection rate by class (fold mean)\n"}
+,{"stream_name":"stdout","time":11415.376588345,"data":" Healthy          0.136\n"}
+,{"stream_name":"stdout","time":11415.376592518,"data":"Blast            0.643\n"}
+,{"stream_name":"stdout","time":11415.376602687,"data":"Brown Spot       0.764\n"}
+,{"stream_name":"stdout","time":11415.37660636,"data":"Leaf Smut        0.571\n"}
+,{"stream_name":"stdout","time":11415.376609241,"data":"Rice Tungro      0.396\n"}
+,{"stream_name":"stdout","time":11415.376612099,"data":"Sheath Blight    0.134\n"}
+,{"stream_name":"stderr","time":11418.009512556,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":11418.009547247,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":11418.193883973,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":11418.193921487,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":11419.036625923,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":11419.126661525,"data":"[NbConvertApp] Writing 30162 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":11421.810339467,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":11422.428514287,"data":"[NbConvertApp] Writing 382831 bytes to __results__.html\n"}
+]

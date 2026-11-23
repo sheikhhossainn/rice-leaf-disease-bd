@@ -1,0 +1,10 @@
+{
+ "model": "ConvNeXtV2-T",
+ "fold": 2,
+ "seed": 2,
+ "clean": false,
+ "n_train": 6822,
+ "minutes": 16.040183007717133,
+ "best_val_f1": 0.7521807045859782,
+ "test_macro_f1": 0.7683310505949362
+}

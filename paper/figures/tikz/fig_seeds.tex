@@ -1,0 +1,18 @@
+%% (a) pooled macro-F1 of each training seed (5 folds each); (b) variance decomposition of run-level macro-F1
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.8cm}, paper, width=0.47\linewidth, height=4.8cm]
+\nextgroupplot[xtick={0,1,2}, xticklabels={ConvNeXtV2-T, Swin-T, ResNet-50}, xmin=-0.5, xmax=2.5,
+  ymin=0.70, ymax=0.76, ylabel={Pooled macro-F1}, title={(a) Three training seeds},
+  legend style={at={(0.5,-0.22)}, anchor=north}, legend columns=3,
+  /pgfplots/table/x expr={\thisrow{mi} + 0.12*(\thisrow{seed}-1)}]
+\addplot[only marks, mark=*, mark size=2.2pt, cBlue] table[y=f1, restrict expr to domain={\thisrow{seed}}{0:0}] {\datadir/seeds.csv};
+\addplot[only marks, mark=square*, mark size=2pt, cOrange] table[y=f1, restrict expr to domain={\thisrow{seed}}{1:1}] {\datadir/seeds.csv};
+\addplot[only marks, mark=triangle*, mark size=2.4pt, cGreen] table[y=f1, restrict expr to domain={\thisrow{seed}}{2:2}] {\datadir/seeds.csv};
+\legend{seed 0, seed 1, seed 2}
+\nextgroupplot[ybar, bar width=14pt, ymin=0, ymax=0.6, ylabel={$\eta^2$ (share of variance)},
+  xtick=data, xticklabels from table={\datadir/seed_anova.csv}{label}, title={(b) Sources of variance},
+  enlarge x limits=0.2, nodes near coords, every node near coord/.append style={font=\tiny,
+  /pgf/number format/.cd, fixed, precision=2, zerofill}]
+\addplot[fill=cPurple!70, draw=cPurple!70!black] table[x expr=\coordindex, y=eta_sq] {\datadir/seed_anova.csv};
+\end{groupplot}
+\end{tikzpicture}

@@ -1,0 +1,43 @@
+model,mi,cls,ci,f1
+ConvNeXtV2-T,0,Healthy,0,0.8694
+ConvNeXtV2-T,0,Blast,1,0.6600
+ConvNeXtV2-T,0,BrownSpot,2,0.6964
+ConvNeXtV2-T,0,LeafSmut,3,0.5263
+ConvNeXtV2-T,0,Tungro,4,0.8410
+ConvNeXtV2-T,0,ShBlight,5,0.9134
+Swin-T,1,Healthy,0,0.8610
+Swin-T,1,Blast,1,0.6833
+Swin-T,1,BrownSpot,2,0.6801
+Swin-T,1,LeafSmut,3,0.4759
+Swin-T,1,Tungro,4,0.8500
+Swin-T,1,ShBlight,5,0.9137
+DINOv2 ViT-S,2,Healthy,0,0.8640
+DINOv2 ViT-S,2,Blast,1,0.6599
+DINOv2 ViT-S,2,BrownSpot,2,0.6808
+DINOv2 ViT-S,2,LeafSmut,3,0.4300
+DINOv2 ViT-S,2,Tungro,4,0.8353
+DINOv2 ViT-S,2,ShBlight,5,0.9052
+ResNet-50,3,Healthy,0,0.8542
+ResNet-50,3,Blast,1,0.6550
+ResNet-50,3,BrownSpot,2,0.7118
+ResNet-50,3,LeafSmut,3,0.4022
+ResNet-50,3,Tungro,4,0.8406
+ResNet-50,3,ShBlight,5,0.9064
+EfficientNetV2-S,4,Healthy,0,0.8385
+EfficientNetV2-S,4,Blast,1,0.6078
+EfficientNetV2-S,4,BrownSpot,2,0.6596
+EfficientNetV2-S,4,LeafSmut,3,0.4332
+EfficientNetV2-S,4,Tungro,4,0.8052
+EfficientNetV2-S,4,ShBlight,5,0.8864
+EfficientNet-B0,5,Healthy,0,0.7944
+EfficientNet-B0,5,Blast,1,0.5257
+EfficientNet-B0,5,BrownSpot,2,0.6029
+EfficientNet-B0,5,LeafSmut,3,0.3318
+EfficientNet-B0,5,Tungro,4,0.7790
+EfficientNet-B0,5,ShBlight,5,0.8690
+MobileNetV3-L,6,Healthy,0,0.7917
+MobileNetV3-L,6,Blast,1,0.5196
+MobileNetV3-L,6,BrownSpot,2,0.6074
+MobileNetV3-L,6,LeafSmut,3,0.3249
+MobileNetV3-L,6,Tungro,4,0.7964
+MobileNetV3-L,6,ShBlight,5,0.8514

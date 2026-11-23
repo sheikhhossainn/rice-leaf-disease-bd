@@ -1,0 +1,13 @@
+{
+  "id": "shahiismyname/rld-11-models",
+  "title": "RLD 11 Models",
+  "code_file": "models.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["shahiismyname/rld-10-preprocessing"]
+}

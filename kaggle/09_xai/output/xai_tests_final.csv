@@ -1,0 +1,24 @@
+question,test,value,ci_lo,ci_hi,p_boot,extra,p_holm
+random split inflates?,"accuracy(same group (pHash / <=10 s burst) in training) - accuracy(no same-group image in training), P0 test set",0.1860657331777517,0.1252511480963473,0.2489587571096361,0.0005,class-adjusted odds ratio 3.83; n copy/no copy = 1714/240,0.0115
+which model is better?,"macro-F1 ConvNeXtV2-T - Swin-T (fold 0, paired)",0.0017098345944817,-0.0366210314569777,0.0343974599071572,0.993,,0.993
+which model is better?,"macro-F1 ConvNeXtV2-T - EfficientNet-B0 (fold 0, paired)",0.0863334837711465,0.0514930801662976,0.1229406666495027,0.0005,,0.0115
+does the model look at lesions?,"energy in boxes - chance, ConvNeXtV2-T",0.1002037988912995,0.0843213510297999,0.1157373931557016,0.001,observed 0.170 vs chance 0.070,0.021
+does the model look at lesions?,"pointing game - chance, ConvNeXtV2-T",0.2314993831566415,0.1817134896980262,0.2823888472373075,0.001,observed 0.302 vs chance 0.070,0.021
+does the model look at lesions?,"energy in boxes - chance, Swin-T",0.0377510551442172,0.0319197450161067,0.0432907789777974,0.001,observed 0.108 vs chance 0.070,0.021
+does the model look at lesions?,"pointing game - chance, Swin-T",0.1855606348210889,0.1411528478850758,0.2293829088953821,0.001,observed 0.256 vs chance 0.070,0.021
+does the model look at lesions?,"energy in boxes - chance, EfficientNet-B0",0.0582258909305108,0.0461019628417498,0.0720431699639557,0.001,observed 0.128 vs chance 0.070,0.021
+does the model look at lesions?,"pointing game - chance, EfficientNet-B0",0.170247718709238,0.1347882029371254,0.2135082208980074,0.001,observed 0.240 vs chance 0.070,0.021
+"do models differ in lesion focus? (architecture-dependent, not an accuracy ranking)",energy in boxes ConvNeXtV2-T - Swin-T,0.0624527437470823,0.0513480042420129,0.0738884331749471,0.001,,0.021
+"do models differ in lesion focus? (architecture-dependent, not an accuracy ranking)",energy in boxes ConvNeXtV2-T - EfficientNet-B0,0.0419779079607887,0.0302286621228746,0.0545033653615771,0.001,,0.021
+are errors explained by looking away from lesions?,odds ratio of an error per +1 SD log lift (class-adjusted),0.7908404645377729,0.6223132605599336,0.9752460246655178,0.0266666666666666,OR < 1: looking at lesions lowers the error risk,0.133333333333333
+is Grad-CAM faithful?,"drop(top-5 cells) - drop(5 random cells), ConvNeXtV2-T",0.3187427825320933,0.2896571960602929,0.3489902207450533,0.001,0.350 vs 0.031,0.021
+is Grad-CAM faithful?,"drop(top-5 cells) - drop(5 random cells), Swin-T",0.2711100582450887,0.2420095168094281,0.3021931737142026,0.001,0.298 vs 0.027,0.021
+is Grad-CAM faithful?,"drop(top-5 cells) - drop(5 random cells), EfficientNet-B0",0.2831492609842007,0.2602324772525969,0.3098686296230208,0.001,0.389 vs 0.106,0.021
+does the model use the background?,"border energy - chance, ConvNeXtV2-T",-0.2303359195678474,-0.2504232544104087,-0.2103991863051458,0.001,correct 0.243 / wrong 0.312,0.021
+does the model use the background?,"border energy - chance, Swin-T",-0.1915547708358711,-0.201027966356279,-0.1822473907106766,0.001,correct 0.301 / wrong 0.290,0.021
+does the model use the background?,"border energy - chance, EfficientNet-B0",-0.1688639355918051,-0.1972320872674388,-0.1428801573459244,0.001,correct 0.300 / wrong 0.363,0.021
+random split inflates? (placebo),"accuracy gap multi-group - singleton, P1 test set (placebo)",0.07734694192195624,-0.0040561684372370285,0.15719535647214394,0.059,,0.216
+random split inflates? (placebo),difference-in-differences P0 gap - P1 gap (leakage effect),0.10207596016205756,-0.002300165907551088,0.20671721889485462,0.054,,0.216
+does the model use the background?,"border share wrong - correct, ConvNeXtV2-T",0.0691630639458371,0.025578968825104784,0.11334923416740594,0.003,,0.021
+does the model use the background?,"border share wrong - correct, Swin-T",-0.010873041400134897,-0.03591787459963011,0.011084314806987098,0.4,,0.8
+does the model use the background?,"border share wrong - correct, EfficientNet-B0",0.06318824829586561,0.022702353881031808,0.10053188406114434,0.001,,0.021

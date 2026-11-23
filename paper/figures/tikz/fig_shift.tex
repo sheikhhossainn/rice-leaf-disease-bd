@@ -1,0 +1,27 @@
+%% (a) Paired shift cost: macro-F1 on the same held-out images, by the model that saw the date/phone in training
+%%     (P1 out-of-fold, "seen") and by the model trained without it (P2 temporal / P3 device, "unseen"). Seed 0.
+%% (b) External test sets, prediction restricted to the shared classes; black dash = chance for that set.
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.5cm}, paper, height=5.2cm]
+\nextgroupplot[width=0.47\linewidth, ybar, bar width=5pt, ymin=0, ymax=1, ylabel={Macro-F1},
+  xtick=data, xticklabels={ConvNeXtV2-T, Swin-T, ResNet-50, DINOv2 ViT-S}, x tick label style={rotate=25, anchor=north east},
+  title={(a) Temporal (P2) and device (P3) shift}, enlarge x limits=0.15,
+  legend style={at={(0.5,-0.42)}, anchor=north}, legend columns=2]
+\addplot[fill=cOrange!45, draw=cOrange!70!black] table[x expr=\coordindex, y=f1_in_P2] {\datadir/shift_paired.csv};
+\addplot[fill=cOrange, draw=cOrange!70!black] table[x expr=\coordindex, y=f1_shift_P2] {\datadir/shift_paired.csv};
+\addplot[fill=cBlue!35, draw=cBlue!70!black] table[x expr=\coordindex, y=f1_in_P3] {\datadir/shift_paired.csv};
+\addplot[fill=cBlue, draw=cBlue!70!black] table[x expr=\coordindex, y=f1_shift_P3] {\datadir/shift_paired.csv};
+\legend{P2 date seen, P2 date unseen, P3 phone seen, P3 phone unseen}
+\nextgroupplot[width=0.47\linewidth, ybar, bar width=5pt, ymin=0, ymax=0.8, ylabel={Macro-F1 (shared classes)},
+  xtick=data, xticklabels from table={\datadir/external.csv}{label},
+  title={(b) External test sets (P4)}, enlarge x limits=0.15,
+  legend style={at={(0.5,-0.3)}, anchor=north}, legend columns=2]
+\addplot[fill=mConvNeXt, draw=mConvNeXt!70!black] table[x expr=\coordindex, y=ConvNeXtV2T] {\datadir/external.csv};
+\addplot[fill=mSwin, draw=mSwin!70!black] table[x expr=\coordindex, y=SwinT] {\datadir/external.csv};
+\addplot[fill=mResNet, draw=mResNet!70!black] table[x expr=\coordindex, y=ResNet50] {\datadir/external.csv};
+\addplot[fill=mDINO, draw=mDINO!70!black] table[x expr=\coordindex, y=DINOv2ViTS] {\datadir/external.csv};
+\legend{ConvNeXtV2-T, Swin-T, ResNet-50, DINOv2 ViT-S}
+% chance level of each test set (stratified guessing over its shared classes)
+\addplot[forget plot, only marks, mark=-, mark size=12pt, line width=1.3pt, black] table[x expr=\coordindex, y=chance] {\datadir/external.csv};
+\end{groupplot}
+\end{tikzpicture}

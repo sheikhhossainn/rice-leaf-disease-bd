@@ -1,0 +1,66 @@
+[{"stream_name":"stdout","time":20.58964089,"data":"[   15.3s] files under input: 26163\n"}
+,{"stream_name":"stdout","time":20.609804245,"data":"[   15.4s]   dir  2244  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Annotated images ( visual with labels)/Rice Tungro/labels\n"}
+,{"stream_name":"stdout","time":20.609843093,"data":"[   15.4s]   dir  2244  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Annotated images ( visual with labels)/Rice Tungro/visuals\n"}
+,{"stream_name":"stdout","time":20.609851288,"data":"[   15.4s]   dir  2244  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Original images/Rice Tungro\n"}
+,{"stream_name":"stdout","time":20.609857055,"data":"[   15.4s]   dir  2178  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Annotated images ( visual with labels)/Brown spot/labels\n"}
+,{"stream_name":"stdout","time":20.609862078,"data":"[   15.4s]   dir  2178  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Annotated images ( visual with labels)/Brown spot/visuals\n"}
+,{"stream_name":"stdout","time":20.609867519,"data":"[   15.4s]   dir  2178  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Original images/Brown spot\n"}
+,{"stream_name":"stdout","time":20.609873315,"data":"[   15.4s]   dir  1722  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Annotated images ( visual with labels)/Sheath blight/labels\n"}
+,{"stream_name":"stdout","time":20.609878673,"data":"[   15.4s]   dir  1722  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Annotated images ( visual with labels)/Sheath blight/visuals\n"}
+,{"stream_name":"stdout","time":20.609883912,"data":"[   15.4s]   dir  1722  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Original images/Sheath blight\n"}
+,{"stream_name":"stdout","time":20.609891151,"data":"[   15.4s]   dir  1575  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Original images/Healthy\n"}
+,{"stream_name":"stdout","time":20.609896681,"data":"[   15.4s]   dir  1326  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Annotated images ( visual with labels)/Blast/labels\n"}
+,{"stream_name":"stdout","time":20.609901988,"data":"[   15.4s]   dir  1326  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Annotated images ( visual with labels)/Blast/visuals\n"}
+,{"stream_name":"stdout","time":20.609907307,"data":"[   15.4s]   dir  1326  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Original images/Blast\n"}
+,{"stream_name":"stdout","time":20.609911859,"data":"[   15.4s]   dir   724  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Annotated images ( visual with labels)/Leaf smut/labels\n"}
+,{"stream_name":"stdout","time":20.609942654,"data":"[   15.4s]   dir   724  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Annotated images ( visual with labels)/Leaf smut/visuals\n"}
+,{"stream_name":"stdout","time":20.609948173,"data":"[   15.4s]   dir   724  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Original images/Leaf smut\n"}
+,{"stream_name":"stdout","time":20.609953195,"data":"[   15.4s]   dir     5  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho\n"}
+,{"stream_name":"stdout","time":20.609957959,"data":"[   15.4s]   dir     1  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD\n"}
+,{"stream_name":"stdout","time":20.710027771,"data":"[   15.5s]    1326  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Original images/Blast\n"}
+,{"stream_name":"stdout","time":20.710068804,"data":"[   15.5s]    2178  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Original images/Brown spot\n"}
+,{"stream_name":"stdout","time":20.710075953,"data":"[   15.5s]    1575  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Original images/Healthy\n"}
+,{"stream_name":"stdout","time":20.710081528,"data":"[   15.5s]     724  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Original images/Leaf smut\n"}
+,{"stream_name":"stdout","time":20.710087101,"data":"[   15.5s]    2244  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Original images/Rice Tungro\n"}
+,{"stream_name":"stdout","time":20.710118217,"data":"[   15.5s]    1722  /kaggle/input/datasets/shahiismyname/riceleafdiseasebd-dataset/RiceLeafDiseaseBD A Field-Based Annotated Smartpho/RiceLeafDiseaseBD/RiceLeafDiseaseBD/Original images/Sheath blight\n"}
+,{"stream_name":"stdout","time":20.736607121,"data":"[   15.5s] original images: 9769\n"}
+,{"stream_name":"stdout","time":23.05244252,"data":"[   17.8s] metadata rows: 9769 cols: ['Class', 'Original_Filename', 'New_Filename', 'Original_Width_px', 'Original_Height_px', 'Original_FileSize_KB', 'Resized_Width_px', 'Resized_Height_px', 'Resized_FileSize_KB']\n"}
+,{"stream_name":"stdout","time":23.09283096,"data":"[   17.8s] metadata match rate: 1.0\n"}
+,{"stream_name":"stdout","time":206.695004924,"data":"[  201.4s] hashed + cached\n"}
+,{"stream_name":"stdout","time":216.221981064,"data":"[  211.0s] near-dup pairs: 5145 cross-class: 139\n"}
+,{"stream_name":"stdout","time":216.269735593,"data":"[  211.0s] groups: 2198 max size: 101\n"}
+,{"stream_name":"stdout","time":217.058288571,"data":"[  211.8s] leak P0: 0.8860682539158452 leak P1: 0.0\n"}
+,{"stream_name":"stdout","time":555.983186101,"data":"[  550.7s] boxes: 70067 unknown\n"}
+,{"stream_name":"stdout","time":562.219993552,"data":"{\n"}
+,{"stream_name":"stdout","time":562.220030873,"data":" \"n_images\": 9769,\n"}
+,{"stream_name":"stdout","time":562.220037723,"data":" \"metadata_match_rate\": 1.0,\n"}
+,{"stream_name":"stdout","time":562.220043384,"data":" \"near_duplicate_pairs_same_class\": 5006,\n"}
+,{"stream_name":"stdout","time":562.220068484,"data":" \"near_duplicate_pairs_cross_class\": 139,\n"}
+,{"stream_name":"stdout","time":562.220071684,"data":" \"phash_exact_duplicates\": 136,\n"}
+,{"stream_name":"stdout","time":562.220074292,"data":" \"n_groups\": 2198,\n"}
+,{"stream_name":"stdout","time":562.220076825,"data":" \"group_size_max\": 101,\n"}
+,{"stream_name":"stdout","time":562.220079476,"data":" \"group_size_mean\": 4.44449499545041,\n"}
+,{"stream_name":"stdout","time":562.22008213,"data":" \"singletons\": 950,\n"}
+,{"stream_name":"stdout","time":562.220084696,"data":" \"leak_rate_P0_random\": 0.8860682539158452,\n"}
+,{"stream_name":"stdout","time":562.220127101,"data":" \"leak_rate_P1_grouped\": 0.0,\n"}
+,{"stream_name":"stdout","time":562.220133857,"data":" \"P1_fold_sizes\": [\n"}
+,{"stream_name":"stdout","time":562.220138627,"data":"  1938,\n"}
+,{"stream_name":"stdout","time":562.220142636,"data":"  1830,\n"}
+,{"stream_name":"stdout","time":562.220146606,"data":"  1993,\n"}
+,{"stream_name":"stdout","time":562.220150907,"data":"  1756,\n"}
+,{"stream_name":"stdout","time":562.220154796,"data":"  2252\n"}
+,{"stream_name":"stdout","time":562.220158655,"data":" ],\n"}
+,{"stream_name":"stdout","time":562.220162406,"data":" \"n_label_files\": 8194,\n"}
+,{"stream_name":"stdout","time":562.220166318,"data":" \"n_boxes\": 70067,\n"}
+,{"stream_name":"stdout","time":562.220170334,"data":" \"dataset_version_guess\": \"unknown\",\n"}
+,{"stream_name":"stdout","time":562.220174488,"data":" \"share_boxes_below_8px_at_224\": 0.690981489146103,\n"}
+,{"stream_name":"stdout","time":562.220178594,"data":" \"share_boxes_below_8px_at_384\": 0.5608060856037792\n"}
+,{"stream_name":"stdout","time":562.220182681,"data":"}\n"}
+,{"stream_name":"stdout","time":562.220186478,"data":"[  557.0s] done\n"}
+,{"stream_name":"stderr","time":565.388122246,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":565.388158804,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":565.716790825,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":565.716866665,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":567.445610906,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":568.769493192,"data":"[NbConvertApp] Writing 368852 bytes to __results__.html\n"}
+]

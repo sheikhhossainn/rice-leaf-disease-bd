@@ -1,0 +1,8 @@
+{
+ "model": "DINOv2 ViT-S",
+ "setting": "P2",
+ "n_train": 7805,
+ "n_test": 1964,
+ "best_val_f1": 0.6459788995444664,
+ "minutes": 7.584396974245707
+}

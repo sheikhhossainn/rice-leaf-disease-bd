@@ -1,0 +1,17 @@
+%% Row-normalised confusion matrix of ConvNeXtV2-T (P1, pooled out-of-fold, 9,769 images).
+%% Cell text = recall share of the true class; edit colours via the colormap line.
+\begin{tikzpicture}
+\begin{axis}[width=7.4cm, height=7.4cm, enlargelimits=false, axis on top,
+  colormap={blues}{rgb255=(247,251,255) rgb255=(107,174,214) rgb255=(8,48,107)}, colorbar, point meta min=0, point meta max=1,
+  colorbar style={width=2.5mm, ytick={0,0.5,1}, yticklabel style={font=\scriptsize}},
+  xtick={0,...,5}, ytick={0,...,5}, y dir=reverse,
+  xticklabels={Healthy,Blast,BrownSpot,LeafSmut,Tungro,ShBlight},
+  yticklabels={Healthy,Blast,BrownSpot,LeafSmut,Tungro,ShBlight},
+  x tick label style={rotate=40, anchor=north east, font=\scriptsize}, y tick label style={font=\scriptsize},
+  xlabel={Predicted}, ylabel={True}, label style={font=\small},
+  nodes near coords={\pgfmathprintnumber[fixed, precision=2, zerofill]{\pgfplotspointmeta}},
+  every node near coord/.append style={font=\tiny, anchor=center,
+    color=black}]
+\addplot[matrix plot*, mesh/cols=6, point meta=explicit] table[x=x, y=y, meta=rate] {\datadir/confusion_best.csv};
+\end{axis}
+\end{tikzpicture}

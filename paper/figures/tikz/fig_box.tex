@@ -1,0 +1,22 @@
+%% Box-guided training (lambda = 0.5) vs. identical control (lambda = 0).
+%% (a) pointing game per class (P1, pooled); (b) device-shift drop per training seed (P3).
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=2.2cm}, paper, height=5cm]
+\nextgroupplot[width=0.52\linewidth, ybar, bar width=4.5pt, ymin=0, ymax=0.7, ylabel={Pointing game},
+  xtick=data, xticklabels from table={\datadir/pointing_by_class.csv}{cls}, x tick label style={font=\tiny},
+  title={(a) Is the attention peak inside a lesion box?}, enlarge x limits=0.13,
+  legend style={at={(0.5,-0.22)}, anchor=north}, legend columns=2]
+\addplot[fill=cGrey!50, draw=cGrey] table[x expr=\coordindex, y=cam_ctl] {\datadir/pointing_by_class.csv};
+\addplot[fill=cBlue, draw=cBlue!70!black] table[x expr=\coordindex, y=cam_box] {\datadir/pointing_by_class.csv};
+\addplot[fill=cGreen, draw=cGreen!70!black] table[x expr=\coordindex, y=head] {\datadir/pointing_by_class.csv};
+\addplot[fill=white, draw=black!60, postaction={pattern=north east lines}] table[x expr=\coordindex, y=chance] {\datadir/pointing_by_class.csv};
+\legend{Grad-CAM control, Grad-CAM box-guided, heatmap head, chance}
+\nextgroupplot[width=0.38\linewidth, ybar, bar width=7pt, ymin=-0.5, ymax=0, ylabel={P3 drop in macro-F1},
+  xtick={0,1,2}, xticklabels={seed 0, seed 1, seed 2}, title={(b) Device-shift cost by seed},
+  enlarge x limits=0.25,
+  legend style={at={(0.5,-0.22)}, anchor=north}, legend columns=1]
+\addplot[fill=cGrey!50, draw=cGrey] table[x=seed, y=control] {\datadir/box_p3_seeds.csv};
+\addplot[fill=cBlue, draw=cBlue!70!black] table[x=seed, y=box] {\datadir/box_p3_seeds.csv};
+\legend{control, box-guided}
+\end{groupplot}
+\end{tikzpicture}

@@ -1,0 +1,17 @@
+%% (a) images per class split by file-name convention (device); (b) near-duplicate / session group sizes
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.6cm}, paper, width=0.46\linewidth, height=5cm]
+\nextgroupplot[ybar stacked, bar width=10pt, ymin=0, ymax=3300, ylabel={Images},
+  xtick=data, xticklabels from table={\datadir/class_device.csv}{cls}, x tick label style={rotate=35, anchor=north east},
+  title={(a) Class $\times$ device}, legend pos=north west, legend columns=1, enlarge x limits=0.12]
+\addplot[fill=cBlue, draw=cBlue!70!black] table[x expr=\coordindex, y=img] {\datadir/class_device.csv};
+\addplot[fill=cOrange, draw=cOrange!70!black] table[x expr=\coordindex, y=date] {\datadir/class_device.csv};
+\addplot[fill=cGrey!60, draw=cGrey] table[x expr=\coordindex, y=other] {\datadir/class_device.csv};
+\legend{\texttt{IMG\_*} names (phone A), \texttt{YYYYMMDD\_*} names (phone B), other}
+\nextgroupplot[ybar, bar width=10pt, ymin=0, ymax=2900, ylabel={Images}, xlabel={Group size (images); bar label = number of groups},
+  xtick=data, xticklabels from table={\datadir/group_sizes.csv}{bin}, x tick label style={rotate=35, anchor=north east},
+  title={(b) Burst groups}, enlarge x limits=0.1,
+  nodes near coords, point meta=explicit symbolic, every node near coord/.append style={font=\tiny}]
+\addplot[fill=cGreen, draw=cGreen!70!black] table[x expr=\coordindex, y=images, meta=groups] {\datadir/group_sizes.csv};
+\end{groupplot}
+\end{tikzpicture}

@@ -1,0 +1,14 @@
+%% Per-class F1 change caused by the shift (unseen minus seen, same images). Seed 0 only.
+\begin{tikzpicture}
+\begin{axis}[width=8.6cm, height=7.2cm, enlargelimits=false, axis on top,
+  colormap={rdw}{rgb255=(214,96,77) rgb255=(235,150,125) rgb255=(253,219,199) rgb255=(255,255,255)},
+  colorbar, point meta min=-1, point meta max=0, colorbar style={width=2.5mm, yticklabel style={font=\scriptsize}},
+  xtick={0,...,5}, ytick={0,...,7}, y dir=reverse,
+  xticklabels={Healthy,Blast,BrownSpot,LeafSmut,Tungro,ShBlight},
+  yticklabels={P2 ConvNeXtV2-T, P2 Swin-T, P2 ResNet-50, P2 DINOv2, P3 ConvNeXtV2-T, P3 Swin-T, P3 ResNet-50, P3 DINOv2},
+  x tick label style={rotate=40, anchor=north east, font=\scriptsize}, y tick label style={font=\scriptsize},
+  nodes near coords={\pgfmathprintnumber[fixed, fixed zerofill, precision=2]{\pgfplotspointmeta}},
+  every node near coord/.append style={font=\tiny, anchor=center, color=black}]
+\addplot[matrix plot*, mesh/cols=6, point meta=explicit] table[x=x, y=y, meta=drop] {\datadir/shift_per_class_long.csv};
+\end{axis}
+\end{tikzpicture}

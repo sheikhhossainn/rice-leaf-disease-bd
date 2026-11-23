@@ -1,0 +1,13 @@
+{
+  "id": "shahiismyname/rld-12-ablation",
+  "title": "RLD 12 Ablation",
+  "code_file": "ablation.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["shahiismyname/rld-10-preprocessing"]
+}

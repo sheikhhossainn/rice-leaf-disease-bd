@@ -1,0 +1,18 @@
+{
+  "id": "shahiismyname/rld-05-detector-pipeline",
+  "title": "RLD 05 Detector Pipeline",
+  "code_file": "detector_pipeline.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "shahiismyname/riceleafdiseasebd-dataset"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "shahiismyname/rld-01-audit-folds",
+    "shahiismyname/rld-03-cv-resolution"
+  ]
+}

@@ -1,0 +1,20 @@
+%% (a) pooled out-of-fold macro-F1 with 95% group-bootstrap CI (P1, 224 px);
+%% (b) macro-F1 vs. inference throughput (images/s, batch 64, Kaggle GPU). Label position per model:
+%%     (CIs in panel a) column "anchor" of benchmark.csv (north, south, west, east, ...).
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.9cm}, paper, height=5.2cm]
+\nextgroupplot[width=0.42\linewidth, xmin=0.62, xmax=0.79, xlabel={Macro-F1 (95\% CI)},
+  ytick=data, yticklabels from table={\datadir/benchmark.csv}{model}, y dir=reverse,
+  xmajorgrids, ymajorgrids=false, title={(a) Grouped 5-fold CV (P1)}, enlarge y limits=0.1]
+\addplot[only marks, mark=square*, mark size=2.2pt, cBlue, cimarksx]
+  table[y expr=\coordindex, x=macro_f1, x error plus=ep, x error minus=em] {\datadir/benchmark.csv};
+\nextgroupplot[width=0.42\linewidth, xlabel={Throughput (images/s, log scale)}, ylabel={Macro-F1}, xmode=log,
+  xmin=150, xmax=4000, ymin=0.62, ymax=0.78, xmajorgrids, title={(b) Accuracy vs.\ speed},
+  log ticks with fixed point, xtick={200,500,1000,2000,4000},
+  nodes near coords, point meta=explicit symbolic,
+  visualization depends on={value \thisrow{anchor} \as \lab},
+  every node near coord/.append style={font=\tiny, anchor=\lab, inner sep=2pt}]
+\addplot[only marks, mark=*, mark size=2.2pt, cBlue]
+  table[x=throughput, y=macro_f1, meta=model] {\datadir/benchmark.csv};
+\end{groupplot}
+\end{tikzpicture}

@@ -1,0 +1,20 @@
+{
+  "id": "shahiismyname/rld-14-domain-shift",
+  "title": "RLD 14 Domain Shift",
+  "code_file": "domain_shift.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "aksharpujara/dhan-shomadhan-rice-leaf-diseases-dataset",
+    "vbookshelf/rice-leaf-diseases",
+    "minhhuy2810/rice-diseases-image-dataset"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "shahiismyname/rld-10-preprocessing",
+    "shahiismyname/rld-11-models"
+  ]
+}

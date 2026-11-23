@@ -1,0 +1,17 @@
+{
+  "id": "shahiismyname/rld-13-robustness",
+  "title": "RLD 13 Robustness",
+  "code_file": "robustness.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "shahiismyname/rld-10-preprocessing",
+    "shahiismyname/rld-11-models",
+    "shahiismyname/rld-01-audit-folds"
+  ]
+}

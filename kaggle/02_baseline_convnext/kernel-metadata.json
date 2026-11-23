@@ -1,0 +1,15 @@
+{
+  "id": "shahiismyname/rld-02-baseline-convnext",
+  "title": "RLD 02 Baseline ConvNeXt",
+  "code_file": "baseline.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "shahiismyname/rld-01-audit-folds"
+  ]
+}

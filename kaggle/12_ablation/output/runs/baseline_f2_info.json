@@ -1,0 +1,7 @@
+{
+ "condition": "baseline",
+ "fold": 2,
+ "minutes": 16.173555926481882,
+ "best_val_f1": 0.7738998300628674,
+ "test_macro_f1": 0.7802069630979859
+}

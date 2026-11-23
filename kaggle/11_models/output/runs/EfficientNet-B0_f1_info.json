@@ -1,0 +1,11 @@
+{
+ "model": "EfficientNet-B0",
+ "fold": 1,
+ "split": "fold_P1",
+ "params_m": 4.015234,
+ "latency_ms": 9.673158327738443,
+ "throughput": 1338.2508520002314,
+ "minutes": 4.437582365671793,
+ "best_val_f1": 0.6955043849330963,
+ "test_macro_f1": 0.6292191697048334
+}

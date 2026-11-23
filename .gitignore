@@ -1,0 +1,24 @@
+# third-party / copyrighted reference material (not ours to redistribute)
+Sample paper.pdf
+Journal_Paper_Format.pdf
+Methods/
+
+# LaTeX build artifacts and local backups
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.spl
+paper/*.synctex*
+paper/backup_*/
+paper/paper_overleaf.zip
+
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# credentials
+kaggle.json
+.env*

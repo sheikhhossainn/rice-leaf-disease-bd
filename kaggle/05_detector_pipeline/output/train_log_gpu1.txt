@@ -1,0 +1,46 @@
+[   0.1m] [gpu1] == fold 1: train 7075 val 864 test 1830
+[  64.7m] [gpu1] det f1: {'map50': 0.18404447318415265, 'map50_95': 0.0740137814250868, 'precision': 0.40589110381214294, 'recall': 0.2084623323013416}
+[  65.5m] [gpu1] det f1: test images with >=1 detection 818/1830; by class {'Healthy': 0.14814814814814814, 'Blast': 0.6147186147186147, 'Brown Spot': 0.7872340425531915, 'Leaf Smut': 0.5645161290322581, 'Rice Tungro': 0.4589178356713427, 'Sheath Blight': 0.12211221122112212}
+[  65.6m] [gpu1] crop f1 ep 1 step 0/221 (0.0 min)
+[  66.2m] [gpu1] crop f1 ep 1 step 50/221 (0.6 min)
+[  66.6m] [gpu1] crop f1 ep 1 step 100/221 (1.0 min)
+[  67.0m] [gpu1] crop f1 ep 1 step 150/221 (1.5 min)
+[  67.5m] [gpu1] crop f1 ep 1 step 200/221 (1.9 min)
+[  68.1m] [gpu1] crop f1 ep  1 loss 1.5328 val_f1 0.5144
+[  70.5m] [gpu1] crop f1 ep  2 loss 1.2980 val_f1 0.5740
+[  72.8m] [gpu1] crop f1 ep  3 loss 1.2249 val_f1 0.6467
+[  75.2m] [gpu1] crop f1 ep  4 loss 1.1715 val_f1 0.6579
+[  77.6m] [gpu1] crop f1 ep  5 loss 1.1467 val_f1 0.6701
+[  80.0m] [gpu1] crop f1 ep  6 loss 1.1128 val_f1 0.6881
+[  82.3m] [gpu1] crop f1 ep  7 loss 1.0744 val_f1 0.6691
+[  84.7m] [gpu1] crop f1 ep  8 loss 1.0715 val_f1 0.6762
+[  87.1m] [gpu1] crop f1 ep  9 loss 1.0324 val_f1 0.6940
+[  89.5m] [gpu1] crop f1 ep 10 loss 1.0279 val_f1 0.6844
+[  91.9m] [gpu1] crop f1 ep 11 loss 1.0112 val_f1 0.6898
+[  94.5m] [gpu1] crop f1 ep 12 loss 1.0074 val_f1 0.6950
+[  95.5m] [gpu1] crop f1 TEST [det boxes] macroF1 0.5636
+[  96.5m] [gpu1] crop f1 TEST [gt boxes] macroF1 0.6113
+[  96.5m] [gpu1] == fold 1 done in 96 min
+[  96.5m] [gpu1] == fold 3: train 7147 val 866 test 1756
+[ 157.3m] [gpu1] det f3: {'map50': 0.21126446588456102, 'map50_95': 0.09392419368142077, 'precision': 0.4625651866106831, 'recall': 0.21847143065906766}
+[ 158.3m] [gpu1] det f3: test images with >=1 detection 626/1756; by class {'Healthy': 0.09771986970684039, 'Blast': 0.6457564575645757, 'Brown Spot': 0.6866197183098591, 'Leaf Smut': 0.4411764705882353, 'Rice Tungro': 0.28, 'Sheath Blight': 0.16893732970027248}
+[ 158.4m] [gpu1] crop f3 ep 1 step 0/223 (0.0 min)
+[ 158.8m] [gpu1] crop f3 ep 1 step 50/223 (0.5 min)
+[ 159.3m] [gpu1] crop f3 ep 1 step 100/223 (0.9 min)
+[ 159.7m] [gpu1] crop f3 ep 1 step 150/223 (1.3 min)
+[ 160.1m] [gpu1] crop f3 ep 1 step 200/223 (1.8 min)
+[ 160.8m] [gpu1] crop f3 ep  1 loss 1.5431 val_f1 0.5793
+[ 163.2m] [gpu1] crop f3 ep  2 loss 1.2879 val_f1 0.5833
+[ 165.7m] [gpu1] crop f3 ep  3 loss 1.2189 val_f1 0.6075
+[ 168.1m] [gpu1] crop f3 ep  4 loss 1.1661 val_f1 0.6362
+[ 170.5m] [gpu1] crop f3 ep  5 loss 1.1479 val_f1 0.6390
+[ 173.0m] [gpu1] crop f3 ep  6 loss 1.1074 val_f1 0.6327
+[ 175.4m] [gpu1] crop f3 ep  7 loss 1.0799 val_f1 0.6515
+[ 177.9m] [gpu1] crop f3 ep  8 loss 1.0611 val_f1 0.6293
+[ 180.3m] [gpu1] crop f3 ep  9 loss 1.0386 val_f1 0.6483
+[ 182.8m] [gpu1] crop f3 ep 10 loss 1.0107 val_f1 0.6470
+[ 185.3m] [gpu1] crop f3 ep 11 loss 1.0039 val_f1 0.6561
+[ 187.5m] [gpu1] crop f3 ep 12 loss 0.9986 val_f1 0.6557
+[ 188.2m] [gpu1] crop f3 TEST [det boxes] macroF1 0.5456
+[ 188.8m] [gpu1] crop f3 TEST [gt boxes] macroF1 0.5889
+[ 188.8m] [gpu1] == fold 3 done in 92 min

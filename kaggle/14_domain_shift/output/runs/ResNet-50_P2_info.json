@@ -1,0 +1,8 @@
+{
+ "model": "ResNet-50",
+ "setting": "P2",
+ "n_train": 7805,
+ "n_test": 1964,
+ "best_val_f1": 0.6361617506117696,
+ "minutes": 7.253021943569183
+}

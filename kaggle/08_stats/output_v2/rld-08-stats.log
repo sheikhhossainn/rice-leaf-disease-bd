@@ -1,0 +1,83 @@
+[{"stream_name":"stderr","time":10.358304892,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":10.358363331,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":11.993000292,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.993036181,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.993041763,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.993045962,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.987421692,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.987479077,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.987487429,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.987492247,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":32.095671663,"data":"{'ConvNeXtV2-T': (9769, 6), 'Swin-T': (9769, 6), 'ResNet-50': (9769, 6), 'DINOv2 ViT-S': (9769, 6), 'EffNetV2-S': (9769, 6), 'MobileNetV3-L': (9769, 6), 'EffNet-B0': (9769, 6), 'Lesion crops (oracle)': (9769, 6)}\n"}
+,{"stream_name":"stdout","time":35.915214107,"data":"                 mean     std\n"}
+,{"stream_name":"stdout","time":35.915259193,"data":"ConvNeXtV2-T   0.7478  0.0097\n"}
+,{"stream_name":"stdout","time":35.915263601,"data":"Swin-T         0.7402  0.0139\n"}
+,{"stream_name":"stdout","time":35.915266461,"data":"ResNet-50      0.7127  0.0242\n"}
+,{"stream_name":"stdout","time":35.915269181,"data":"DINOv2 ViT-S   0.7108  0.0144\n"}
+,{"stream_name":"stdout","time":35.915271867,"data":"EffNetV2-S     0.7049  0.0129\n"}
+,{"stream_name":"stdout","time":35.915274739,"data":"MobileNetV3-L  0.6441  0.0142\n"}
+,{"stream_name":"stdout","time":35.915277357,"data":"EffNet-B0      0.6383  0.0234\n"}
+,{"stream_name":"stdout","time":35.915280036,"data":"\n"}
+,{"stream_name":"stdout","time":35.915282763,"data":"Friedman test over 5 folds: chi2 = 25.54, p = 0.0003;  mean ranks: {'ConvNeXtV2-T': 1.2, 'Swin-T': 2.2, 'ResNet-50': 3.6, 'DINOv2 ViT-S': 3.8, 'EffNetV2-S': 4.2, 'MobileNetV3-L': 6.4, 'EffNet-B0': 6.6}\n"}
+,{"stream_name":"stdout","time":35.915287276,"data":"Kendall's W (agreement of fold rankings) = 0.851\n"}
+,{"stream_name":"stdout","time":37.884337196,"data":"        model  params_M  macro_f1  ci_lo  ci_hi  diff_vs_ref  diff_lo  diff_hi  p_boot  p_holm\n"}
+,{"stream_name":"stdout","time":37.884388095,"data":" ConvNeXtV2-T      27.9    0.7496 0.7294 0.7684       0.0000   0.0000   0.0000     NaN     NaN\n"}
+,{"stream_name":"stdout","time":37.884414201,"data":"       Swin-T      27.5    0.7432 0.7214 0.7637      -0.0064  -0.0216   0.0082   0.367   0.367\n"}
+,{"stream_name":"stdout","time":37.88441956,"data":"    ResNet-50      23.5    0.7162 0.6941 0.7365      -0.0333  -0.0516  -0.0154   0.000   0.003\n"}
+,{"stream_name":"stdout","time":37.88442459,"data":" DINOv2 ViT-S      21.6    0.7135 0.6928 0.7333      -0.0361  -0.0525  -0.0203   0.000   0.003\n"}
+,{"stream_name":"stdout","time":37.884451364,"data":"   EffNetV2-S      20.2    0.7073 0.6865 0.7256      -0.0423  -0.0594  -0.0256   0.000   0.003\n"}
+,{"stream_name":"stdout","time":37.884455857,"data":"MobileNetV3-L       4.2    0.6473 0.6247 0.6675      -0.1022  -0.1208  -0.0840   0.000   0.003\n"}
+,{"stream_name":"stdout","time":37.884460012,"data":"    EffNet-B0       4.0    0.6414 0.6197 0.6615      -0.1082  -0.1281  -0.0883   0.000   0.003\n"}
+,{"stream_name":"stdout","time":42.543640244,"data":"largest confusions: [('Brown Spot', 'Leaf Smut', np.int64(220)), ('Blast', 'Brown Spot', np.int64(180)), ('Brown Spot', 'Rice Tungro', np.int64(169)), ('Leaf Smut', 'Brown Spot', np.int64(166)), ('Rice Tungro', 'Brown Spot', np.int64(158))]\n"}
+,{"stream_name":"stdout","time":48.992798024,"data":"        model    ECE  ECE_lo  ECE_hi  Brier\n"}
+,{"stream_name":"stdout","time":48.992871641,"data":" ConvNeXtV2-T 0.0389  0.0279  0.0514 0.3241\n"}
+,{"stream_name":"stdout","time":48.993327597,"data":"       Swin-T 0.0232  0.0172  0.0351 0.3403\n"}
+,{"stream_name":"stdout","time":48.993344415,"data":"    ResNet-50 0.0336  0.0265  0.0470 0.3395\n"}
+,{"stream_name":"stdout","time":48.993350455,"data":" DINOv2 ViT-S 0.0370  0.0272  0.0506 0.3540\n"}
+,{"stream_name":"stdout","time":48.993355721,"data":"   EffNetV2-S 0.0155  0.0122  0.0281 0.3618\n"}
+,{"stream_name":"stdout","time":48.993360866,"data":"MobileNetV3-L 0.0378  0.0226  0.0556 0.4326\n"}
+,{"stream_name":"stdout","time":48.993366046,"data":"    EffNet-B0 0.0510  0.0369  0.0687 0.4565\n"}
+,{"stream_name":"stdout","time":51.138751101,"data":"confident learning flags 844 images (8.6%) as likely mislabelled\n"}
+,{"stream_name":"stdout","time":57.583210834,"data":"            feature  odds_ratio    lo    hi\n"}
+,{"stream_name":"stdout","time":57.583279737,"data":"    date_style_name       0.530 0.460 0.630\n"}
+,{"stream_name":"stdout","time":57.583286652,"data":"         group_size       0.586 0.502 0.700\n"}
+,{"stream_name":"stdout","time":57.583290468,"data":"          sharpness       0.905 0.805 1.003\n"}
+,{"stream_name":"stdout","time":57.583294111,"data":"            n_boxes       0.932 0.808 1.071\n"}
+,{"stream_name":"stdout","time":57.583297679,"data":"         brightness       1.011 0.870 1.189\n"}
+,{"stream_name":"stdout","time":57.583301327,"data":"         saturation       1.108 0.958 1.300\n"}
+,{"stream_name":"stdout","time":57.583304739,"data":"    log_lesion_size       1.193 1.040 1.329\n"}
+,{"stream_name":"stdout","time":57.583308142,"data":"flagged_label_noise       3.113 2.866 3.518\n"}
+,{"stream_name":"stdout","time":63.896372043,"data":"              variant  macro_f1  ci_lo  ci_hi    diff  diff_lo  diff_hi  p_boot\n"}
+,{"stream_name":"stdout","time":63.896417848,"data":"  Global ConvNeXtV2-T    0.7496 0.7294 0.7684  0.0000   0.0000   0.0000   1.000\n"}
+,{"stream_name":"stdout","time":63.896425056,"data":"   Lesion crops alone    0.6232 0.5990 0.6455 -0.1263  -0.1512  -0.1041   0.000\n"}
+,{"stream_name":"stdout","time":63.896430454,"data":"  5-backbone ensemble    0.7607 0.7379 0.7815  0.0111  -0.0012   0.0234   0.085\n"}
+,{"stream_name":"stdout","time":63.896437686,"data":"Global + lesion crops    0.7711 0.7503 0.7903  0.0215   0.0106   0.0328   0.001\n"}
+,{"stream_name":"stdout","time":64.106076543,"data":"{\n"}
+,{"stream_name":"stdout","time":64.106116811,"data":" \"friedman\": {\n"}
+,{"stream_name":"stdout","time":64.10612469,"data":"  \"chi2\": 25.542857142857144,\n"}
+,{"stream_name":"stdout","time":64.106130347,"data":"  \"p\": 0.00027080144232296215\n"}
+,{"stream_name":"stdout","time":64.10613559,"data":" },\n"}
+,{"stream_name":"stdout","time":64.10614062,"data":" \"coverage_accuracy\": {\n"}
+,{"stream_name":"stdout","time":64.106167215,"data":"  \"0.5\": 0.9303849303849304,\n"}
+,{"stream_name":"stdout","time":64.106172063,"data":"  \"0.8\": 0.8491362763915548,\n"}
+,{"stream_name":"stdout","time":64.106176787,"data":"  \"1.0\": 0.7763332992117924\n"}
+,{"stream_name":"stdout","time":64.106180554,"data":" }\n"}
+,{"stream_name":"stdout","time":64.106184542,"data":"}\n"}
+,{"stream_name":"stderr","time":68.675325677,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":68.675378313,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":68.984718335,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":68.984766111,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":70.12350727,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":70.25835584,"data":"[NbConvertApp] Writing 771974 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":73.884015567,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":74.680341513,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":74.680382938,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":74.680849628,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":74.6810855,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":74.681377139,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":74.681633739,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":74.681841546,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":74.682160253,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":74.682311403,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":74.682641066,"data":"[NbConvertApp] Writing 409991 bytes to __results__.html\n"}
+]

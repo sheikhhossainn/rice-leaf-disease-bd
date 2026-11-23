@@ -1,0 +1,18 @@
+%% (a) lesion box side (geometric mean sqrt(w h), px at 1024 px): median with inter-quartile range;
+%% (b) share of boxes still >= 8 px after resizing the image to the network input size
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.6cm}, paper, width=0.46\linewidth, height=4.8cm]
+\nextgroupplot[ybar, bar width=12pt, ymin=0, ylabel={Box side at 1024\,px (px)},
+  xtick=data, xticklabels from table={\datadir/box_sizes.csv}{cls}, x tick label style={rotate=35, anchor=north east},
+  title={(a) Lesion size (median, IQR)}, enlarge x limits=0.15]
+\addplot[fill=cBlue!70, draw=cBlue!70!black, error bars/.cd, y dir=both, y explicit,
+  error mark options={rotate=90, mark size=2pt, black!70}]
+  table[x expr=\coordindex, y=med, y error plus expr=\thisrow{q3}-\thisrow{med}, y error minus expr=\thisrow{med}-\thisrow{q1}]
+  {\datadir/box_sizes.csv};
+\nextgroupplot[xlabel={Network input size (px)}, ylabel={Boxes $\ge$ 8\,px}, ymin=0, ymax=1.02,
+  xmode=log, log basis x=2, xtick={128,224,384,512,1024}, xticklabels={128,224,384,512,1024},
+  yticklabel={\pgfmathparse{100*\tick}\pgfmathprintnumber{\pgfmathresult}\%}, title={(b) Lesions that survive resizing}]
+\addplot[cVerm, mark=*, mark size=1.5pt] table[x=size, y=share_ge8] {\datadir/box_survival.csv};
+\draw[dashed, black!50] (axis cs:224,0) -- (axis cs:224,1.02) node[pos=0.92, right, font=\tiny] {224\,px};
+\end{groupplot}
+\end{tikzpicture}

@@ -1,0 +1,41 @@
+{
+ "n_boxes": 70067,
+ "unmatched_label_files": 0,
+ "boxes_ge8px": {
+  "96": 0.12633622104557066,
+  "128": 0.20957083933948933,
+  "160": 0.2773773673769392,
+  "224": 0.3610686913953787,
+  "288": 0.4286611386244594,
+  "320": 0.46726704440035965,
+  "384": 0.536857579174219,
+  "512": 0.7055247120613127
+ },
+ "pairs_same_at_thr": 5006,
+ "pairs_cross_at_thr": 139,
+ "ari_groups_vs_kernel01": 1.0,
+ "share_k01_groups_unsplit": 1.0,
+ "leak_rate": {
+  "P0 random": 0.8860682539158452,
+  "P1 grouped": 0.0
+ },
+ "p1_group_overlap": 0,
+ "holdout_sizes": {
+  "P2_split": {
+   "purged": 0,
+   "test": 1964,
+   "train": 7805
+  },
+  "P3_split": {
+   "purged": 596,
+   "test": 4656,
+   "train": 4517
+  }
+ },
+ "crop_lesions_kept": 0.8269677009410898,
+ "crop_all_lesions_lost": 0.018105283911671925,
+ "n_images": 9769,
+ "n_groups": 2198,
+ "cache_size": 384,
+ "minutes": 8.741266532739003
+}

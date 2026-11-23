@@ -1,0 +1,11 @@
+test,estimate,ci_lo,ci_hi,p,p_holm
+P1 macro-F1: box-guided - control,-0.0073,-0.0185,0.0040,0.2200,1.0000
+P1 Leaf Smut F1: box-guided - control,-0.0137,-0.0430,0.0166,0.3650,1.0000
+pointing game (Grad-CAM): box-guided - control,0.0369,0.0184,0.0577,0.0005,0.0050
+pointing game (Grad-CAM) control - chance,0.2694,0.2439,0.2941,0.0005,0.0050
+"device-shift drop: box-guided - control (DiD, 3 seeds)",-0.0366,-0.0516,-0.0216,0.0005,0.0050
+P3 macro-F1: box-guided - control (3 seeds),-0.0431,-0.0540,-0.0318,0.0005,0.0050
+external Dhan-Shomadhan field: box-guided - control,-0.0167,-0.0646,0.0294,0.4920,1.0000
+external Dhan-Shomadhan white bg: box-guided - control,0.0150,-0.0168,0.0458,0.3560,1.0000
+external UCI rice leaf: box-guided - control,-0.0166,-0.0613,0.0404,0.4830,1.0000
+external Rice Diseases (VN): box-guided - control,0.0614,0.0439,0.0790,0.0005,0.0050

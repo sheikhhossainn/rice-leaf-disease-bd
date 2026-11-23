@@ -1,0 +1,46 @@
+%% ===========================================================================
+%% Shared style for all editable figures (pgfplots / TikZ).
+%% Every plot reads its numbers from figures/data/*.csv (written by
+%% kaggle/analysis/make_paper_data.py). To edit a figure: change the CSV, or the
+%% axis options in figures/tikz/fig_*.tex. Colours are defined once, here.
+%% ===========================================================================
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,backgrounds,calc,patterns}
+\usepgfplotslibrary{groupplots,colormaps,fillbetween}
+
+% Okabe-Ito colour-blind-safe palette
+\definecolor{cBlue}{HTML}{0072B2}
+\definecolor{cOrange}{HTML}{E69F00}
+\definecolor{cGreen}{HTML}{009E73}
+\definecolor{cVerm}{HTML}{D55E00}
+\definecolor{cSky}{HTML}{56B4E9}
+\definecolor{cPurple}{HTML}{CC79A7}
+\definecolor{cYellow}{HTML}{F0E442}
+\definecolor{cGrey}{HTML}{7F7F7F}
+
+% one colour per backbone (same everywhere in the paper)
+\colorlet{mConvNeXt}{cBlue}
+\colorlet{mSwin}{cOrange}
+\colorlet{mResNet}{cGreen}
+\colorlet{mDINO}{cVerm}
+\colorlet{mEffV2}{cSky}
+\colorlet{mEffB0}{cPurple}
+\colorlet{mMobile}{cGrey}
+
+\pgfplotsset{
+  paper/.style={
+    width=\linewidth, height=5.2cm,
+    tick label style={font=\scriptsize}, label style={font=\small},
+    title style={font=\small, yshift=-0.8ex},
+    legend style={font=\scriptsize, draw=none, fill=none},
+    legend cell align=left,
+    axis line style={black!60}, tick style={black!60},
+    major grid style={black!12}, ymajorgrids,
+    every axis plot/.append style={line width=0.7pt},
+  },
+  cimarks/.style={error bars/.cd, y dir=both, y explicit, error mark options={rotate=90, mark size=1.6pt, black!70}},
+  cimarksx/.style={error bars/.cd, x dir=both, x explicit, error mark options={mark size=1.6pt, black!70}},
+}
+% table options used by every CSV
+\pgfplotstableset{col sep=comma}
+\newcommand{\datadir}{figures/data}

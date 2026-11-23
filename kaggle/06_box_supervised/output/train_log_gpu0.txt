@@ -1,0 +1,40 @@
+[   0.1m] [gpu0] == fold 0
+[   0.2m] [gpu0] glob f0 ep 1 step 0/217 (0.1 min)
+[   1.4m] [gpu0] glob f0 ep 1 step 50/217 (1.3 min)
+[   2.4m] [gpu0] glob f0 ep 1 step 100/217 (2.3 min)
+[   3.3m] [gpu0] glob f0 ep 1 step 150/217 (3.2 min)
+[   4.1m] [gpu0] glob f0 ep 1 step 200/217 (4.0 min)
+[   4.7m] [gpu0] glob f0 lam 0.5 ep  1 ce 1.2434 hm 0.9977 val_f1 0.6966
+[   7.3m] [gpu0] glob f0 lam 0.5 ep  2 ce 0.8014 hm 0.6190 val_f1 0.7327
+[   9.9m] [gpu0] glob f0 lam 0.5 ep  3 ce 0.7129 hm 0.5793 val_f1 0.7591
+[  12.5m] [gpu0] glob f0 lam 0.5 ep  4 ce 0.6629 hm 0.5567 val_f1 0.7597
+[  15.2m] [gpu0] glob f0 lam 0.5 ep  5 ce 0.6157 hm 0.5342 val_f1 0.7526
+[  17.8m] [gpu0] glob f0 lam 0.5 ep  6 ce 0.5903 hm 0.5209 val_f1 0.7308
+[  20.4m] [gpu0] glob f0 lam 0.5 ep  7 ce 0.5691 hm 0.5114 val_f1 0.7619
+[  23.0m] [gpu0] glob f0 lam 0.5 ep  8 ce 0.5397 hm 0.4950 val_f1 0.7547
+[  25.6m] [gpu0] glob f0 lam 0.5 ep  9 ce 0.5297 hm 0.4891 val_f1 0.7541
+[  28.2m] [gpu0] glob f0 lam 0.5 ep 10 ce 0.5109 hm 0.4826 val_f1 0.7543
+[  30.8m] [gpu0] glob f0 lam 0.5 ep 11 ce 0.5059 hm 0.4759 val_f1 0.7512
+[  33.4m] [gpu0] glob f0 lam 0.5 ep 12 ce 0.5000 hm 0.4719 val_f1 0.7490
+[  33.9m] [gpu0] glob f0 lam 0.5 TEST macroF1 0.7382 pointing 0.540
+[  34.0m] [gpu0] glob f0 ep 1 step 0/217 (0.0 min)
+[  34.5m] [gpu0] glob f0 ep 1 step 50/217 (0.5 min)
+[  35.0m] [gpu0] glob f0 ep 1 step 100/217 (1.1 min)
+[  35.6m] [gpu0] glob f0 ep 1 step 150/217 (1.6 min)
+[  36.1m] [gpu0] glob f0 ep 1 step 200/217 (2.2 min)
+[  36.6m] [gpu0] glob f0 lam 0.0 ep  1 ce 1.2088 hm 3.2502 val_f1 0.6809
+[  39.2m] [gpu0] glob f0 lam 0.0 ep  2 ce 0.7992 hm 3.6061 val_f1 0.7115
+[  41.8m] [gpu0] glob f0 lam 0.0 ep  3 ce 0.7178 hm 3.4148 val_f1 0.7392
+[  44.4m] [gpu0] glob f0 lam 0.0 ep  4 ce 0.6663 hm 3.2574 val_f1 0.7502
+[  47.0m] [gpu0] glob f0 lam 0.0 ep  5 ce 0.6188 hm 3.0324 val_f1 0.7465
+[  49.7m] [gpu0] glob f0 lam 0.0 ep  6 ce 0.5944 hm 3.0558 val_f1 0.7383
+[  52.3m] [gpu0] glob f0 lam 0.0 ep  7 ce 0.5639 hm 3.1073 val_f1 0.7529
+[  54.9m] [gpu0] glob f0 lam 0.0 ep  8 ce 0.5398 hm 3.2210 val_f1 0.7467
+[  57.5m] [gpu0] glob f0 lam 0.0 ep  9 ce 0.5269 hm 3.1313 val_f1 0.7424
+[  60.0m] [gpu0] glob f0 lam 0.0 ep 10 ce 0.5093 hm 3.1430 val_f1 0.7437
+[  62.6m] [gpu0] glob f0 lam 0.0 ep 11 ce 0.5047 hm 3.1573 val_f1 0.7447
+[  65.2m] [gpu0] glob f0 lam 0.0 ep 12 ce 0.4985 hm 3.1596 val_f1 0.7479
+[  65.7m] [gpu0] glob f0 lam 0.0 TEST macroF1 0.7636 pointing 0.062
+[  66.8m] [gpu0] crop f0 [heat] macroF1 0.3241
+[  68.5m] [gpu0] crop f0 [det8] macroF1 0.5870
+[  68.5m] [gpu0] == fold 0 done in 68 min

@@ -1,0 +1,14 @@
+%% Macro-F1 (95% group-bootstrap CI) under the random (P0) and grouped (P1) split, for two shortcut
+%% baselines that never see the leaf and for ConvNeXtV2-T. Dashed line: chance (stratified guessing).
+\begin{tikzpicture}
+\begin{axis}[paper, width=0.62\linewidth, height=5cm, ybar, bar width=13pt, ymin=0, ymax=1,
+  ylabel={Macro-F1}, xtick=data, xticklabels from table={\datadir/leakage.csv}{label},
+  enlarge x limits=0.25, legend pos=north west, legend columns=2]
+\addplot[fill=cOrange, draw=cOrange!70!black, cimarks]
+  table[x expr=\coordindex, y=f1_P0, y error plus=ep_P0, y error minus=em_P0] {\datadir/leakage.csv};
+\addplot[fill=cBlue, draw=cBlue!70!black, cimarks]
+  table[x expr=\coordindex, y=f1_P1, y error plus=ep_P1, y error minus=em_P1] {\datadir/leakage.csv};
+\draw[dashed, black!60] (rel axis cs:0,0.177) -- (rel axis cs:1,0.177);
+\legend{P0 random split, P1 grouped split}
+\end{axis}
+\end{tikzpicture}

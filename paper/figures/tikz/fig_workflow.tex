@@ -1,0 +1,25 @@
+%% Study workflow (pure TikZ; edit text or colours directly)
+\begin{tikzpicture}[
+  node distance=5mm and 5mm,
+  blk/.style={draw=#1!80!black, fill=#1!10, rounded corners=2pt, align=left, font=\scriptsize,
+              text width=3.2cm, inner sep=4pt, minimum height=2.1cm, anchor=north west},
+  arr/.style={-{Stealth[length=2.2mm]}, line width=0.8pt, black!65}]
+\node[blk=cBlue] (data) at (0,0) {\textbf{1. Data}\\[1pt]
+  RiceLeafDiseaseBD v2\\ 9{,}769 field images\\ 6 classes, 70{,}067 boxes\\ capture time, device};
+\node[blk=cOrange, right=of data.north east, anchor=north west] (audit) {\textbf{2. Audit}\\[1pt]
+  pHash ($d_H\le8$), bursts ($\le$10\,s)\\ union-find: 2{,}198 groups\\ date/device confounds\\ shortcut baselines};
+\node[blk=cGreen, right=of audit.north east, anchor=north west] (prot) {\textbf{3. Protocols}\\[1pt]
+  P0 random 5-fold (leaky)\\ P1 grouped 5-fold (main)\\ P2 temporal, P3 device\\ P4 external test sets};
+\node[blk=cPurple, right=of prot.north east, anchor=north west] (train) {\textbf{4. Models}\\[1pt]
+  7 ImageNet backbones\\ one fixed recipe, 224\,px\\ 5 folds $\times$ 1--3 seeds\\ ablation, box guidance};
+\node[blk=cGrey, below=6mm of data.south west, anchor=north west, minimum height=1.7cm] (stat) {\textbf{6. Statistics}\\[1pt]
+  paired group bootstrap\\ Holm, seed-sign rule\\ DiD, ANOVA $\eta^2$};
+\node[blk=cVerm, right=of stat.north east, anchor=north west, text width=11.2cm, minimum height=1.7cm] (ana) {\textbf{5. Analyses}\\[1pt]
+  leakage inflation \;$\cdot$\; backbone ranking \;$\cdot$\; seed variance \;$\cdot$\; ablation \;$\cdot$\; label noise\\
+  temporal, device and external shift \;$\cdot$\; lesion crops \;$\cdot$\; box-guided training \;$\cdot$\; Grad-CAM localisation};
+\draw[arr] (data.east) -- (audit.west |- data.east);
+\draw[arr] (audit.east) -- (prot.west |- audit.east);
+\draw[arr] (prot.east) -- (train.west |- prot.east);
+\draw[arr] (train.south) -- (train.south |- ana.north);
+\draw[arr] (stat.east |- ana.west) -- (ana.west);
+\end{tikzpicture}

@@ -1,0 +1,93 @@
+[{"stream_name":"stderr","time":9.030329294,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":9.030412555,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":10.441855133,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.441890969,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.441897263,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.441901276,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.369536816,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.369576972,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.369582929,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.369587088,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":23.658981402,"data":"images 9769, near-duplicate groups 2198, lesion boxes 70067\n"}
+,{"stream_name":"stdout","time":65.332753821,"data":"unreadable files: 0\n"}
+,{"stream_name":"stdout","time":65.332790344,"data":"released size(s): {(1024, 1024): 9769}\n"}
+,{"stream_name":"stdout","time":65.332797091,"data":"formats: {'JPEG': 9769} | EXIF rotation tag != 1: 1\n"}
+,{"stream_name":"stdout","time":67.377944049,"data":"Finding: 0 unreadable files; released sizes {(1024, 1024): 9769}; file size by class eps2 = 0.02.\n"}
+,{"stream_name":"stdout","time":67.808978724,"data":"Finding: chi-square = 984, p = 1.8e-210; imbalance ratio 3.1.\n"}
+,{"stream_name":"stdout","time":75.753553685,"data":"Finding: one leaf fills most of the frame, with a cluttered field background; lesions are small spots.\n"}
+,{"stream_name":"stdout","time":76.637334057,"data":"Finding: an original class ID maps to one folder for 94.5% of boxes -\u003e IDs are permuted, not noisy.\n"}
+,{"stream_name":"stdout","time":76.637374434,"data":"Diseased images without boxes: 586 | Healthy images with boxes: 0\n"}
+,{"stream_name":"stdout","time":78.964766072,"data":"median box side per class (px at 1024): {'Blast': 33.0, 'Brown Spot': 36.0, 'Leaf Smut': 31.0, 'Rice Tungro': 19.0, 'Sheath Blight': 19.0}\n"}
+,{"stream_name":"stdout","time":78.96481939,"data":"share of boxes smaller than 8 px after resizing: {224: '63.9%', 384: '46.3%', 512: '29.4%'}\n"}
+,{"stream_name":"stdout","time":78.964826452,"data":"Finding: lesions are small and concentrated near the image centre; many shrink below 8 px at 224 px.\n"}
+,{"stream_name":"stdout","time":189.026826756,"data":"Finding: largest class differences (eps2): {'greenness': np.float64(0.08), 'entropy': np.float64(0.04), 'contrast': np.float64(0.03), 'saturation': np.float64(0.02), 'sharpness': np.float64(0.02), 'brightness': np.float64(0.01)}\n"}
+,{"stream_name":"stdout","time":193.250132801,"data":"Finding: 0 of 90 class pairs differ with a LARGE effect (|delta| \u003e= 0.47) on a simple statistic.\n"}
+,{"stream_name":"stdout","time":196.383191863,"data":"Finding: dominant hue per class: {'Healthy': 'orange', 'Blast': 'orange', 'Brown Spot': 'orange', 'Leaf Smut': 'orange', 'Rice Tungro': 'orange', 'Sheath Blight': 'orange'}\n"}
+,{"stream_name":"stdout","time":198.323665162,"data":"Finding: 2.1% of images are outliers; rate per class {'Healthy': 0.059, 'Blast': 0.033, 'Brown Spot': 0.017, 'Leaf Smut': 0.011, 'Rice Tungro': 0.008, 'Sheath Blight': 0.003} (Cramer V = 0.13). They are real field photos, not corrupt -\u003e keep.\n"}
+,{"stream_name":"stdout","time":265.050163288,"data":"Finding: silhouette = -0.075 (mostly overlapping) in simple-feature space.\n"}
+,{"stream_name":"stdout","time":267.765458727,"data":"Finding: class is tied to capture conditions, Cramer V = {'date': np.float64(0.36), 'device': np.float64(0.31), 'orient': np.float64(0.33)} ; time of day eps2 = 0.02.\n"}
+,{"stream_name":"stdout","time":270.596559395,"data":"Finding: 57% of groups have several images; a random split leaks 89% of test images vs 0% for the grouped split.\n"}
+,{"stream_name":"stdout","time":272.196737392,"data":"cross-class near-duplicate pairs: 139\n"}
+,{"stream_name":"stdout","time":341.489890641,"data":"        features split  macro_f1  ci_lo  ci_hi\n"}
+,{"stream_name":"stdout","time":341.489937552,"data":"   metadata only    P0     0.603  0.569  0.631\n"}
+,{"stream_name":"stdout","time":341.489943729,"data":"   metadata only    P1     0.313  0.289  0.340\n"}
+,{"stream_name":"stdout","time":341.489948465,"data":"image statistics    P0     0.663  0.632  0.685\n"}
+,{"stream_name":"stdout","time":341.489953005,"data":"image statistics    P1     0.383  0.361  0.401\n"}
+,{"stream_name":"stdout","time":341.489970164,"data":"chance (stratified guess): 0.177\n"}
+,{"stream_name":"stdout","time":341.640229031,"data":"Finding: image statistics alone reach macro-F1 0.38 under the grouped split (chance 0.18) and 0.66 under the random split.\n"}
+,{"stream_name":"stdout","time":341.873866263,"data":"                                                  test   stat        p               effect   p_holm\n"}
+,{"stream_name":"stdout","time":341.873904624,"data":" JPEG file size by class (Kruskal-Wallis, group means)   52.0  5.3e-10           eps2=0.021  2.7e-09\n"}
+,{"stream_name":"stdout","time":341.873911759,"data":"              class counts vs uniform (chi-square GOF)  983.9 1.8e-210 imbalance ratio 3.10 2.0e-209\n"}
+,{"stream_name":"stdout","time":341.873917505,"data":"boxes per image by class (Kruskal-Wallis, group means)   64.1  4.0e-13           eps2=0.033  2.4e-12\n"}
+,{"stream_name":"stdout","time":341.873922626,"data":"     brightness by class (Kruskal-Wallis, group means)   16.2  6.3e-03           eps2=0.005  6.3e-03\n"}
+,{"stream_name":"stdout","time":341.873927721,"data":"       contrast by class (Kruskal-Wallis, group means)   67.5  3.4e-13           eps2=0.029  2.4e-12\n"}
+,{"stream_name":"stdout","time":341.873932821,"data":"     saturation by class (Kruskal-Wallis, group means)   51.9  5.8e-10           eps2=0.021  2.7e-09\n"}
+,{"stream_name":"stdout","time":341.873937824,"data":"      greenness by class (Kruskal-Wallis, group means)  169.6  9.0e-35           eps2=0.075  8.1e-34\n"}
+,{"stream_name":"stdout","time":341.873942819,"data":"      sharpness by class (Kruskal-Wallis, group means)   38.7  2.7e-07           eps2=0.015  5.5e-07\n"}
+,{"stream_name":"stdout","time":341.873947396,"data":"        entropy by class (Kruskal-Wallis, group means)   92.2  2.3e-18           eps2=0.040  1.8e-17\n"}
+,{"stream_name":"stdout","time":341.873952262,"data":"                    outlier rate vs class (chi-square)  171.2  4.1e-35       Cramer V=0.132  4.1e-34\n"}
+,{"stream_name":"stdout","time":341.873956844,"data":"                            class vs date (chi-square) 6422.2  0.0e+00       Cramer V=0.363  0.0e+00\n"}
+,{"stream_name":"stdout","time":341.873960174,"data":"                          class vs device (chi-square) 1870.2  0.0e+00       Cramer V=0.309  0.0e+00\n"}
+,{"stream_name":"stdout","time":341.873978133,"data":"                          class vs orient (chi-square) 1072.9 9.9e-230       Cramer V=0.331 1.2e-228\n"}
+,{"stream_name":"stdout","time":341.873981,"data":"    time of day by class (Kruskal-Wallis, group means)   50.6  1.0e-09           eps2=0.021  3.1e-09\n"}
+,{"stream_name":"stdout","time":341.873983553,"data":"\n"}
+,{"stream_name":"stdout","time":341.873986006,"data":"FINDINGS -\u003e DECISIONS\n"}
+,{"stream_name":"stdout","time":341.873989292,"data":"                                               finding                                                   decision\n"}
+,{"stream_name":"stdout","time":341.873991794,"data":"                      0 unreadable, 1 released size(s) resize once to a fixed cache size; no cleaning step needed\n"}
+,{"stream_name":"stdout","time":341.87399449,"data":"                file size differs by class (eps2 0.02)            re-encode every image the same way in the cache\n"}
+,{"stream_name":"stdout","time":341.873997101,"data":"                             classes imbalanced (3.1x)             report macro-F1 / MCC, stratify folds by class\n"}
+,{"stream_name":"stdout","time":341.874001038,"data":"                          box class IDs permuted in v2           take the box class from the image folder (remap)\n"}
+,{"stream_name":"stdout","time":341.874003622,"data":"                         64% of boxes \u003c 8 px at 224 px    test input resolution in the ablation (128 / 224 / 320)\n"}
+,{"stream_name":"stdout","time":341.874006209,"data":"    0 class pairs differ strongly in colour/brightness    colour jitter in augmentation; check shortcut baselines\n"}
+,{"stream_name":"stdout","time":341.874008801,"data":"                2% outliers (dark/blurry), not corrupt                      keep them; brightness/contrast jitter\n"}
+,{"stream_name":"stdout","time":341.874011327,"data":"              class tied to date/device (V up to 0.36)        also report temporal (P2) and device (P3) hold-outs\n"}
+,{"stream_name":"stdout","time":341.874013862,"data":"                 random split leaks 89% of test images     use StratifiedGroupKFold on near-duplicate groups (P1)\n"}
+,{"stream_name":"stdout","time":341.874016549,"data":"                  139 cross-class near-duplicate pairs       flag as label-noise candidates; keep, analyse errors\n"}
+,{"stream_name":"stdout","time":341.874019175,"data":"trivial features score far above chance, more under P0       never report random-split results as the main number\n"}
+,{"stream_name":"stderr","time":346.057913608,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":346.057949078,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":346.282175563,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":346.282206767,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":347.260430402,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":347.462454273,"data":"[NbConvertApp] Writing 5521925 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":350.865232023,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":351.842208903,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":351.842237015,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":351.842523628,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":351.842627906,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":351.843934159,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":351.844064255,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":351.844286099,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":351.844569139,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":351.84484307499997,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":351.844951456,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":351.845254419,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":351.845504977,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":351.845879996,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":351.846032163,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":351.846215927,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":351.846402565,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":351.846622462,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":351.846910697,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":351.847103999,"data":"[NbConvertApp] Writing 496885 bytes to __results__.html\n"}
+]

@@ -1,0 +1,343 @@
+[   0.1m] images 9769, with boxes 7608, crop side median 96px
+[   0.5m] [gpu1] == crop_convnextv2_t_f1: train 7075 val 864 test 1830
+[   0.5m] [gpu1]   crop_convnextv2_t_f1 ep 1 step 0/221 (0.1 min)
+[   1.7m] [gpu1]   crop_convnextv2_t_f1 ep 1 step 50/221 (1.2 min)
+[   2.6m] [gpu1]   crop_convnextv2_t_f1 ep 1 step 100/221 (2.2 min)
+[   3.5m] [gpu1]   crop_convnextv2_t_f1 ep 1 step 150/221 (3.0 min)
+[   4.2m] [gpu1]   crop_convnextv2_t_f1 ep 1 step 200/221 (3.7 min)
+[   5.0m] [gpu1]   crop_convnextv2_t_f1 ep  1 loss 1.5385 val_f1 0.5416
+[   7.6m] [gpu1]   crop_convnextv2_t_f1 ep  2 loss 1.3125 val_f1 0.6071
+[  10.2m] [gpu1]   crop_convnextv2_t_f1 ep  3 loss 1.2238 val_f1 0.6223
+[  12.8m] [gpu1]   crop_convnextv2_t_f1 ep  4 loss 1.1784 val_f1 0.6726
+[  15.4m] [gpu1]   crop_convnextv2_t_f1 ep  5 loss 1.1359 val_f1 0.6313
+[  18.0m] [gpu1]   crop_convnextv2_t_f1 ep  6 loss 1.1166 val_f1 0.6802
+[  20.6m] [gpu1]   crop_convnextv2_t_f1 ep  7 loss 1.0806 val_f1 0.6757
+[  23.2m] [gpu1]   crop_convnextv2_t_f1 ep  8 loss 1.0713 val_f1 0.6886
+[  25.8m] [gpu1]   crop_convnextv2_t_f1 ep  9 loss 1.0325 val_f1 0.6934
+[  28.3m] [gpu1]   crop_convnextv2_t_f1 ep 10 loss 1.0343 val_f1 0.6810
+[  30.9m] [gpu1]   crop_convnextv2_t_f1 ep 11 loss 1.0176 val_f1 0.6901
+[  33.5m] [gpu1]   crop_convnextv2_t_f1 ep 12 loss 1.0081 val_f1 0.6870
+[  34.6m] [gpu1]   TEST crop_convnextv2_t_f1: acc 0.7109 macroF1 0.6255 (34 min)
+[  34.6m] [gpu1] == crop_convnextv2_t_f3: train 7147 val 866 test 1756
+[  34.7m] [gpu1]   crop_convnextv2_t_f3 ep 1 step 0/223 (0.0 min)
+[  35.1m] [gpu1]   crop_convnextv2_t_f3 ep 1 step 50/223 (0.5 min)
+[  35.6m] [gpu1]   crop_convnextv2_t_f3 ep 1 step 100/223 (1.0 min)
+[  36.1m] [gpu1]   crop_convnextv2_t_f3 ep 1 step 150/223 (1.4 min)
+[  36.5m] [gpu1]   crop_convnextv2_t_f3 ep 1 step 200/223 (1.9 min)
+[  37.2m] [gpu1]   crop_convnextv2_t_f3 ep  1 loss 1.5511 val_f1 0.5705
+[  39.8m] [gpu1]   crop_convnextv2_t_f3 ep  2 loss 1.2834 val_f1 0.6091
+[  42.4m] [gpu1]   crop_convnextv2_t_f3 ep  3 loss 1.2053 val_f1 0.6166
+[  45.0m] [gpu1]   crop_convnextv2_t_f3 ep  4 loss 1.1783 val_f1 0.6279
+[  47.6m] [gpu1]   crop_convnextv2_t_f3 ep  5 loss 1.1333 val_f1 0.6421
+[  50.2m] [gpu1]   crop_convnextv2_t_f3 ep  6 loss 1.1076 val_f1 0.6567
+[  52.8m] [gpu1]   crop_convnextv2_t_f3 ep  7 loss 1.0755 val_f1 0.6398
+[  55.4m] [gpu1]   crop_convnextv2_t_f3 ep  8 loss 1.0558 val_f1 0.6416
+[  58.0m] [gpu1]   crop_convnextv2_t_f3 ep  9 loss 1.0232 val_f1 0.6522
+[  60.6m] [gpu1]   crop_convnextv2_t_f3 ep 10 loss 1.0176 val_f1 0.6602
+[  63.2m] [gpu1]   crop_convnextv2_t_f3 ep 11 loss 1.0017 val_f1 0.6530
+[  65.9m] [gpu1]   crop_convnextv2_t_f3 ep 12 loss 0.9933 val_f1 0.6567
+[  66.8m] [gpu1]   TEST crop_convnextv2_t_f3: acc 0.6765 macroF1 0.5861 (32 min)
+[  66.9m] [gpu1] == global_resnet50_f0: train 6956 val 875 test 1938
+[  66.9m] [gpu1]   global_resnet50_f0 ep 1 step 0/217 (0.0 min)
+[  67.3m] [gpu1]   global_resnet50_f0 ep 1 step 50/217 (0.4 min)
+[  67.7m] [gpu1]   global_resnet50_f0 ep 1 step 100/217 (0.8 min)
+[  68.1m] [gpu1]   global_resnet50_f0 ep 1 step 150/217 (1.2 min)
+[  68.5m] [gpu1]   global_resnet50_f0 ep 1 step 200/217 (1.6 min)
+[  68.7m] [gpu1]   global_resnet50_f0 ep  1 loss 1.7630 val_f1 0.1681
+[  70.6m] [gpu1]   global_resnet50_f0 ep  2 loss 1.4800 val_f1 0.4506
+[  72.4m] [gpu1]   global_resnet50_f0 ep  3 loss 1.1168 val_f1 0.5689
+[  74.3m] [gpu1]   global_resnet50_f0 ep  4 loss 0.9983 val_f1 0.6162
+[  76.1m] [gpu1]   global_resnet50_f0 ep  5 loss 0.9231 val_f1 0.6356
+[  78.0m] [gpu1]   global_resnet50_f0 ep  6 loss 0.8837 val_f1 0.6889
+[  79.8m] [gpu1]   global_resnet50_f0 ep  7 loss 0.8492 val_f1 0.6845
+[  81.7m] [gpu1]   global_resnet50_f0 ep  8 loss 0.8343 val_f1 0.7056
+[  83.6m] [gpu1]   global_resnet50_f0 ep  9 loss 0.8210 val_f1 0.7030
+[  85.4m] [gpu1]   global_resnet50_f0 ep 10 loss 0.8180 val_f1 0.6924
+[  87.3m] [gpu1]   global_resnet50_f0 ep 11 loss 0.8111 val_f1 0.6945
+[  89.2m] [gpu1]   global_resnet50_f0 ep 12 loss 0.8141 val_f1 0.7024
+[  89.5m] [gpu1]   TEST global_resnet50_f0: acc 0.7379 macroF1 0.7021 (23 min)
+[  89.5m] [gpu1] == global_resnet50_f1: train 7075 val 864 test 1830
+[  89.5m] [gpu1]   global_resnet50_f1 ep 1 step 0/221 (0.0 min)
+[  89.9m] [gpu1]   global_resnet50_f1 ep 1 step 50/221 (0.4 min)
+[  90.3m] [gpu1]   global_resnet50_f1 ep 1 step 100/221 (0.8 min)
+[  90.7m] [gpu1]   global_resnet50_f1 ep 1 step 150/221 (1.2 min)
+[  91.1m] [gpu1]   global_resnet50_f1 ep 1 step 200/221 (1.6 min)
+[  91.4m] [gpu1]   global_resnet50_f1 ep  1 loss 1.7640 val_f1 0.2186
+[  93.4m] [gpu1]   global_resnet50_f1 ep  2 loss 1.4656 val_f1 0.4570
+[  95.1m] [gpu1]   global_resnet50_f1 ep  3 loss 1.0947 val_f1 0.5697
+[  96.9m] [gpu1]   global_resnet50_f1 ep  4 loss 0.9630 val_f1 0.6291
+[  98.6m] [gpu1]   global_resnet50_f1 ep  5 loss 0.8925 val_f1 0.6735
+[ 100.3m] [gpu1]   global_resnet50_f1 ep  6 loss 0.8603 val_f1 0.7377
+[ 102.1m] [gpu1]   global_resnet50_f1 ep  7 loss 0.8351 val_f1 0.7512
+[ 103.8m] [gpu1]   global_resnet50_f1 ep  8 loss 0.8185 val_f1 0.7175
+[ 105.5m] [gpu1]   global_resnet50_f1 ep  9 loss 0.8022 val_f1 0.7378
+[ 107.2m] [gpu1]   global_resnet50_f1 ep 10 loss 0.8002 val_f1 0.7404
+[ 108.9m] [gpu1]   global_resnet50_f1 ep 11 loss 0.7972 val_f1 0.7448
+[ 110.7m] [gpu1]   global_resnet50_f1 ep 12 loss 0.7993 val_f1 0.7440
+[ 110.9m] [gpu1]   TEST global_resnet50_f1: acc 0.7366 macroF1 0.6920 (21 min)
+[ 110.9m] [gpu1] == global_resnet50_f3: train 7147 val 866 test 1756
+[ 111.0m] [gpu1]   global_resnet50_f3 ep 1 step 0/223 (0.0 min)
+[ 111.3m] [gpu1]   global_resnet50_f3 ep 1 step 50/223 (0.4 min)
+[ 111.7m] [gpu1]   global_resnet50_f3 ep 1 step 100/223 (0.7 min)
+[ 112.0m] [gpu1]   global_resnet50_f3 ep 1 step 150/223 (1.1 min)
+[ 112.4m] [gpu1]   global_resnet50_f3 ep 1 step 200/223 (1.5 min)
+[ 112.7m] [gpu1]   global_resnet50_f3 ep  1 loss 1.7640 val_f1 0.1623
+[ 114.4m] [gpu1]   global_resnet50_f3 ep  2 loss 1.4803 val_f1 0.4839
+[ 116.2m] [gpu1]   global_resnet50_f3 ep  3 loss 1.1174 val_f1 0.6654
+[ 118.0m] [gpu1]   global_resnet50_f3 ep  4 loss 0.9829 val_f1 0.6788
+[ 119.8m] [gpu1]   global_resnet50_f3 ep  5 loss 0.9159 val_f1 0.6957
+[ 121.5m] [gpu1]   global_resnet50_f3 ep  6 loss 0.8568 val_f1 0.7380
+[ 123.3m] [gpu1]   global_resnet50_f3 ep  7 loss 0.8479 val_f1 0.7343
+[ 125.1m] [gpu1]   global_resnet50_f3 ep  8 loss 0.8395 val_f1 0.7363
+[ 126.9m] [gpu1]   global_resnet50_f3 ep  9 loss 0.8085 val_f1 0.7359
+[ 128.7m] [gpu1]   global_resnet50_f3 ep 10 loss 0.8055 val_f1 0.7324
+[ 130.4m] [gpu1]   global_resnet50_f3 ep 11 loss 0.7960 val_f1 0.7288
+[ 132.2m] [gpu1]   global_resnet50_f3 ep 12 loss 0.8084 val_f1 0.7322
+[ 132.4m] [gpu1]   TEST global_resnet50_f3: acc 0.7557 macroF1 0.6928 (21 min)
+[ 132.5m] [gpu1] == global_effnetv2_s_f0: train 6956 val 875 test 1938
+[ 132.5m] [gpu1]   global_effnetv2_s_f0 ep 1 step 0/217 (0.0 min)
+[ 132.9m] [gpu1]   global_effnetv2_s_f0 ep 1 step 50/217 (0.4 min)
+[ 133.3m] [gpu1]   global_effnetv2_s_f0 ep 1 step 100/217 (0.8 min)
+[ 133.6m] [gpu1]   global_effnetv2_s_f0 ep 1 step 150/217 (1.1 min)
+[ 134.0m] [gpu1]   global_effnetv2_s_f0 ep 1 step 200/217 (1.5 min)
+[ 134.2m] [gpu1]   global_effnetv2_s_f0 ep  1 loss 4.9708 val_f1 0.4254
+[ 136.0m] [gpu1]   global_effnetv2_s_f0 ep  2 loss 1.4834 val_f1 0.5481
+[ 137.8m] [gpu1]   global_effnetv2_s_f0 ep  3 loss 1.0655 val_f1 0.6436
+[ 139.6m] [gpu1]   global_effnetv2_s_f0 ep  4 loss 0.9612 val_f1 0.6632
+[ 141.4m] [gpu1]   global_effnetv2_s_f0 ep  5 loss 0.8816 val_f1 0.6647
+[ 143.1m] [gpu1]   global_effnetv2_s_f0 ep  6 loss 0.8257 val_f1 0.7059
+[ 144.9m] [gpu1]   global_effnetv2_s_f0 ep  7 loss 0.7887 val_f1 0.6938
+[ 146.7m] [gpu1]   global_effnetv2_s_f0 ep  8 loss 0.7674 val_f1 0.6975
+[ 148.4m] [gpu1]   global_effnetv2_s_f0 ep  9 loss 0.7494 val_f1 0.7163
+[ 150.2m] [gpu1]   global_effnetv2_s_f0 ep 10 loss 0.7354 val_f1 0.6979
+[ 152.0m] [gpu1]   global_effnetv2_s_f0 ep 11 loss 0.7301 val_f1 0.7098
+[ 153.8m] [gpu1]   global_effnetv2_s_f0 ep 12 loss 0.7305 val_f1 0.7109
+[ 154.0m] [gpu1]   TEST global_effnetv2_s_f0: acc 0.7245 macroF1 0.6983 (22 min)
+[ 154.1m] [gpu1] == global_effnetv2_s_f2: train 7033 val 743 test 1993
+[ 154.1m] [gpu1]   global_effnetv2_s_f2 ep 1 step 0/219 (0.0 min)
+[ 154.4m] [gpu1]   global_effnetv2_s_f2 ep 1 step 50/219 (0.4 min)
+[ 154.8m] [gpu1]   global_effnetv2_s_f2 ep 1 step 100/219 (0.8 min)
+[ 155.2m] [gpu1]   global_effnetv2_s_f2 ep 1 step 150/219 (1.2 min)
+[ 155.6m] [gpu1]   global_effnetv2_s_f2 ep 1 step 200/219 (1.5 min)
+[ 155.8m] [gpu1]   global_effnetv2_s_f2 ep  1 loss 4.9740 val_f1 0.3918
+[ 157.6m] [gpu1]   global_effnetv2_s_f2 ep  2 loss 1.4290 val_f1 0.4906
+[ 159.4m] [gpu1]   global_effnetv2_s_f2 ep  3 loss 1.0588 val_f1 0.5693
+[ 161.1m] [gpu1]   global_effnetv2_s_f2 ep  4 loss 0.9350 val_f1 0.5989
+[ 162.9m] [gpu1]   global_effnetv2_s_f2 ep  5 loss 0.8675 val_f1 0.6031
+[ 164.6m] [gpu1]   global_effnetv2_s_f2 ep  6 loss 0.8182 val_f1 0.6106
+[ 166.4m] [gpu1]   global_effnetv2_s_f2 ep  7 loss 0.7943 val_f1 0.6482
+[ 168.2m] [gpu1]   global_effnetv2_s_f2 ep  8 loss 0.7574 val_f1 0.6346
+[ 170.0m] [gpu1]   global_effnetv2_s_f2 ep  9 loss 0.7421 val_f1 0.6370
+[ 171.7m] [gpu1]   global_effnetv2_s_f2 ep 10 loss 0.7273 val_f1 0.6492
+[ 173.5m] [gpu1]   global_effnetv2_s_f2 ep 11 loss 0.7168 val_f1 0.6416
+[ 175.3m] [gpu1]   global_effnetv2_s_f2 ep 12 loss 0.7170 val_f1 0.6330
+[ 175.5m] [gpu1]   TEST global_effnetv2_s_f2: acc 0.7617 macroF1 0.7264 (21 min)
+[ 175.5m] [gpu1] == global_effnetv2_s_f4: train 6837 val 680 test 2252
+[ 175.6m] [gpu1]   global_effnetv2_s_f4 ep 1 step 0/213 (0.0 min)
+[ 175.9m] [gpu1]   global_effnetv2_s_f4 ep 1 step 50/213 (0.4 min)
+[ 176.3m] [gpu1]   global_effnetv2_s_f4 ep 1 step 100/213 (0.8 min)
+[ 176.7m] [gpu1]   global_effnetv2_s_f4 ep 1 step 150/213 (1.1 min)
+[ 177.1m] [gpu1]   global_effnetv2_s_f4 ep 1 step 200/213 (1.5 min)
+[ 177.3m] [gpu1]   global_effnetv2_s_f4 ep  1 loss 4.9642 val_f1 0.4052
+[ 178.9m] [gpu1]   global_effnetv2_s_f4 ep  2 loss 1.4723 val_f1 0.5284
+[ 180.6m] [gpu1]   global_effnetv2_s_f4 ep  3 loss 1.0740 val_f1 0.5745
+[ 182.4m] [gpu1]   global_effnetv2_s_f4 ep  4 loss 0.9544 val_f1 0.6279
+[ 184.1m] [gpu1]   global_effnetv2_s_f4 ep  5 loss 0.8857 val_f1 0.6678
+[ 185.8m] [gpu1]   global_effnetv2_s_f4 ep  6 loss 0.8437 val_f1 0.6563
+[ 187.5m] [gpu1]   global_effnetv2_s_f4 ep  7 loss 0.8028 val_f1 0.6809
+[ 189.2m] [gpu1]   global_effnetv2_s_f4 ep  8 loss 0.7728 val_f1 0.6785
+[ 190.9m] [gpu1]   global_effnetv2_s_f4 ep  9 loss 0.7538 val_f1 0.6894
+[ 192.7m] [gpu1]   global_effnetv2_s_f4 ep 10 loss 0.7457 val_f1 0.6957
+[ 194.4m] [gpu1]   global_effnetv2_s_f4 ep 11 loss 0.7344 val_f1 0.6920
+[ 196.1m] [gpu1]   global_effnetv2_s_f4 ep 12 loss 0.7334 val_f1 0.6741
+[ 196.5m] [gpu1]   TEST global_effnetv2_s_f4: acc 0.7482 macroF1 0.7074 (21 min)
+[ 196.5m] [gpu1] == global_swin_t_f1: train 7075 val 864 test 1830
+[ 196.5m] [gpu1]   global_swin_t_f1 ep 1 step 0/221 (0.0 min)
+[ 196.9m] [gpu1]   global_swin_t_f1 ep 1 step 50/221 (0.4 min)
+[ 197.3m] [gpu1]   global_swin_t_f1 ep 1 step 100/221 (0.8 min)
+[ 197.7m] [gpu1]   global_swin_t_f1 ep 1 step 150/221 (1.2 min)
+[ 198.0m] [gpu1]   global_swin_t_f1 ep 1 step 200/221 (1.6 min)
+[ 198.3m] [gpu1]   global_swin_t_f1 ep  1 loss 1.2747 val_f1 0.6965
+[ 200.1m] [gpu1]   global_swin_t_f1 ep  2 loss 0.8246 val_f1 0.7497
+[ 202.0m] [gpu1]   global_swin_t_f1 ep  3 loss 0.7475 val_f1 0.7103
+[ 203.8m] [gpu1]   global_swin_t_f1 ep  4 loss 0.6904 val_f1 0.7516
+[ 205.6m] [gpu1]   global_swin_t_f1 ep  5 loss 0.6454 val_f1 0.7499
+[ 207.4m] [gpu1]   global_swin_t_f1 ep  6 loss 0.6150 val_f1 0.7317
+[ 209.2m] [gpu1]   global_swin_t_f1 ep  7 loss 0.5984 val_f1 0.7613
+[ 211.1m] [gpu1]   global_swin_t_f1 ep  8 loss 0.5789 val_f1 0.7883
+[ 212.9m] [gpu1]   global_swin_t_f1 ep  9 loss 0.5595 val_f1 0.7619
+[ 214.7m] [gpu1]   global_swin_t_f1 ep 10 loss 0.5455 val_f1 0.7697
+[ 216.5m] [gpu1]   global_swin_t_f1 ep 11 loss 0.5344 val_f1 0.7613
+[ 218.3m] [gpu1]   global_swin_t_f1 ep 12 loss 0.5335 val_f1 0.7695
+[ 218.5m] [gpu1]   TEST global_swin_t_f1: acc 0.7705 macroF1 0.7361 (22 min)
+[ 218.6m] [gpu1] == global_swin_t_f3: train 7147 val 866 test 1756
+[ 218.6m] [gpu1]   global_swin_t_f3 ep 1 step 0/223 (0.0 min)
+[ 219.0m] [gpu1]   global_swin_t_f3 ep 1 step 50/223 (0.4 min)
+[ 219.4m] [gpu1]   global_swin_t_f3 ep 1 step 100/223 (0.8 min)
+[ 219.7m] [gpu1]   global_swin_t_f3 ep 1 step 150/223 (1.2 min)
+[ 220.1m] [gpu1]   global_swin_t_f3 ep 1 step 200/223 (1.6 min)
+[ 220.4m] [gpu1]   global_swin_t_f3 ep  1 loss 1.2952 val_f1 0.7285
+[ 222.3m] [gpu1]   global_swin_t_f3 ep  2 loss 0.8316 val_f1 0.7231
+[ 224.1m] [gpu1]   global_swin_t_f3 ep  3 loss 0.7513 val_f1 0.7041
+[ 226.0m] [gpu1]   global_swin_t_f3 ep  4 loss 0.6980 val_f1 0.7202
+[ 227.8m] [gpu1]   global_swin_t_f3 ep  5 loss 0.6590 val_f1 0.7239
+[ 229.7m] [gpu1]   global_swin_t_f3 ep  6 loss 0.6228 val_f1 0.7284
+[ 231.6m] [gpu1]   global_swin_t_f3 ep  7 loss 0.6014 val_f1 0.7069
+[ 233.4m] [gpu1]   global_swin_t_f3 ep  8 loss 0.5803 val_f1 0.7180
+[ 235.3m] [gpu1]   global_swin_t_f3 ep  9 loss 0.5550 val_f1 0.7194
+[ 237.2m] [gpu1]   global_swin_t_f3 ep 10 loss 0.5436 val_f1 0.7138
+[ 239.0m] [gpu1]   global_swin_t_f3 ep 11 loss 0.5367 val_f1 0.7194
+[ 240.9m] [gpu1]   global_swin_t_f3 ep 12 loss 0.5346 val_f1 0.7218
+[ 241.2m] [gpu1]   TEST global_swin_t_f3: acc 0.7762 macroF1 0.7332 (23 min)
+[ 241.2m] [gpu1] == global_dinov2_vits14_f0: train 6956 val 875 test 1938
+[ 241.2m] [gpu1]   global_dinov2_vits14_f0 ep 1 step 0/217 (0.0 min)
+[ 241.6m] [gpu1]   global_dinov2_vits14_f0 ep 1 step 50/217 (0.4 min)
+[ 241.9m] [gpu1]   global_dinov2_vits14_f0 ep 1 step 100/217 (0.7 min)
+[ 242.3m] [gpu1]   global_dinov2_vits14_f0 ep 1 step 150/217 (1.1 min)
+[ 242.6m] [gpu1]   global_dinov2_vits14_f0 ep 1 step 200/217 (1.5 min)
+[ 242.9m] [gpu1]   global_dinov2_vits14_f0 ep  1 loss 1.4128 val_f1 0.5591
+[ 244.6m] [gpu1]   global_dinov2_vits14_f0 ep  2 loss 1.0975 val_f1 0.5821
+[ 246.3m] [gpu1]   global_dinov2_vits14_f0 ep  3 loss 0.9869 val_f1 0.6319
+[ 248.0m] [gpu1]   global_dinov2_vits14_f0 ep  4 loss 0.9436 val_f1 0.6200
+[ 249.7m] [gpu1]   global_dinov2_vits14_f0 ep  5 loss 0.9160 val_f1 0.6224
+[ 251.4m] [gpu1]   global_dinov2_vits14_f0 ep  6 loss 0.8573 val_f1 0.6793
+[ 253.1m] [gpu1]   global_dinov2_vits14_f0 ep  7 loss 0.8137 val_f1 0.7161
+[ 254.8m] [gpu1]   global_dinov2_vits14_f0 ep  8 loss 0.7659 val_f1 0.7186
+[ 256.5m] [gpu1]   global_dinov2_vits14_f0 ep  9 loss 0.7204 val_f1 0.7142
+[ 258.2m] [gpu1]   global_dinov2_vits14_f0 ep 10 loss 0.6848 val_f1 0.7392
+[ 260.0m] [gpu1]   global_dinov2_vits14_f0 ep 11 loss 0.6497 val_f1 0.7493
+[ 261.7m] [gpu1]   global_dinov2_vits14_f0 ep 12 loss 0.6439 val_f1 0.7419
+[ 261.9m] [gpu1]   TEST global_dinov2_vits14_f0: acc 0.7343 macroF1 0.7080 (21 min)
+[ 262.0m] [gpu1] == global_dinov2_vits14_f2: train 7033 val 743 test 1993
+[ 262.0m] [gpu1]   global_dinov2_vits14_f2 ep 1 step 0/219 (0.0 min)
+[ 262.3m] [gpu1]   global_dinov2_vits14_f2 ep 1 step 50/219 (0.4 min)
+[ 262.7m] [gpu1]   global_dinov2_vits14_f2 ep 1 step 100/219 (0.8 min)
+[ 263.1m] [gpu1]   global_dinov2_vits14_f2 ep 1 step 150/219 (1.1 min)
+[ 263.4m] [gpu1]   global_dinov2_vits14_f2 ep 1 step 200/219 (1.5 min)
+[ 263.6m] [gpu1]   global_dinov2_vits14_f2 ep  1 loss 1.4087 val_f1 0.5632
+[ 265.3m] [gpu1]   global_dinov2_vits14_f2 ep  2 loss 1.0834 val_f1 0.6190
+[ 267.0m] [gpu1]   global_dinov2_vits14_f2 ep  3 loss 1.0016 val_f1 0.6090
+[ 268.7m] [gpu1]   global_dinov2_vits14_f2 ep  4 loss 0.9335 val_f1 0.6438
+[ 270.5m] [gpu1]   global_dinov2_vits14_f2 ep  5 loss 0.9008 val_f1 0.6612
+[ 272.1m] [gpu1]   global_dinov2_vits14_f2 ep  6 loss 0.8518 val_f1 0.5869
+[ 273.8m] [gpu1]   global_dinov2_vits14_f2 ep  7 loss 0.8017 val_f1 0.5785
+[ 275.5m] [gpu1]   global_dinov2_vits14_f2 ep  8 loss 0.7444 val_f1 0.6364
+[ 277.2m] [gpu1]   global_dinov2_vits14_f2 ep  9 loss 0.6979 val_f1 0.6334
+[ 278.9m] [gpu1]   global_dinov2_vits14_f2 ep 10 loss 0.6599 val_f1 0.6389
+[ 280.6m] [gpu1]   global_dinov2_vits14_f2 ep 11 loss 0.6355 val_f1 0.6454
+[ 282.3m] [gpu1]   global_dinov2_vits14_f2 ep 12 loss 0.6230 val_f1 0.6423
+[ 282.6m] [gpu1]   TEST global_dinov2_vits14_f2: acc 0.7481 macroF1 0.7125 (21 min)
+[ 282.6m] [gpu1] == global_dinov2_vits14_f4: train 6837 val 680 test 2252
+[ 282.6m] [gpu1]   global_dinov2_vits14_f4 ep 1 step 0/213 (0.0 min)
+[ 283.0m] [gpu1]   global_dinov2_vits14_f4 ep 1 step 50/213 (0.4 min)
+[ 283.3m] [gpu1]   global_dinov2_vits14_f4 ep 1 step 100/213 (0.7 min)
+[ 283.7m] [gpu1]   global_dinov2_vits14_f4 ep 1 step 150/213 (1.1 min)
+[ 284.1m] [gpu1]   global_dinov2_vits14_f4 ep 1 step 200/213 (1.5 min)
+[ 284.2m] [gpu1]   global_dinov2_vits14_f4 ep  1 loss 1.4207 val_f1 0.5691
+[ 285.8m] [gpu1]   global_dinov2_vits14_f4 ep  2 loss 1.1001 val_f1 0.6100
+[ 287.5m] [gpu1]   global_dinov2_vits14_f4 ep  3 loss 1.0111 val_f1 0.6052
+[ 289.1m] [gpu1]   global_dinov2_vits14_f4 ep  4 loss 0.9390 val_f1 0.6214
+[ 290.7m] [gpu1]   global_dinov2_vits14_f4 ep  5 loss 0.8897 val_f1 0.6601
+[ 292.3m] [gpu1]   global_dinov2_vits14_f4 ep  6 loss 0.8393 val_f1 0.6455
+[ 293.9m] [gpu1]   global_dinov2_vits14_f4 ep  7 loss 0.8008 val_f1 0.6769
+[ 295.5m] [gpu1]   global_dinov2_vits14_f4 ep  8 loss 0.7518 val_f1 0.7001
+[ 297.1m] [gpu1]   global_dinov2_vits14_f4 ep  9 loss 0.7095 val_f1 0.6934
+[ 298.8m] [gpu1]   global_dinov2_vits14_f4 ep 10 loss 0.6712 val_f1 0.7113
+[ 300.4m] [gpu1]   global_dinov2_vits14_f4 ep 11 loss 0.6409 val_f1 0.6988
+[ 302.0m] [gpu1]   global_dinov2_vits14_f4 ep 12 loss 0.6299 val_f1 0.7110
+[ 302.3m] [gpu1]   TEST global_dinov2_vits14_f4: acc 0.7713 macroF1 0.7300 (20 min)
+[ 302.3m] [gpu1] == global_effnet_b0_f1: train 7075 val 864 test 1830
+[ 302.3m] [gpu1]   global_effnet_b0_f1 ep 1 step 0/221 (0.0 min)
+[ 302.7m] [gpu1]   global_effnet_b0_f1 ep 1 step 50/221 (0.4 min)
+[ 303.0m] [gpu1]   global_effnet_b0_f1 ep 1 step 100/221 (0.7 min)
+[ 303.4m] [gpu1]   global_effnet_b0_f1 ep 1 step 150/221 (1.1 min)
+[ 303.7m] [gpu1]   global_effnet_b0_f1 ep 1 step 200/221 (1.4 min)
+[ 304.0m] [gpu1]   global_effnet_b0_f1 ep  1 loss 2.7172 val_f1 0.3297
+[ 305.6m] [gpu1]   global_effnet_b0_f1 ep  2 loss 1.4750 val_f1 0.4894
+[ 307.3m] [gpu1]   global_effnet_b0_f1 ep  3 loss 1.1487 val_f1 0.5148
+[ 309.0m] [gpu1]   global_effnet_b0_f1 ep  4 loss 0.9837 val_f1 0.5846
+[ 310.6m] [gpu1]   global_effnet_b0_f1 ep  5 loss 0.8987 val_f1 0.5963
+[ 312.3m] [gpu1]   global_effnet_b0_f1 ep  6 loss 0.8362 val_f1 0.6092
+[ 313.9m] [gpu1]   global_effnet_b0_f1 ep  7 loss 0.7949 val_f1 0.6183
+[ 315.6m] [gpu1]   global_effnet_b0_f1 ep  8 loss 0.7546 val_f1 0.6275
+[ 317.3m] [gpu1]   global_effnet_b0_f1 ep  9 loss 0.7377 val_f1 0.6388
+[ 318.9m] [gpu1]   global_effnet_b0_f1 ep 10 loss 0.7299 val_f1 0.6415
+[ 320.6m] [gpu1]   global_effnet_b0_f1 ep 11 loss 0.7261 val_f1 0.6482
+[ 322.3m] [gpu1]   global_effnet_b0_f1 ep 12 loss 0.7172 val_f1 0.6438
+[ 322.5m] [gpu1]   TEST global_effnet_b0_f1: acc 0.6492 macroF1 0.6214 (20 min)
+[ 322.5m] [gpu1] == global_effnet_b0_f3: train 7147 val 866 test 1756
+[ 322.5m] [gpu1]   global_effnet_b0_f3 ep 1 step 0/223 (0.0 min)
+[ 322.9m] [gpu1]   global_effnet_b0_f3 ep 1 step 50/223 (0.4 min)
+[ 323.2m] [gpu1]   global_effnet_b0_f3 ep 1 step 100/223 (0.7 min)
+[ 323.6m] [gpu1]   global_effnet_b0_f3 ep 1 step 150/223 (1.1 min)
+[ 323.9m] [gpu1]   global_effnet_b0_f3 ep 1 step 200/223 (1.4 min)
+[ 324.2m] [gpu1]   global_effnet_b0_f3 ep  1 loss 2.7511 val_f1 0.3798
+[ 325.9m] [gpu1]   global_effnet_b0_f3 ep  2 loss 1.4768 val_f1 0.5075
+[ 327.6m] [gpu1]   global_effnet_b0_f3 ep  3 loss 1.1625 val_f1 0.5324
+[ 329.2m] [gpu1]   global_effnet_b0_f3 ep  4 loss 0.9950 val_f1 0.5499
+[ 330.9m] [gpu1]   global_effnet_b0_f3 ep  5 loss 0.9008 val_f1 0.5913
+[ 332.6m] [gpu1]   global_effnet_b0_f3 ep  6 loss 0.8265 val_f1 0.6089
+[ 334.3m] [gpu1]   global_effnet_b0_f3 ep  7 loss 0.7937 val_f1 0.6295
+[ 335.9m] [gpu1]   global_effnet_b0_f3 ep  8 loss 0.7634 val_f1 0.6101
+[ 337.6m] [gpu1]   global_effnet_b0_f3 ep  9 loss 0.7470 val_f1 0.6310
+[ 339.3m] [gpu1]   global_effnet_b0_f3 ep 10 loss 0.7365 val_f1 0.6316
+[ 341.0m] [gpu1]   global_effnet_b0_f3 ep 11 loss 0.7261 val_f1 0.6408
+[ 342.7m] [gpu1]   global_effnet_b0_f3 ep 12 loss 0.7256 val_f1 0.6301
+[ 342.9m] [gpu1]   TEST global_effnet_b0_f3: acc 0.6794 macroF1 0.6261 (20 min)
+[ 342.9m] [gpu1] == global_mobilenetv3_l_f0: train 6956 val 875 test 1938
+[ 343.0m] [gpu1]   global_mobilenetv3_l_f0 ep 1 step 0/217 (0.0 min)
+[ 343.3m] [gpu1]   global_mobilenetv3_l_f0 ep 1 step 50/217 (0.4 min)
+[ 343.7m] [gpu1]   global_mobilenetv3_l_f0 ep 1 step 100/217 (0.7 min)
+[ 344.0m] [gpu1]   global_mobilenetv3_l_f0 ep 1 step 150/217 (1.1 min)
+[ 344.4m] [gpu1]   global_mobilenetv3_l_f0 ep 1 step 200/217 (1.4 min)
+[ 344.6m] [gpu1]   global_mobilenetv3_l_f0 ep  1 loss 2.3225 val_f1 0.4018
+[ 346.2m] [gpu1]   global_mobilenetv3_l_f0 ep  2 loss 1.3296 val_f1 0.4795
+[ 347.8m] [gpu1]   global_mobilenetv3_l_f0 ep  3 loss 1.0839 val_f1 0.5562
+[ 349.4m] [gpu1]   global_mobilenetv3_l_f0 ep  4 loss 0.9606 val_f1 0.5898
+[ 351.1m] [gpu1]   global_mobilenetv3_l_f0 ep  5 loss 0.8774 val_f1 0.6217
+[ 352.7m] [gpu1]   global_mobilenetv3_l_f0 ep  6 loss 0.8201 val_f1 0.6527
+[ 354.3m] [gpu1]   global_mobilenetv3_l_f0 ep  7 loss 0.7910 val_f1 0.6558
+[ 355.9m] [gpu1]   global_mobilenetv3_l_f0 ep  8 loss 0.7659 val_f1 0.6626
+[ 357.5m] [gpu1]   global_mobilenetv3_l_f0 ep  9 loss 0.7487 val_f1 0.6677
+[ 359.1m] [gpu1]   global_mobilenetv3_l_f0 ep 10 loss 0.7380 val_f1 0.6650
+[ 360.7m] [gpu1]   global_mobilenetv3_l_f0 ep 11 loss 0.7265 val_f1 0.6716
+[ 362.3m] [gpu1]   global_mobilenetv3_l_f0 ep 12 loss 0.7276 val_f1 0.6731
+[ 362.6m] [gpu1]   TEST global_mobilenetv3_l_f0: acc 0.6625 macroF1 0.6290 (20 min)
+[ 362.6m] [gpu1] == global_mobilenetv3_l_f2: train 7033 val 743 test 1993
+[ 362.6m] [gpu1]   global_mobilenetv3_l_f2 ep 1 step 0/219 (0.0 min)
+[ 362.9m] [gpu1]   global_mobilenetv3_l_f2 ep 1 step 50/219 (0.4 min)
+[ 363.3m] [gpu1]   global_mobilenetv3_l_f2 ep 1 step 100/219 (0.7 min)
+[ 363.6m] [gpu1]   global_mobilenetv3_l_f2 ep 1 step 150/219 (1.0 min)
+[ 363.9m] [gpu1]   global_mobilenetv3_l_f2 ep 1 step 200/219 (1.4 min)
+[ 364.2m] [gpu1]   global_mobilenetv3_l_f2 ep  1 loss 2.3203 val_f1 0.4360
+[ 365.8m] [gpu1]   global_mobilenetv3_l_f2 ep  2 loss 1.3633 val_f1 0.4997
+[ 367.4m] [gpu1]   global_mobilenetv3_l_f2 ep  3 loss 1.0802 val_f1 0.5452
+[ 369.0m] [gpu1]   global_mobilenetv3_l_f2 ep  4 loss 0.9536 val_f1 0.5515
+[ 370.6m] [gpu1]   global_mobilenetv3_l_f2 ep  5 loss 0.8632 val_f1 0.6000
+[ 372.2m] [gpu1]   global_mobilenetv3_l_f2 ep  6 loss 0.8189 val_f1 0.5917
+[ 373.8m] [gpu1]   global_mobilenetv3_l_f2 ep  7 loss 0.7822 val_f1 0.5740
+[ 375.4m] [gpu1]   global_mobilenetv3_l_f2 ep  8 loss 0.7559 val_f1 0.6099
+[ 377.0m] [gpu1]   global_mobilenetv3_l_f2 ep  9 loss 0.7408 val_f1 0.5906
+[ 378.6m] [gpu1]   global_mobilenetv3_l_f2 ep 10 loss 0.7310 val_f1 0.6036
+[ 380.2m] [gpu1]   global_mobilenetv3_l_f2 ep 11 loss 0.7152 val_f1 0.6067
+[ 381.8m] [gpu1]   global_mobilenetv3_l_f2 ep 12 loss 0.7180 val_f1 0.5997
+[ 382.1m] [gpu1]   TEST global_mobilenetv3_l_f2: acc 0.6954 macroF1 0.6668 (20 min)
+[ 382.1m] [gpu1] == global_mobilenetv3_l_f4: train 6837 val 680 test 2252
+[ 382.1m] [gpu1]   global_mobilenetv3_l_f4 ep 1 step 0/213 (0.0 min)
+[ 382.5m] [gpu1]   global_mobilenetv3_l_f4 ep 1 step 50/213 (0.4 min)
+[ 382.8m] [gpu1]   global_mobilenetv3_l_f4 ep 1 step 100/213 (0.7 min)
+[ 383.2m] [gpu1]   global_mobilenetv3_l_f4 ep 1 step 150/213 (1.0 min)
+[ 383.5m] [gpu1]   global_mobilenetv3_l_f4 ep 1 step 200/213 (1.4 min)
+[ 383.7m] [gpu1]   global_mobilenetv3_l_f4 ep  1 loss 2.3400 val_f1 0.3711
+[ 384.9m] [gpu1]   global_mobilenetv3_l_f4 ep  2 loss 1.3682 val_f1 0.4863
+[ 386.0m] [gpu1]   global_mobilenetv3_l_f4 ep  3 loss 1.0952 val_f1 0.5184
+[ 387.1m] [gpu1]   global_mobilenetv3_l_f4 ep  4 loss 0.9598 val_f1 0.5485
+[ 388.2m] [gpu1]   global_mobilenetv3_l_f4 ep  5 loss 0.8799 val_f1 0.5771
+[ 389.3m] [gpu1]   global_mobilenetv3_l_f4 ep  6 loss 0.8417 val_f1 0.6015
+[ 390.5m] [gpu1]   global_mobilenetv3_l_f4 ep  7 loss 0.7937 val_f1 0.6073
+[ 391.6m] [gpu1]   global_mobilenetv3_l_f4 ep  8 loss 0.7761 val_f1 0.6149
+[ 392.7m] [gpu1]   global_mobilenetv3_l_f4 ep  9 loss 0.7483 val_f1 0.6174
+[ 393.8m] [gpu1]   global_mobilenetv3_l_f4 ep 10 loss 0.7369 val_f1 0.6127
+[ 394.9m] [gpu1]   global_mobilenetv3_l_f4 ep 11 loss 0.7355 val_f1 0.6083
+[ 396.0m] [gpu1]   global_mobilenetv3_l_f4 ep 12 loss 0.7283 val_f1 0.6045
+[ 396.2m] [gpu1]   TEST global_mobilenetv3_l_f4: acc 0.6976 macroF1 0.6368 (14 min)

@@ -1,0 +1,8 @@
+{
+ "model": "ResNet-50",
+ "setting": "ALL",
+ "n_train": 9769,
+ "n_test": 0,
+ "best_val_f1": 0.7518820162636358,
+ "minutes": 9.012562310695648
+}

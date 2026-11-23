@@ -1,0 +1,14 @@
+%% Ablation forest plot: change in pooled macro-F1 vs. the ConvNeXtV2-T baseline (P1, 224 px, augmentation),
+%% paired group bootstrap 95% CI. One factor changed at a time.
+\begin{tikzpicture}
+\begin{axis}[paper, width=0.62\linewidth, height=5.4cm, xlabel={$\Delta$ macro-F1 vs.\ baseline (95\% CI)},
+  ytick=data, yticklabels from table={\datadir/ablation.csv}{label}, ymin=0.5, ymax=4.9,
+  xmin=-0.05, xmax=0.18, xmajorgrids, ymajorgrids=false, xtick={-0.05,0,0.05,0.1,0.15},
+  xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2}, scaled x ticks=false,
+  nodes near coords={\pgfmathprintnumber[fixed, precision=3, showpos]{\pgfplotspointmeta}},
+  point meta=x, every node near coord/.append style={font=\tiny, anchor=south, yshift=3pt}]
+\draw[black!60] (axis cs:0,0.5) -- (axis cs:0,4.9);
+\addplot[only marks, mark=square*, mark size=2.2pt, cBlue, cimarksx]
+  table[x=delta, y=pos, x error plus=ep, x error minus=em] {\datadir/ablation.csv};
+\end{axis}
+\end{tikzpicture}

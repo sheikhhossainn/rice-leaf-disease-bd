@@ -1,0 +1,85 @@
+[{"stream_name":"stderr","time":8.909706989,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.90976539,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":10.295340629,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.295374915,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.295381449,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.295386948,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.182952856,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.183002595,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.18300831,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.183011698,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":56.989184703,"data":"pooled macro-F1 of all seven backbones reproduces rld-11 model_results.csv\n"}
+,{"stream_name":"stdout","time":56.989320417,"data":"{'ConvNeXtV2-T': (9769, 6), 'Swin-T': (9769, 6), 'DINOv2 ViT-S': (9769, 6), 'ResNet-50': (9769, 6), 'EfficientNetV2-S': (9769, 6), 'EfficientNet-B0': (9769, 6), 'MobileNetV3-L': (9769, 6), 'Lesion crops (oracle)': (9769, 6)}\n"}
+,{"stream_name":"stdout","time":59.220519743,"data":"                    mean     std\n"}
+,{"stream_name":"stdout","time":59.220561397,"data":"ConvNeXtV2-T      0.7494  0.0178\n"}
+,{"stream_name":"stdout","time":59.220568088,"data":"Swin-T            0.7430  0.0062\n"}
+,{"stream_name":"stdout","time":59.220573135,"data":"ResNet-50         0.7263  0.0063\n"}
+,{"stream_name":"stdout","time":59.22057826,"data":"DINOv2 ViT-S      0.7261  0.0149\n"}
+,{"stream_name":"stdout","time":59.220583492,"data":"EfficientNetV2-S  0.7039  0.0124\n"}
+,{"stream_name":"stdout","time":59.220589172,"data":"MobileNetV3-L     0.6472  0.0226\n"}
+,{"stream_name":"stdout","time":59.220594557,"data":"EfficientNet-B0   0.6465  0.0236\n"}
+,{"stream_name":"stdout","time":59.220600377,"data":"\n"}
+,{"stream_name":"stdout","time":59.220605328,"data":"Friedman test over 5 folds: chi2 = 27.86, p = 0.0001;  mean ranks: {'ConvNeXtV2-T': 1.4, 'Swin-T': 1.6, 'DINOv2 ViT-S': 3.6, 'ResNet-50': 3.6, 'EfficientNetV2-S': 4.8, 'EfficientNet-B0': 6.4, 'MobileNetV3-L': 6.6}\n"}
+,{"stream_name":"stdout","time":59.220626835,"data":"Kendall's W (agreement of fold rankings) = 0.929\n"}
+,{"stream_name":"stdout","time":61.058365189,"data":"group-bootstrap CIs reproduce rld-11 model_results.csv\n"}
+,{"stream_name":"stdout","time":61.058409576,"data":"           model  params_M  macro_f1  ci_lo  ci_hi  diff_vs_ref  diff_lo  diff_hi  p_boot  p_holm\n"}
+,{"stream_name":"stdout","time":61.058419001,"data":"    ConvNeXtV2-T      27.9    0.7511 0.7297 0.7707       0.0000   0.0000   0.0000     NaN     NaN\n"}
+,{"stream_name":"stdout","time":61.05842669,"data":"          Swin-T      27.5    0.7440 0.7228 0.7643      -0.0071  -0.0194   0.0058   0.282   0.282\n"}
+,{"stream_name":"stdout","time":61.0584694,"data":"       ResNet-50      23.5    0.7284 0.7069 0.7485      -0.0227  -0.0394  -0.0070   0.004   0.012\n"}
+,{"stream_name":"stdout","time":61.058473693,"data":"    DINOv2 ViT-S      21.6    0.7292 0.7089 0.7492      -0.0219  -0.0376  -0.0064   0.005   0.012\n"}
+,{"stream_name":"stdout","time":61.058476555,"data":"EfficientNetV2-S      20.2    0.7051 0.6832 0.7253      -0.0460  -0.0621  -0.0298   0.000   0.003\n"}
+,{"stream_name":"stdout","time":61.058479489,"data":"   MobileNetV3-L       4.2    0.6486 0.6263 0.6689      -0.1025  -0.1228  -0.0815   0.000   0.003\n"}
+,{"stream_name":"stdout","time":61.058482417,"data":" EfficientNet-B0       4.0    0.6505 0.6290 0.6708      -0.1006  -0.1202  -0.0816   0.000   0.003\n"}
+,{"stream_name":"stdout","time":65.151440126,"data":"largest confusions: [('Blast', 'Brown Spot', np.int64(224)), ('Rice Tungro', 'Brown Spot', np.int64(218)), ('Leaf Smut', 'Brown Spot', np.int64(209)), ('Brown Spot', 'Blast', np.int64(189)), ('Healthy', 'Brown Spot', np.int64(155))]\n"}
+,{"stream_name":"stdout","time":70.488606915,"data":"           model    ECE  ECE_lo  ECE_hi  Brier\n"}
+,{"stream_name":"stdout","time":70.488647025,"data":"    ConvNeXtV2-T 0.0390  0.0302  0.0537 0.3350\n"}
+,{"stream_name":"stdout","time":70.488653162,"data":"          Swin-T 0.0202  0.0153  0.0346 0.3293\n"}
+,{"stream_name":"stdout","time":70.488657543,"data":"       ResNet-50 0.0397  0.0295  0.0556 0.3277\n"}
+,{"stream_name":"stdout","time":70.488661847,"data":"    DINOv2 ViT-S 0.0471  0.0363  0.0589 0.3323\n"}
+,{"stream_name":"stdout","time":70.488666324,"data":"EfficientNetV2-S 0.0194  0.0129  0.0371 0.3692\n"}
+,{"stream_name":"stdout","time":70.488670937,"data":"   MobileNetV3-L 0.0428  0.0289  0.0635 0.4386\n"}
+,{"stream_name":"stdout","time":70.488675262,"data":" EfficientNet-B0 0.0421  0.0287  0.0597 0.4376\n"}
+,{"stream_name":"stdout","time":73.89623362,"data":"confident learning flags 905 images (9.3%) as likely mislabelled\n"}
+,{"stream_name":"stdout","time":79.678894448,"data":"            feature  odds_ratio    lo    hi\n"}
+,{"stream_name":"stdout","time":79.678964323,"data":"    date_style_name       0.539 0.446 0.635\n"}
+,{"stream_name":"stdout","time":79.678970627,"data":"         group_size       0.621 0.529 0.717\n"}
+,{"stream_name":"stdout","time":79.678974967,"data":"          sharpness       0.913 0.803 1.036\n"}
+,{"stream_name":"stdout","time":79.678979242,"data":"         brightness       1.035 0.870 1.232\n"}
+,{"stream_name":"stdout","time":79.678983453,"data":"            n_boxes       1.119 0.978 1.288\n"}
+,{"stream_name":"stdout","time":79.678987608,"data":"         saturation       1.120 0.961 1.297\n"}
+,{"stream_name":"stdout","time":79.678991892,"data":"    log_lesion_size       1.209 1.078 1.408\n"}
+,{"stream_name":"stdout","time":79.678996288,"data":"flagged_label_noise       3.225 2.749 3.870\n"}
+,{"stream_name":"stdout","time":84.689448927,"data":"              variant  macro_f1  ci_lo  ci_hi    diff  diff_lo  diff_hi  p_boot\n"}
+,{"stream_name":"stdout","time":84.689522478,"data":"  Global ConvNeXtV2-T    0.7511 0.7297 0.7707  0.0000   0.0000   0.0000   1.000\n"}
+,{"stream_name":"stdout","time":84.689530402,"data":"   Lesion crops alone    0.6232 0.5995 0.6459 -0.1278  -0.1520  -0.1041   0.000\n"}
+,{"stream_name":"stdout","time":84.689535983,"data":"  5-backbone ensemble    0.7641 0.7412 0.7856  0.0130   0.0019   0.0242   0.027\n"}
+,{"stream_name":"stdout","time":84.689541113,"data":"Global + lesion crops    0.7669 0.7455 0.7859  0.0158   0.0078   0.0240   0.000\n"}
+,{"stream_name":"stdout","time":84.867709863,"data":"{\n"}
+,{"stream_name":"stdout","time":84.867744421,"data":" \"friedman\": {\n"}
+,{"stream_name":"stdout","time":84.867765566,"data":"  \"chi2\": 27.85714285714286,\n"}
+,{"stream_name":"stdout","time":84.8677716,"data":"  \"p\": 9.996527077090541e-05\n"}
+,{"stream_name":"stdout","time":84.867776651,"data":" },\n"}
+,{"stream_name":"stdout","time":84.867781559,"data":" \"coverage_accuracy\": {\n"}
+,{"stream_name":"stdout","time":84.867785926,"data":"  \"0.5\": 0.9199426699426699,\n"}
+,{"stream_name":"stdout","time":84.867790474,"data":"  \"0.8\": 0.8445297504798465,\n"}
+,{"stream_name":"stdout","time":84.867794944,"data":"  \"1.0\": 0.7767427577029379\n"}
+,{"stream_name":"stdout","time":84.867799298,"data":" }\n"}
+,{"stream_name":"stdout","time":84.867816493,"data":"}\n"}
+,{"stream_name":"stderr","time":88.870797627,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":88.870839023,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":89.118796535,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":89.118829602,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":90.119895385,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":90.233919805,"data":"[NbConvertApp] Writing 772291 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":93.606194048,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":94.43153326,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":94.43156374,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":94.4319035,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":94.432105219,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":94.432404453,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":94.432646469,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":94.43296035,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":94.433024808,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":94.433318239,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":94.43362028600001,"data":"[NbConvertApp] Writing 417994 bytes to __results__.html\n"}
+]

@@ -1,0 +1,10 @@
+{
+ "model": "ResNet-50",
+ "fold": 3,
+ "seed": 1,
+ "clean": false,
+ "n_train": 7217,
+ "minutes": 7.00970299243927,
+ "best_val_f1": 0.673462328001088,
+ "test_macro_f1": 0.7213104784048804
+}

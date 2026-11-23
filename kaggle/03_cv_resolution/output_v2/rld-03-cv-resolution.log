@@ -1,0 +1,325 @@
+[{"stream_name":"stderr","time":9.977502718,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":9.977557355,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":11.440763266,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.440799064,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.440806378,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.44081428,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.20120532,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.201240144,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.201245174,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.201250745,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":29.403232436,"data":"[   0.2m] images: 9769 originals found: 9769 missing: 0 label files: 8194\n"}
+,{"stream_name":"stdout","time":568.951700961,"data":"[   9.2m] boxes: 70067 remapped, unmatched label files 0, ambiguous 0\n"}
+,{"stream_name":"stdout","time":569.026882325,"data":"[   9.2m] orig_id -\u003e folder class:\n"}
+,{"stream_name":"stdout","time":569.026914516,"data":" cls            Blast  Brown Spot  Leaf Smut  Rice Tungro  Sheath Blight\n"}
+,{"stream_name":"stdout","time":569.026920869,"data":"orig_class_id                                                          \n"}
+,{"stream_name":"stdout","time":569.026925727,"data":"0                  0       21885          0            0              0\n"}
+,{"stream_name":"stdout","time":569.026930359,"data":"1              12279           0          0            0              0\n"}
+,{"stream_name":"stdout","time":569.026934937,"data":"3                  0           0       3885        14762              0\n"}
+,{"stream_name":"stdout","time":569.026939875,"data":"4                  0           0          0            0          17256\n"}
+,{"stream_name":"stdout","time":569.066379828,"data":"[   9.2m] CPUs 4, loader workers 4, jobs [(0, 384), (1, 384), (2, 384), (3, 384), (4, 384), (0, 224), (1, 224), (2, 224), (3, 224), (4, 224), (0, 512)]\n"}
+,{"stream_name":"stderr","time":596.915984275,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":596.916027,"data":"\n"}
+,{"stream_name":"stderr","time":596.916033271,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":599.464803871,"data":"[   9.7m] [gpu0] == P1f0_384: train 6956 val 875 test 1938 bs 32\n"}
+,{"stream_name":"stderr","time":599.48571208,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":599.485745857,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":599.485764873,"data":"\n"}
+,{"stream_name":"stderr","time":599.485768862,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":599.48577356,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":635.789838181,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":635.789881164,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stderr","time":635.789904055,"data":"\n"}
+,{"stream_name":"stderr","time":635.789910329,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":635.78991723,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stdout","time":862.184891178,"data":"[  14.1m] [gpu0]   P1f0_384 ep  1 loss 1.2187 val_f1 0.6572\n"}
+,{"stream_name":"stdout","time":1063.447292998,"data":"[  17.5m] [gpu0]   P1f0_384 ep  2 loss 0.8002 val_f1 0.6835\n"}
+,{"stream_name":"stdout","time":1264.381825685,"data":"[  20.8m] [gpu0]   P1f0_384 ep  3 loss 0.7305 val_f1 0.6980\n"}
+,{"stream_name":"stdout","time":1465.292768427,"data":"[  24.2m] [gpu0]   P1f0_384 ep  4 loss 0.6661 val_f1 0.7491\n"}
+,{"stream_name":"stdout","time":1665.893618188,"data":"[  27.5m] [gpu0]   P1f0_384 ep  5 loss 0.6297 val_f1 0.7428\n"}
+,{"stream_name":"stdout","time":1866.475939455,"data":"[  30.9m] [gpu0]   P1f0_384 ep  6 loss 0.6012 val_f1 0.7425\n"}
+,{"stream_name":"stdout","time":2067.012221646,"data":"[  34.2m] [gpu0]   P1f0_384 ep  7 loss 0.5710 val_f1 0.7429\n"}
+,{"stream_name":"stdout","time":2267.562734782,"data":"[  37.5m] [gpu0]   P1f0_384 ep  8 loss 0.5524 val_f1 0.7353\n"}
+,{"stream_name":"stdout","time":2468.21471384,"data":"[  40.9m] [gpu0]   P1f0_384 ep  9 loss 0.5321 val_f1 0.7482\n"}
+,{"stream_name":"stdout","time":2668.951947163,"data":"[  44.2m] [gpu0]   P1f0_384 ep 10 loss 0.5213 val_f1 0.7612\n"}
+,{"stream_name":"stdout","time":2869.993954559,"data":"[  47.6m] [gpu0]   P1f0_384 ep 11 loss 0.5131 val_f1 0.7527\n"}
+,{"stream_name":"stdout","time":3071.195066399,"data":"[  50.9m] [gpu0]   P1f0_384 ep 12 loss 0.5056 val_f1 0.7517\n"}
+,{"stream_name":"stdout","time":3119.992482927,"data":"[  51.7m] [gpu0]   TEST P1f0_384: acc 0.7822 macroF1 0.7534 (42 min)\n"}
+,{"stream_name":"stdout","time":3120.748331457,"data":"[  51.8m] [gpu0] == P1f1_384: train 7075 val 864 test 1830 bs 32\n"}
+,{"stream_name":"stderr","time":3120.775409095,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":3120.775472304,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":3120.775478022,"data":"\n"}
+,{"stream_name":"stderr","time":3120.775484544,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":3120.775489636,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":3123.712970189,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":3123.71301268,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stderr","time":3123.713018877,"data":"\n"}
+,{"stream_name":"stderr","time":3123.713023446,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":3123.713029735,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stdout","time":3325.855881236,"data":"[  55.2m] [gpu0]   P1f1_384 ep  1 loss 1.2055 val_f1 0.7184\n"}
+,{"stream_name":"stdout","time":3529.94355164,"data":"[  58.6m] [gpu0]   P1f1_384 ep  2 loss 0.8027 val_f1 0.7316\n"}
+,{"stream_name":"stdout","time":3734.191538539,"data":"[  62.0m] [gpu0]   P1f1_384 ep  3 loss 0.7068 val_f1 0.7491\n"}
+,{"stream_name":"stdout","time":3938.549954369,"data":"[  65.4m] [gpu0]   P1f1_384 ep  4 loss 0.6596 val_f1 0.7661\n"}
+,{"stream_name":"stdout","time":4142.620768778,"data":"[  68.8m] [gpu0]   P1f1_384 ep  5 loss 0.6223 val_f1 0.7705\n"}
+,{"stream_name":"stdout","time":4346.78889675,"data":"[  72.2m] [gpu0]   P1f1_384 ep  6 loss 0.6000 val_f1 0.7729\n"}
+,{"stream_name":"stdout","time":4550.85104303,"data":"[  75.6m] [gpu0]   P1f1_384 ep  7 loss 0.5774 val_f1 0.7629\n"}
+,{"stream_name":"stdout","time":4754.717456549,"data":"[  79.0m] [gpu0]   P1f1_384 ep  8 loss 0.5496 val_f1 0.7946\n"}
+,{"stream_name":"stdout","time":4958.846640776,"data":"[  82.4m] [gpu0]   P1f1_384 ep  9 loss 0.5289 val_f1 0.7990\n"}
+,{"stream_name":"stdout","time":5163.320974719,"data":"[  85.8m] [gpu0]   P1f1_384 ep 10 loss 0.5185 val_f1 0.7935\n"}
+,{"stream_name":"stdout","time":5367.54800828,"data":"[  89.2m] [gpu0]   P1f1_384 ep 11 loss 0.5076 val_f1 0.7882\n"}
+,{"stream_name":"stdout","time":5571.508816556,"data":"[  92.6m] [gpu0]   P1f1_384 ep 12 loss 0.5032 val_f1 0.7894\n"}
+,{"stream_name":"stdout","time":5588.331043981,"data":"[  92.9m] [gpu0]   TEST P1f1_384: acc 0.7727 macroF1 0.7324 (41 min)\n"}
+,{"stream_name":"stdout","time":5589.08517936,"data":"[  92.9m] [gpu0] == P1f2_384: train 7033 val 743 test 1993 bs 32\n"}
+,{"stream_name":"stderr","time":5589.087074265,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":5589.08711294,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":5589.087118443,"data":"\n"}
+,{"stream_name":"stderr","time":5589.087122272,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":5589.087126942,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":5592.153614112,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":5592.153683642,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stderr","time":5592.153690853,"data":"\n"}
+,{"stream_name":"stderr","time":5592.15369507,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":5592.153700797,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stdout","time":5792.138901252,"data":"[  96.3m] [gpu0]   P1f2_384 ep  1 loss 1.2103 val_f1 0.6082\n"}
+,{"stream_name":"stdout","time":5993.791538844,"data":"[  99.6m] [gpu0]   P1f2_384 ep  2 loss 0.8015 val_f1 0.6560\n"}
+,{"stream_name":"stdout","time":6195.046984524,"data":"[ 103.0m] [gpu0]   P1f2_384 ep  3 loss 0.7023 val_f1 0.6684\n"}
+,{"stream_name":"stdout","time":6396.572046782,"data":"[ 106.4m] [gpu0]   P1f2_384 ep  4 loss 0.6560 val_f1 0.6638\n"}
+,{"stream_name":"stdout","time":6597.865858137,"data":"[ 109.7m] [gpu0]   P1f2_384 ep  5 loss 0.6241 val_f1 0.6554\n"}
+,{"stream_name":"stdout","time":6798.991581944,"data":"[ 113.1m] [gpu0]   P1f2_384 ep  6 loss 0.5923 val_f1 0.6497\n"}
+,{"stream_name":"stdout","time":7000.343307758,"data":"[ 116.4m] [gpu0]   P1f2_384 ep  7 loss 0.5660 val_f1 0.6207\n"}
+,{"stream_name":"stdout","time":7201.527520158,"data":"[ 119.8m] [gpu0]   P1f2_384 ep  8 loss 0.5512 val_f1 0.6375\n"}
+,{"stream_name":"stdout","time":7402.704095557,"data":"[ 123.1m] [gpu0]   P1f2_384 ep  9 loss 0.5281 val_f1 0.6354\n"}
+,{"stream_name":"stdout","time":7604.00375268,"data":"[ 126.5m] [gpu0]   P1f2_384 ep 10 loss 0.5177 val_f1 0.6252\n"}
+,{"stream_name":"stdout","time":7805.280619126,"data":"[ 129.8m] [gpu0]   P1f2_384 ep 11 loss 0.5112 val_f1 0.6351\n"}
+,{"stream_name":"stdout","time":8006.632804614,"data":"[ 133.2m] [gpu0]   P1f2_384 ep 12 loss 0.5064 val_f1 0.6352\n"}
+,{"stream_name":"stdout","time":8024.448776485,"data":"[ 133.5m] [gpu0]   TEST P1f2_384: acc 0.7647 macroF1 0.7454 (41 min)\n"}
+,{"stream_name":"stdout","time":8025.261006381,"data":"[ 133.5m] [gpu0] == P1f3_384: train 7147 val 866 test 1756 bs 32\n"}
+,{"stream_name":"stderr","time":8025.285502656,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":8025.285561363,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":8025.285570211,"data":"\n"}
+,{"stream_name":"stderr","time":8025.28557425,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":8025.285577937,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":8028.30613758,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":8028.306181203,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stderr","time":8028.306185704,"data":"\n"}
+,{"stream_name":"stderr","time":8028.306344587,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":8028.306352342,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stdout","time":8232.41235041,"data":"[ 137.0m] [gpu0]   P1f3_384 ep  1 loss 1.2370 val_f1 0.7391\n"}
+,{"stream_name":"stdout","time":8438.320397252,"data":"[ 140.4m] [gpu0]   P1f3_384 ep  2 loss 0.8245 val_f1 0.7344\n"}
+,{"stream_name":"stdout","time":8644.043102985,"data":"[ 143.8m] [gpu0]   P1f3_384 ep  3 loss 0.7165 val_f1 0.7061\n"}
+,{"stream_name":"stdout","time":8849.482427155,"data":"[ 147.2m] [gpu0]   P1f3_384 ep  4 loss 0.6667 val_f1 0.7444\n"}
+,{"stream_name":"stdout","time":9055.333715708,"data":"[ 150.7m] [gpu0]   P1f3_384 ep  5 loss 0.6290 val_f1 0.7297\n"}
+,{"stream_name":"stdout","time":9261.241562991,"data":"[ 154.1m] [gpu0]   P1f3_384 ep  6 loss 0.6076 val_f1 0.6959\n"}
+,{"stream_name":"stdout","time":9466.837308556,"data":"[ 157.5m] [gpu0]   P1f3_384 ep  7 loss 0.5771 val_f1 0.7500\n"}
+,{"stream_name":"stdout","time":9672.557047696,"data":"[ 161.0m] [gpu0]   P1f3_384 ep  8 loss 0.5508 val_f1 0.7277\n"}
+,{"stream_name":"stdout","time":9878.080295045,"data":"[ 164.4m] [gpu0]   P1f3_384 ep  9 loss 0.5349 val_f1 0.7503\n"}
+,{"stream_name":"stdout","time":10084.461449846,"data":"[ 167.8m] [gpu0]   P1f3_384 ep 10 loss 0.5180 val_f1 0.7465\n"}
+,{"stream_name":"stdout","time":10290.530231006,"data":"[ 171.3m] [gpu0]   P1f3_384 ep 11 loss 0.5083 val_f1 0.7503\n"}
+,{"stream_name":"stdout","time":10496.480788677,"data":"[ 174.7m] [gpu0]   P1f3_384 ep 12 loss 0.5113 val_f1 0.7548\n"}
+,{"stream_name":"stdout","time":10514.35610605,"data":"[ 175.0m] [gpu0]   TEST P1f3_384: acc 0.7842 macroF1 0.7358 (41 min)\n"}
+,{"stream_name":"stdout","time":10515.496897095,"data":"[ 175.0m] [gpu0] == P1f4_384: train 6837 val 680 test 2252 bs 32\n"}
+,{"stream_name":"stderr","time":10515.523872857,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":10515.523922712,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":10515.523928585,"data":"\n"}
+,{"stream_name":"stderr","time":10515.523932644,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":10515.523937418,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":10518.563641171,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":10518.563678406,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stderr","time":10518.563683293,"data":"\n"}
+,{"stream_name":"stderr","time":10518.563844582,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":10518.563852237,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stdout","time":10712.771370557,"data":"[ 178.3m] [gpu0]   P1f4_384 ep  1 loss 1.2218 val_f1 0.6490\n"}
+,{"stream_name":"stdout","time":10908.577307875,"data":"[ 181.6m] [gpu0]   P1f4_384 ep  2 loss 0.8089 val_f1 0.7297\n"}
+,{"stream_name":"stdout","time":11104.591846827,"data":"[ 184.8m] [gpu0]   P1f4_384 ep  3 loss 0.7229 val_f1 0.7252\n"}
+,{"stream_name":"stdout","time":11300.019801088,"data":"[ 188.1m] [gpu0]   P1f4_384 ep  4 loss 0.6720 val_f1 0.7219\n"}
+,{"stream_name":"stdout","time":11495.483858047,"data":"[ 191.3m] [gpu0]   P1f4_384 ep  5 loss 0.6380 val_f1 0.7297\n"}
+,{"stream_name":"stdout","time":11690.769981946,"data":"[ 194.6m] [gpu0]   P1f4_384 ep  6 loss 0.6057 val_f1 0.7161\n"}
+,{"stream_name":"stdout","time":11886.019244194,"data":"[ 197.8m] [gpu0]   P1f4_384 ep  7 loss 0.5819 val_f1 0.7185\n"}
+,{"stream_name":"stdout","time":12081.600043165,"data":"[ 201.1m] [gpu0]   P1f4_384 ep  8 loss 0.5581 val_f1 0.7071\n"}
+,{"stream_name":"stdout","time":12277.213687271,"data":"[ 204.4m] [gpu0]   P1f4_384 ep  9 loss 0.5376 val_f1 0.7198\n"}
+,{"stream_name":"stdout","time":12472.564646157,"data":"[ 207.6m] [gpu0]   P1f4_384 ep 10 loss 0.5256 val_f1 0.7116\n"}
+,{"stream_name":"stdout","time":12668.176591821,"data":"[ 210.9m] [gpu0]   P1f4_384 ep 11 loss 0.5172 val_f1 0.7157\n"}
+,{"stream_name":"stdout","time":12863.771269609,"data":"[ 214.1m] [gpu0]   P1f4_384 ep 12 loss 0.5100 val_f1 0.7129\n"}
+,{"stream_name":"stdout","time":12883.918453243,"data":"[ 214.5m] [gpu0]   TEST P1f4_384: acc 0.7580 macroF1 0.7266 (39 min)\n"}
+,{"stream_name":"stdout","time":12884.676567695,"data":"[ 214.5m] [gpu0] == P1f0_224: train 6956 val 875 test 1938 bs 32\n"}
+,{"stream_name":"stderr","time":12884.701551842,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":12884.701591316,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":12884.701596438,"data":"\n"}
+,{"stream_name":"stderr","time":12884.7015998,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":12884.701604227,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":12891.65781697,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":12891.657871439,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stderr","time":12891.657877005,"data":"\n"}
+,{"stream_name":"stderr","time":12891.65788109,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":12891.65788662,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stdout","time":12964.462299139,"data":"[ 215.8m] [gpu0]   P1f0_224 ep  1 loss 1.2332 val_f1 0.6434\n"}
+,{"stream_name":"stdout","time":13037.774245755,"data":"[ 217.0m] [gpu0]   P1f0_224 ep  2 loss 0.8256 val_f1 0.7286\n"}
+,{"stream_name":"stdout","time":13111.118562858,"data":"[ 218.3m] [gpu0]   P1f0_224 ep  3 loss 0.7357 val_f1 0.7077\n"}
+,{"stream_name":"stdout","time":13184.377049165,"data":"[ 219.5m] [gpu0]   P1f0_224 ep  4 loss 0.6852 val_f1 0.7041\n"}
+,{"stream_name":"stdout","time":13257.622208534,"data":"[ 220.7m] [gpu0]   P1f0_224 ep  5 loss 0.6385 val_f1 0.7456\n"}
+,{"stream_name":"stdout","time":13330.93103171,"data":"[ 221.9m] [gpu0]   P1f0_224 ep  6 loss 0.6117 val_f1 0.7626\n"}
+,{"stream_name":"stdout","time":13404.243985695,"data":"[ 223.2m] [gpu0]   P1f0_224 ep  7 loss 0.5755 val_f1 0.7429\n"}
+,{"stream_name":"stdout","time":13477.456252824,"data":"[ 224.4m] [gpu0]   P1f0_224 ep  8 loss 0.5549 val_f1 0.7129\n"}
+,{"stream_name":"stdout","time":13550.681085241,"data":"[ 225.6m] [gpu0]   P1f0_224 ep  9 loss 0.5420 val_f1 0.7470\n"}
+,{"stream_name":"stdout","time":13624.028127045,"data":"[ 226.8m] [gpu0]   P1f0_224 ep 10 loss 0.5257 val_f1 0.7494\n"}
+,{"stream_name":"stdout","time":13697.299126211,"data":"[ 228.0m] [gpu0]   P1f0_224 ep 11 loss 0.5167 val_f1 0.7474\n"}
+,{"stream_name":"stdout","time":13770.518314366,"data":"[ 229.3m] [gpu0]   P1f0_224 ep 12 loss 0.5140 val_f1 0.7453\n"}
+,{"stream_name":"stdout","time":13779.52020798,"data":"[ 229.4m] [gpu0]   TEST P1f0_224: acc 0.7693 macroF1 0.7511 (15 min)\n"}
+,{"stream_name":"stdout","time":13780.293463948,"data":"[ 229.4m] [gpu0] == P1f1_224: train 7075 val 864 test 1830 bs 32\n"}
+,{"stream_name":"stderr","time":13780.319493136,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":13780.319543837,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":13780.319548926,"data":"\n"}
+,{"stream_name":"stderr","time":13780.319552289,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":13780.319556111,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":13781.874291427,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":13781.874359234,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stderr","time":13781.874367121,"data":"\n"}
+,{"stream_name":"stderr","time":13781.874371273,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":13781.874376625,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stdout","time":13855.248959328,"data":"[ 230.7m] [gpu0]   P1f1_224 ep  1 loss 1.2163 val_f1 0.7461\n"}
+,{"stream_name":"stdout","time":13929.703570378,"data":"[ 231.9m] [gpu0]   P1f1_224 ep  2 loss 0.8166 val_f1 0.7736\n"}
+,{"stream_name":"stdout","time":14004.250515423,"data":"[ 233.2m] [gpu0]   P1f1_224 ep  3 loss 0.7293 val_f1 0.7176\n"}
+,{"stream_name":"stdout","time":14078.555652367,"data":"[ 234.4m] [gpu0]   P1f1_224 ep  4 loss 0.6747 val_f1 0.7408\n"}
+,{"stream_name":"stdout","time":14152.963145891,"data":"[ 235.6m] [gpu0]   P1f1_224 ep  5 loss 0.6345 val_f1 0.7618\n"}
+,{"stream_name":"stdout","time":14227.293507909,"data":"[ 236.9m] [gpu0]   P1f1_224 ep  6 loss 0.6085 val_f1 0.7582\n"}
+,{"stream_name":"stdout","time":14301.604125172,"data":"[ 238.1m] [gpu0]   P1f1_224 ep  7 loss 0.5878 val_f1 0.7598\n"}
+,{"stream_name":"stdout","time":14375.859194179,"data":"[ 239.3m] [gpu0]   P1f1_224 ep  8 loss 0.5564 val_f1 0.7609\n"}
+,{"stream_name":"stdout","time":14450.230601532,"data":"[ 240.6m] [gpu0]   P1f1_224 ep  9 loss 0.5417 val_f1 0.7819\n"}
+,{"stream_name":"stdout","time":14524.746091587,"data":"[ 241.8m] [gpu0]   P1f1_224 ep 10 loss 0.5246 val_f1 0.7620\n"}
+,{"stream_name":"stdout","time":14598.935806244,"data":"[ 243.1m] [gpu0]   P1f1_224 ep 11 loss 0.5182 val_f1 0.7665\n"}
+,{"stream_name":"stdout","time":14673.305911951,"data":"[ 244.3m] [gpu0]   P1f1_224 ep 12 loss 0.5109 val_f1 0.7684\n"}
+,{"stream_name":"stdout","time":14681.613017123,"data":"[ 244.4m] [gpu0]   TEST P1f1_224: acc 0.7727 macroF1 0.7437 (15 min)\n"}
+,{"stream_name":"stdout","time":14682.374725201,"data":"[ 244.5m] [gpu0] == P1f2_224: train 7033 val 743 test 1993 bs 32\n"}
+,{"stream_name":"stderr","time":14682.376070985,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":14682.376111166,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":14682.376116166,"data":"\n"}
+,{"stream_name":"stderr","time":14682.376120164,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":14682.376124323,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":14683.851003738,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":14683.851041554,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stderr","time":14683.851048352,"data":"\n"}
+,{"stream_name":"stderr","time":14683.851053117,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":14683.851058625,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stdout","time":14756.569528658,"data":"[ 245.7m] [gpu0]   P1f2_224 ep  1 loss 1.2248 val_f1 0.6300\n"}
+,{"stream_name":"stdout","time":14829.870575164,"data":"[ 246.9m] [gpu0]   P1f2_224 ep  2 loss 0.8071 val_f1 0.6422\n"}
+,{"stream_name":"stdout","time":14903.344047506,"data":"[ 248.1m] [gpu0]   P1f2_224 ep  3 loss 0.7130 val_f1 0.7034\n"}
+,{"stream_name":"stdout","time":14976.653668698,"data":"[ 249.4m] [gpu0]   P1f2_224 ep  4 loss 0.6637 val_f1 0.6949\n"}
+,{"stream_name":"stdout","time":15049.790942071,"data":"[ 250.6m] [gpu0]   P1f2_224 ep  5 loss 0.6236 val_f1 0.6278\n"}
+,{"stream_name":"stdout","time":15123.052026347,"data":"[ 251.8m] [gpu0]   P1f2_224 ep  6 loss 0.5982 val_f1 0.6260\n"}
+,{"stream_name":"stdout","time":15196.34251519,"data":"[ 253.0m] [gpu0]   P1f2_224 ep  7 loss 0.5786 val_f1 0.6504\n"}
+,{"stream_name":"stdout","time":15269.679468763,"data":"[ 254.2m] [gpu0]   P1f2_224 ep  8 loss 0.5543 val_f1 0.6496\n"}
+,{"stream_name":"stdout","time":15343.125971341,"data":"[ 255.5m] [gpu0]   P1f2_224 ep  9 loss 0.5361 val_f1 0.6452\n"}
+,{"stream_name":"stdout","time":15416.507621735,"data":"[ 256.7m] [gpu0]   P1f2_224 ep 10 loss 0.5229 val_f1 0.6348\n"}
+,{"stream_name":"stdout","time":15489.898622282,"data":"[ 257.9m] [gpu0]   P1f2_224 ep 11 loss 0.5120 val_f1 0.6402\n"}
+,{"stream_name":"stdout","time":15563.33855403,"data":"[ 259.1m] [gpu0]   P1f2_224 ep 12 loss 0.5147 val_f1 0.6430\n"}
+,{"stream_name":"stdout","time":15572.179120298,"data":"[ 259.3m] [gpu0]   TEST P1f2_224: acc 0.7822 macroF1 0.7641 (15 min)\n"}
+,{"stream_name":"stdout","time":15572.95894754,"data":"[ 259.3m] [gpu0] == P1f3_224: train 7147 val 866 test 1756 bs 32\n"}
+,{"stream_name":"stderr","time":15572.96086365,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":15572.960897373,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":15572.960902581,"data":"\n"}
+,{"stream_name":"stderr","time":15572.960906629,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":15572.960911173,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":15574.478122414,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":15574.478160683,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stderr","time":15574.478165846,"data":"\n"}
+,{"stream_name":"stderr","time":15574.478169853,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":15574.478175211,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stdout","time":15648.917325491,"data":"[ 260.6m] [gpu0]   P1f3_224 ep  1 loss 1.2418 val_f1 0.7071\n"}
+,{"stream_name":"stdout","time":15724.113124139,"data":"[ 261.8m] [gpu0]   P1f3_224 ep  2 loss 0.8311 val_f1 0.7329\n"}
+,{"stream_name":"stdout","time":15799.329288563,"data":"[ 263.1m] [gpu0]   P1f3_224 ep  3 loss 0.7234 val_f1 0.7102\n"}
+,{"stream_name":"stdout","time":15874.484859073,"data":"[ 264.3m] [gpu0]   P1f3_224 ep  4 loss 0.6732 val_f1 0.7457\n"}
+,{"stream_name":"stdout","time":15949.628460174,"data":"[ 265.6m] [gpu0]   P1f3_224 ep  5 loss 0.6358 val_f1 0.7241\n"}
+,{"stream_name":"stdout","time":16024.756889485,"data":"[ 266.8m] [gpu0]   P1f3_224 ep  6 loss 0.6103 val_f1 0.7173\n"}
+,{"stream_name":"stdout","time":16099.780693356,"data":"[ 268.1m] [gpu0]   P1f3_224 ep  7 loss 0.5765 val_f1 0.7422\n"}
+,{"stream_name":"stdout","time":16174.690558406,"data":"[ 269.3m] [gpu0]   P1f3_224 ep  8 loss 0.5640 val_f1 0.7221\n"}
+,{"stream_name":"stdout","time":16249.714715281,"data":"[ 270.6m] [gpu0]   P1f3_224 ep  9 loss 0.5429 val_f1 0.7481\n"}
+,{"stream_name":"stdout","time":16324.830261553,"data":"[ 271.8m] [gpu0]   P1f3_224 ep 10 loss 0.5265 val_f1 0.7267\n"}
+,{"stream_name":"stdout","time":16399.822466112,"data":"[ 273.1m] [gpu0]   P1f3_224 ep 11 loss 0.5222 val_f1 0.7372\n"}
+,{"stream_name":"stdout","time":16474.80144597,"data":"[ 274.3m] [gpu0]   P1f3_224 ep 12 loss 0.5140 val_f1 0.7362\n"}
+,{"stream_name":"stdout","time":16483.307046314,"data":"[ 274.5m] [gpu0]   TEST P1f3_224: acc 0.7694 macroF1 0.7190 (15 min)\n"}
+,{"stream_name":"stdout","time":16484.06339542,"data":"[ 274.5m] [gpu0] == P1f4_224: train 6837 val 680 test 2252 bs 32\n"}
+,{"stream_name":"stderr","time":16484.090484736,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":16484.090581244,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":16484.090591249,"data":"\n"}
+,{"stream_name":"stderr","time":16484.090595345,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":16484.090599659,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":16485.543743192,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":16485.543807557,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stderr","time":16485.543813425,"data":"\n"}
+,{"stream_name":"stderr","time":16485.543817258,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":16485.543822603,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stdout","time":16556.108912012,"data":"[ 275.7m] [gpu0]   P1f4_224 ep  1 loss 1.2386 val_f1 0.6212\n"}
+,{"stream_name":"stdout","time":16627.202037896,"data":"[ 276.9m] [gpu0]   P1f4_224 ep  2 loss 0.8271 val_f1 0.7215\n"}
+,{"stream_name":"stdout","time":16698.339690575,"data":"[ 278.1m] [gpu0]   P1f4_224 ep  3 loss 0.7385 val_f1 0.7280\n"}
+,{"stream_name":"stdout","time":16769.612259296,"data":"[ 279.2m] [gpu0]   P1f4_224 ep  4 loss 0.6849 val_f1 0.7219\n"}
+,{"stream_name":"stdout","time":16840.753692201,"data":"[ 280.4m] [gpu0]   P1f4_224 ep  5 loss 0.6427 val_f1 0.7285\n"}
+,{"stream_name":"stdout","time":16912.243065987,"data":"[ 281.6m] [gpu0]   P1f4_224 ep  6 loss 0.6110 val_f1 0.7262\n"}
+,{"stream_name":"stdout","time":16983.437614065,"data":"[ 282.8m] [gpu0]   P1f4_224 ep  7 loss 0.5787 val_f1 0.6995\n"}
+,{"stream_name":"stdout","time":17054.52423859,"data":"[ 284.0m] [gpu0]   P1f4_224 ep  8 loss 0.5636 val_f1 0.7096\n"}
+,{"stream_name":"stdout","time":17125.6389462,"data":"[ 285.2m] [gpu0]   P1f4_224 ep  9 loss 0.5423 val_f1 0.7210\n"}
+,{"stream_name":"stdout","time":17196.634509932,"data":"[ 286.4m] [gpu0]   P1f4_224 ep 10 loss 0.5332 val_f1 0.7097\n"}
+,{"stream_name":"stdout","time":17267.63146923,"data":"[ 287.5m] [gpu0]   P1f4_224 ep 11 loss 0.5204 val_f1 0.6995\n"}
+,{"stream_name":"stdout","time":17338.676940013,"data":"[ 288.7m] [gpu0]   P1f4_224 ep 12 loss 0.5201 val_f1 0.6997\n"}
+,{"stream_name":"stdout","time":17348.594525735,"data":"[ 288.9m] [gpu0]   TEST P1f4_224: acc 0.7678 macroF1 0.7293 (14 min)\n"}
+,{"stream_name":"stdout","time":17349.364955201,"data":"[ 288.9m] [gpu0] == P1f0_512: train 6956 val 875 test 1938 bs 16\n"}
+,{"stream_name":"stderr","time":17349.390470092,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":17349.390519727,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":17349.390525591,"data":"\n"}
+,{"stream_name":"stderr","time":17349.390529139,"data":"/tmp/ipykernel_23/2888988631.py:49: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":17349.390532807,"data":"  scaler = torch.cuda.amp.GradScaler(); crit = nn.CrossEntropyLoss(label_smoothing=0.1)\n"}
+,{"stream_name":"stderr","time":17366.720843406,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":17366.720879058,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stderr","time":17366.72088359,"data":"\n"}
+,{"stream_name":"stderr","time":17366.720886979,"data":"/tmp/ipykernel_23/2888988631.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":17366.720891681,"data":"  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stdout","time":17722.04334692,"data":"[ 295.1m] [gpu0]   P1f0_512 ep  1 loss 1.2596 val_f1 0.6499\n"}
+,{"stream_name":"stdout","time":18077.297378046,"data":"[ 301.0m] [gpu0]   P1f0_512 ep  2 loss 0.8292 val_f1 0.7161\n"}
+,{"stream_name":"stdout","time":18431.995320868,"data":"[ 306.9m] [gpu0]   P1f0_512 ep  3 loss 0.7205 val_f1 0.7218\n"}
+,{"stream_name":"stdout","time":18787.179060899,"data":"[ 312.9m] [gpu0]   P1f0_512 ep  4 loss 0.6723 val_f1 0.7398\n"}
+,{"stream_name":"stdout","time":19142.452133233,"data":"[ 318.8m] [gpu0]   P1f0_512 ep  5 loss 0.6313 val_f1 0.7628\n"}
+,{"stream_name":"stdout","time":19497.494235796,"data":"[ 324.7m] [gpu0]   P1f0_512 ep  6 loss 0.6007 val_f1 0.7386\n"}
+,{"stream_name":"stdout","time":19852.396625882,"data":"[ 330.6m] [gpu0]   P1f0_512 ep  7 loss 0.5816 val_f1 0.7402\n"}
+,{"stream_name":"stdout","time":20207.601660171,"data":"[ 336.5m] [gpu0]   P1f0_512 ep  8 loss 0.5602 val_f1 0.7498\n"}
+,{"stream_name":"stdout","time":20562.545170333,"data":"[ 342.5m] [gpu0]   P1f0_512 ep  9 loss 0.5412 val_f1 0.7530\n"}
+,{"stream_name":"stdout","time":20917.676982479,"data":"[ 348.4m] [gpu0]   P1f0_512 ep 10 loss 0.5302 val_f1 0.7614\n"}
+,{"stream_name":"stdout","time":21272.702928112,"data":"[ 354.3m] [gpu0]   P1f0_512 ep 11 loss 0.5219 val_f1 0.7664\n"}
+,{"stream_name":"stdout","time":21628.136520255,"data":"[ 360.2m] [gpu0]   P1f0_512 ep 12 loss 0.5187 val_f1 0.7664\n"}
+,{"stream_name":"stdout","time":21656.616283077,"data":"[ 360.7m] [gpu0]   TEST P1f0_512: acc 0.7859 macroF1 0.7605 (72 min)\n"}
+,{"stream_name":"stdout","time":21656.918134636,"data":"\n"}
+,{"stream_name":"stdout","time":21656.918170358,"data":"PER RUN\n"}
+,{"stream_name":"stdout","time":21656.918180594,"data":"          fold size     acc  macro_f1  bal_acc     mcc  minutes\n"}
+,{"stream_name":"stdout","time":21656.918215556,"data":"P1f0_224    0  224  0.7693    0.7511   0.7486  0.7191  14.9141\n"}
+,{"stream_name":"stdout","time":21656.918220677,"data":"P1f1_224    1  224  0.7727    0.7437   0.7403  0.7200  15.0220\n"}
+,{"stream_name":"stdout","time":21656.91822437,"data":"P1f2_224    2  224  0.7822    0.7641   0.7752  0.7372  14.8301\n"}
+,{"stream_name":"stdout","time":21656.918228132,"data":"P1f3_224    3  224  0.7694    0.7190   0.7266  0.7198  15.1725\n"}
+,{"stream_name":"stdout","time":21656.918232604,"data":"P1f4_224    4  224  0.7678    0.7293   0.7275  0.7164  14.4088\n"}
+,{"stream_name":"stdout","time":21656.91823672,"data":"P1f0_384    0  384  0.7822    0.7534   0.7457  0.7336  42.0088\n"}
+,{"stream_name":"stdout","time":21656.91824046,"data":"P1f1_384    1  384  0.7727    0.7324   0.7219  0.7211  41.1263\n"}
+,{"stream_name":"stdout","time":21656.918244156,"data":"P1f2_384    2  384  0.7647    0.7454   0.7567  0.7154  40.5894\n"}
+,{"stream_name":"stdout","time":21656.918247823,"data":"P1f3_384    3  384  0.7842    0.7358   0.7367  0.7369  41.4849\n"}
+,{"stream_name":"stdout","time":21656.918251483,"data":"P1f4_384    4  384  0.7580    0.7266   0.7076  0.7062  39.4737\n"}
+,{"stream_name":"stdout","time":21656.918255167,"data":"P1f0_512    0  512  0.7859    0.7605   0.7533  0.7382  71.7875\n"}
+,{"stream_name":"stdout","time":21656.918258885,"data":"\n"}
+,{"stream_name":"stdout","time":21656.918262317,"data":"MEAN +- SD BY SIZE (5 folds)\n"}
+,{"stream_name":"stdout","time":21656.918269981,"data":"          acc               macro_f1               bal_acc                   mcc              \n"}
+,{"stream_name":"stdout","time":21656.918272562,"data":"        mean     std count     mean     std count    mean     std count    mean     std count\n"}
+,{"stream_name":"stdout","time":21656.918275098,"data":"size                                                                                         \n"}
+,{"stream_name":"stdout","time":21656.918277576,"data":"224   0.7723  0.0058     5   0.7414  0.0178     5  0.7437  0.0199     5  0.7225  0.0083     5\n"}
+,{"stream_name":"stdout","time":21656.918280154,"data":"384   0.7724  0.0112     5   0.7387  0.0107     5  0.7337  0.0194     5  0.7226  0.0127     5\n"}
+,{"stream_name":"stdout","time":21656.918282646,"data":"512   0.7859     NaN     1   0.7605     NaN     1  0.7533     NaN     1  0.7382     NaN     1\n"}
+,{"stream_name":"stdout","time":21656.91828518,"data":"\n"}
+,{"stream_name":"stdout","time":21656.918287569,"data":"PER-CLASS F1 MEAN BY SIZE\n"}
+,{"stream_name":"stdout","time":21656.918290083,"data":"       Healthy   Blast  Brown Spot  Leaf Smut  Rice Tungro  Sheath Blight\n"}
+,{"stream_name":"stdout","time":21656.918292614,"data":"size                                                                    \n"}
+,{"stream_name":"stdout","time":21656.918295091,"data":"224    0.8613  0.6510      0.6977     0.4907       0.8373         0.9106\n"}
+,{"stream_name":"stdout","time":21656.918297738,"data":"384    0.8547  0.6524      0.7047     0.4821       0.8267         0.9116\n"}
+,{"stream_name":"stdout","time":21656.918309408,"data":"512    0.8734  0.7668      0.7047     0.4769       0.8006         0.9406\n"}
+,{"stream_name":"stderr","time":21662.822988262,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":21662.823031396,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":21663.045458474,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":21663.045497037,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":21663.93200372,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":21664.035510401,"data":"[NbConvertApp] Writing 67185 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":21666.557082456,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":21667.174673703,"data":"[NbConvertApp] Writing 384656 bytes to __results__.html\n"}
+]

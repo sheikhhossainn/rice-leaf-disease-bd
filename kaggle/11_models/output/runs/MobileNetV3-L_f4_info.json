@@ -1,0 +1,11 @@
+{
+ "model": "MobileNetV3-L",
+ "fold": 4,
+ "split": "fold_P1",
+ "params_m": 4.209718,
+ "latency_ms": 8.39223861694336,
+ "throughput": 2432.81598413622,
+ "minutes": 2.6998547395070394,
+ "best_val_f1": 0.6289754082632816,
+ "test_macro_f1": 0.6331156128349803
+}

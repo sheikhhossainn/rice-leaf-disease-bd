@@ -1,0 +1,10 @@
+model,mi,seed,f1
+ConvNeXtV2-T,0,0,0.7511
+ConvNeXtV2-T,0,1,0.7355
+ConvNeXtV2-T,0,2,0.7488
+Swin-T,1,0,0.7440
+Swin-T,1,1,0.7460
+Swin-T,1,2,0.7386
+ResNet-50,2,0,0.7284
+ResNet-50,2,1,0.7111
+ResNet-50,2,2,0.7150

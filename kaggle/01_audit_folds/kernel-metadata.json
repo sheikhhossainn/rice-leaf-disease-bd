@@ -1,0 +1,15 @@
+{
+  "id": "shahiismyname/rld-01-audit-folds",
+  "title": "RLD 01 Audit Folds",
+  "code_file": "audit_folds.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "shahiismyname/riceleafdiseasebd-dataset"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

@@ -1,0 +1,1094 @@
+%% ============================================================================
+%% RiceLeafDiseaseBD -- full manuscript (revised 2026-11-18)
+%% Template: Elsevier elsarticle (target: Smart Agricultural Technology / Plant Methods /
+%% Computers and Electronics in Agriculture).
+%%
+%% Source of every number: the Kaggle kernels rld-01 ... rld-15 (outputs mirrored in
+%% kaggle/<kernel>/output). Figures are pgfplots/TikZ drawings that read
+%% figures/data/*.csv, written by kaggle/analysis/make_paper_data.py; edit a figure
+%% in figures/tikz/fig_*.tex (layout) or in its CSV (values). Photographic panels
+%% are in figures/img/. Red text = information only the authors can supply.
+%% ============================================================================
+\documentclass[preprint,12pt]{elsarticle}
+\biboptions{numbers,sort&compress}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,bm,booktabs,multirow,graphicx,xcolor,tabularx,makecell,array}
+\usepackage{pgfplots,pgfplotstable}
+\input{figures/tikz/style}
+\usepackage[section]{placeins}
+\usepackage[hidelinks]{hyperref}
+\usepackage[margin=2.5cm]{geometry}
+\newcommand{\tbd}[1]{\textcolor{red}{[#1]}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\pholm}{p_{\mathrm{Holm}}}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\graphicspath{{figures/img/}{figures/}}
+\journal{Smart Agricultural Technology}
+
+\begin{document}
+\begin{frontmatter}
+
+\title{How well do field rice leaf disease classifiers generalise?\\ A leakage-aware,
+statistically controlled benchmark on RiceLeafDiseaseBD}
+
+\author[1]{Sheikh Hossain Bin Bakhtiar}
+\author[1]{Sheikh Hasan Bin Bakhtiar}
+\author[1]{Humaira Habib Usha}
+\affiliation[1]{organization={Department of Computer Science and Engineering, East West University}, city={Dhaka}, country={Bangladesh}}
+
+\begin{abstract}
+Many published rice leaf disease classifiers report accuracies of 90--99\% without describing how near-identical
+images were handled. We audit RiceLeafDiseaseBD, a Bangladeshi field dataset of 9,769 smartphone images
+in six classes with 70,067 lesion boxes, and build a leakage-aware benchmark on it. The images were taken in
+bursts: linking same-class images with a similar perceptual hash or a capture time within 10\,s gives 2,198 burst
+groups, and in a random split 88.6\% of test images have an image from the same burst group in training. A random
+split raises the macro-F1 of ConvNeXtV2-Tiny from 0.751 (95\% CI 0.730--0.771) to 0.897, and a
+difference-in-differences control (bursts against singletons, under both splits) indicates that leaked copies, not
+easier images, cause most of the rise. ConvNeXtV2-Tiny and Swin-T are not significantly different over three seeds,
+and both beat ResNet-50 by about 0.025 in every seed. Class is also linked to capture date and source (Cram\'er's
+$V$ 0.36 and 0.31). An unseen date lowers macro-F1 by 0.05--0.11, a new capture source (probably a different phone)
+by 0.17--0.47 depending on model and seed, and on four external datasets macro-F1 is 0.30--0.59 (chance
+0.25--0.50). Lesion crops located by expert boxes add 0.016 macro-F1, but crops from our small detector do not,
+and box-guided training moves attention onto lesions without improving accuracy or robustness. Burst-grouped
+validation gives about 0.75 macro-F1, which is probably still optimistic. Groups, folds and code are released.\end{abstract}
+
+\begin{keyword}
+rice leaf disease \sep data leakage \sep grouped cross-validation \sep group bootstrap \sep domain shift \sep
+label noise \sep lesion localisation \sep benchmark
+\end{keyword}
+\end{frontmatter}
+
+%% ============================================================================
+\section{Introduction}\label{sec:intro}
+Rice is the staple food of Bangladesh. Fungal,
+bacterial and viral diseases such as blast, brown spot, sheath blight and tungro are among the main biotic
+constraints on yield, and pathogens and pests cause large losses in rice worldwide
+\cite{savary2019burden}. Image-based diagnosis with a smartphone is an
+attractive, low-cost aid, and deep convolutional and transformer networks have made automatic recognition
+of leaf symptoms technically feasible \cite{mohanty2016plantvillage,sethy2020deep}.
+
+Field images are much harder than laboratory images. They contain cluttered backgrounds and several leaves, the
+illumination varies, and lesions are small: on the dataset studied here the median lesion box is 15--27\,px wide
+in a $1024\times1024$ image, and 69\% of boxes shrink below 8\,px when the image is resized to the usual 224\,px
+input (Section~\ref{sec:res-audit}). Several diseases produce similar brown, elongated spots. Field datasets are
+also small, imbalanced and typically collected in \emph{bursts}: many photographs of the same leaf within a few
+seconds, on a few dates, with a few phones.
+
+These properties interact badly with the way models are usually evaluated. Many rice leaf studies report high
+accuracy without describing how near-identical images were handled
+\cite{sethy2020deep,mia2026arcface,sennan2025hybrid}, and at least one public set is distributed with
+pre-augmented copies \cite{brri2025dataset}. When near-identical burst images fall on both sides of a split, the test set
+rewards memorisation rather than generalisation. Shortcut learning and leakage are well documented in machine
+learning \cite{geirhos2020shortcut,kapoor2023leakage} and in plant pathology data
+\cite{noyan2022uncovering}. A recent cross-dataset study on Bangladeshi rice reports a fall in
+macro-F1 from 0.72 within a dataset to 0.44 across datasets \cite{paul2026cross}. High scores on a random split may therefore not carry over to a new farmer's photograph. A second problem is
+statistical: small differences between models need confidence intervals, several training seeds, and tests that do
+not treat near-duplicate images as independent observations
+\cite{dietterich1998tests,demsar2006statistical,bouthillier2021variance}.
+
+\textbf{Research gap.} In the studies we reviewed (Section~\ref{sec:related}, Table~\ref{tab:related}) we found
+none that
+(i) measures how much evaluation leakage raises the reported performance on field rice images;
+(ii) tests rice disease classifiers under temporal, device and external shift in one design;
+(iii) compares models against training-seed variance and the dependence between burst images;
+(iv) checks label quality; or (v) asks whether the lesion boxes that recent datasets provide help image-level
+classification when they are not available at test time. RiceLeafDiseaseBD \cite{riceleafdiseasebd} is a recent
+Bangladeshi field dataset with about ten thousand images and lesion boxes.
+
+\textbf{Objective.} This study asks how well current classifiers perform on field rice leaf images, what limits
+them, and which evaluation choices change the conclusions. It does not propose a new architecture; its
+contribution is a careful measurement. The main findings, each with its evidence, are:
+\begin{enumerate}
+\item \emph{Burst leakage.} Photographs were taken in bursts, so 88.6\% of random-split test images have an
+image from the same burst group in training. Random splitting raises macro-F1 by 0.146, and a difference-in-differences control that
+compares burst images with singletons under both splits attributes about 0.14 of accuracy to leaked copies
+(Sections~\ref{sec:res-audit}--\ref{sec:res-leak}).
+\item \emph{Ranking.} Under burst-grouped five-fold validation, ConvNeXtV2-T and Swin-T are not significantly
+different over three seeds, and both beat ResNet-50 by about 0.025 in every seed. A single run cannot separate
+the two leaders (Sections~\ref{sec:res-bench}--\ref{sec:res-seeds}).
+\item \emph{Shift.} A new phone costs 0.17--0.47 macro-F1, much more than the loss of training data it
+entails (0.03), and the cost varies by 0.17 between seeds of the same model. Four external datasets give
+0.30--0.59 (Section~\ref{sec:res-shift}).
+\item \emph{Lesion information.} Crops located by expert boxes add 0.016 macro-F1, but crops from our small
+detector do not, and box-guided training moves attention without improving accuracy or robustness
+(Section~\ref{sec:res-lesion}).
+\item \emph{Audit and release.} A data audit of RiceLeafDiseaseBD v2 (groups, date and device confounds,
+cross-class duplicates, a correction of the box class IDs) and public release of the groups, folds, notebooks and
+figure data (Section~\ref{sec:res-audit}).
+\end{enumerate}
+Methodologically, we combine a group bootstrap, Holm correction, a seed-consistency rule and paired designs for
+leakage and shift (Section~\ref{sec:stats}); the individual tools are standard, and their use together on field
+rice data is the contribution.
+
+\textbf{Organisation.} Section~\ref{sec:related} reviews related work. Section~\ref{sec:methods} describes the
+dataset, the audit, the protocols, the experiments and the statistical analysis. Section~\ref{sec:results}
+reports the results, Section~\ref{sec:discussion} discusses them, and Section~\ref{sec:conclusion} concludes.
+
+%% ============================================================================
+\section{Related work}\label{sec:related}
+
+\subsection{Rice leaf disease datasets}
+Bangladeshi field datasets are recent and small. Dhan-Shomadhan has 1,106 images in five classes, photographed
+both in the field and on a white background \cite{hossain2023dhan}. RiceLeafBD has 1,555 images in four classes
+\cite{rimi2025riceleafbd}. A BRRI set of 2,753 original images is distributed together with 16,247 augmented
+copies, which can cause leakage if the copies are split independently \cite{brri2025dataset}. Paddy Doctor (India)
+is larger, with 16,225 images in 13 classes \cite{petchiammal2023paddy}. Older public sets include the UCI rice leaf
+collection of 120 images \cite{prajapati2017detection} and a Rice Diseases Image Dataset on Kaggle
+(Section~\ref{sec:methods}). RiceLeafDiseaseBD \cite{riceleafdiseasebd} combines about 10k images, six classes and lesion
+bounding boxes; we did not find another Bangladeshi field set with all three.
+
+\subsection{CNNs, transformers and fusion models}
+Transfer learning with ImageNet CNNs dominates the field. Deep features from ResNet50 with an SVM reached an F1 of
+0.984 on 5,932 field images \cite{sethy2020deep}, and a two-stage small CNN matched VGG16 at 93.3\% on 1,426 images
+\cite{rahman2020identification}. Metric-learning losses (ArcFace and centre loss) reached 99.6\% accuracy on a public
+rice dataset \cite{mia2026arcface}. Hybrids of a vision transformer and ResNet18 \cite{sennan2025hybrid}, and
+fusion and ensemble models \cite{fusionvision2025,ensemble2025sr,twincnn2025}, have been proposed for rice leaf
+disease. ResNet50, ViT and a hybrid ConvNeXt have been compared with Grad-CAM, LIME and SHAP explanations; on a
+five-class set of 10,165 images the best accuracy was 90.7\% \cite{alfalluji2025xai}, and a lightweight
+CNN--transformer fusion with LIME reports an F1 of 0.97 \cite{chakrabarty2024light}. Graph, semi-supervised and
+distilled models have been explored mainly on other crops
+\cite{sundhar2025gnn,li2021semi,mamun2025psmamba,hoang2025kd}. A lightweight MobileNetV2 system for IoT use reports
+99.2\% accuracy on a 7,092-image set and splits self-collected images at source-image level before augmentation
+\cite{masud2026iot}.
+
+\subsection{Evaluation leakage, statistics and label quality}
+Eight background pixels of PlantVillage images suffice for 49\% accuracy against a chance level of 2.6\%
+\cite{noyan2022uncovering}, and leakage is a recognised source of over-optimistic results in machine-learning-based
+science \cite{kapoor2023leakage}. Similarity-aware splitting has been formalised as DataSAIL
+\cite{joeres2025datasail}. For comparing classifiers, paired tests across folds \cite{dietterich1998tests},
+rank-based tests across data sets \cite{demsar2006statistical} and explicit accounting for seed variance
+\cite{bouthillier2021variance} are recommended; when observations are clustered, the bootstrap must resample
+clusters rather than individual observations \cite{field2007clustered}. Confident learning estimates label errors
+from out-of-sample probabilities \cite{northcutt2021cl}, and right-for-the-right-reasons training constrains
+attention with annotations \cite{ross2017right}. We did not find these tools applied together to rice disease data.
+
+\subsection{Summary}
+Table~\ref{tab:related} lists representative rice studies that we could read. None of their abstracts says that
+near-duplicate or burst images were grouped before splitting, and none reports seed variance. One splits
+self-collected images at source level before augmentation \cite{masud2026iot}, and one evaluates across datasets
+\cite{paul2026cross}. The reported scores of about 0.90--0.99 contrast with the 0.44 cross-dataset macro-F1 of
+\cite{paul2026cross}. The table is compiled from abstracts and the parts of the papers we could access; ``n/c'' means
+that we did not check or find the split.
+
+\begin{table*}[!t]
+\centering
+\caption{Representative related rice studies (compiled from abstracts and accessible text). n/c = split not checked
+or not found; Acc = accuracy; mF1 = macro-F1.}
+\label{tab:related}
+\scriptsize
+\newcolumntype{R}[1]{>{\raggedright\arraybackslash}p{#1}}
+\begin{tabularx}{\textwidth}{@{}R{1.6cm}R{2.5cm}R{2.5cm}R{2.0cm}R{1.8cm}Y@{}}
+\toprule
+Study & Dataset (img/cls) & Method & Best result & Split & Note\\
+\midrule
+\cite{petchiammal2023paddy} 2023 & Paddy Doctor 16,225/13 & ResNet34 & F1 97.5\% & n/c & One region\\
+\cite{paul2026cross} 2026 & 3 BD sets, 5,419 & CNNs, DINOv2; 6 transfer pairs & mF1 0.719 $\rightarrow$ 0.436 across datasets & frozen split + cross-dataset & Small sets\\
+\cite{sethy2020deep} 2020 & 5,932/4 & ResNet50 features + SVM & F1 0.984 & n/c & Features only\\
+\cite{rahman2020identification} 2020 & 1,426/9 & Two-stage small CNN & 93.3\% Acc & n/c & Small\\
+\cite{mia2026arcface} 2026 & Public rice set & CNN + ArcFace + centre loss & 99.6\% Acc & n/c & No external test found\\
+\cite{alfalluji2025xai} 2025 & 10,165/5 & ResNet50, ViT, hybrid ConvNeXt & 90.7\% Acc & n/c & Explainability focus\\
+\cite{chakrabarty2024light} 2024 & Rice leaf & CNN--transformer fusion + LIME & F1 0.97 & n/c & Explainability focus\\
+\cite{masud2026iot} 2026 & 7,092/6 & MobileNetV2 + IoT & 99.2\% Acc & source-level & Small field test\\
+\midrule
+\textbf{This work} & RiceLeaf\-DiseaseBD 9,769/6 + 4 external sets & 7 backbones, 3 seeds; audit; shift, noise and lesion studies & mF1 0.751 [0.730, 0.771] (grouped) & grouped 5-fold, temporal, device, external & No new architecture\\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+%% ============================================================================
+\section{Materials and methods}\label{sec:methods}
+
+\subsection{Overview}
+Fig.~\ref{fig:workflow} summarises the study. The audit (Section~\ref{sec:audit}) defines groups of
+near-duplicate images; the groups define both the grouped protocol (Section~\ref{sec:protocol}) and the
+resampling unit of every statistical test (Section~\ref{sec:stats}). All experiments use one fixed training
+recipe (Section~\ref{sec:training}), so that differences between conditions are due to the factor that
+changes.
+
+\begin{figure}[!htbp]
+\centering
+\input{figures/tikz/fig_workflow}
+\caption{Study workflow. Boxes 1--4 build the data and models; box 5 lists the analyses; every comparison in box 5
+uses the statistics of box 6, whose resampling unit is the burst group from box 2.}
+\label{fig:workflow}
+\end{figure}
+
+\subsection{Dataset}\label{sec:data}
+RiceLeafDiseaseBD \cite{riceleafdiseasebd} (Mendeley Data, CC BY 4.0) was collected with smartphones in rice fields
+in Bangladesh in 2025. We use version~2: 9,769 RGB images resized by the authors to $1024\times1024$\,px (most
+originals are $1200\times1600$ or $1600\times1200$, so the aspect ratio is distorted). The six classes are Healthy
+(1,575 images), Blast (1,326), Brown Spot (2,178), Leaf Smut (724), Rice Tungro (2,244) and Sheath Blight (1,722);
+the largest class is 3.1 times the smallest ($\chi^2$ goodness of fit against uniform $=984$, $p<10^{-6}$).
+YOLO-format lesion boxes are provided for 8,194 diseased images, 70,067 boxes in total. A metadata sheet links each
+image to its original file name, from which the capture time and the naming convention are parsed; all 9,769
+images were matched. Two naming conventions occur, \texttt{IMG\_*} and \texttt{YYYYMMDD\_HHMMSS}; we take them
+to correspond to different phones and use them as a device label (87 Healthy and 3 Blast images follow neither
+convention). We did not check this with camera metadata. The label agrees with image size (4,654 of the 4,656
+\texttt{YYYYMMDD} images are $1600\times1200$ landscape), but it is also tied to date and possibly to the
+photographer. We call the two sources phone A (\texttt{IMG}) and phone B (\texttt{YYYYMMDD}) for short, but
+``phone'' and ``device'' below mean ``capture source''. The \texttt{IMG} images come in three image sizes, so
+source A may include more than one device. The 596 images purged under P3 (below) are linked to phone-B images by
+capture time (same class, within 10\,s), never by hash; this fits two devices used together at the same moments,
+but it could also come from renaming.
+
+\subsection{Data audit}\label{sec:audit}
+\textbf{Near-duplicate and burst groups.} Each image $i$ receives a 64-bit DCT perceptual hash $h_i$
+\cite{zauner2010phash}, its class $c_i$ and its capture time $t_i$. Two images are linked if
+\begin{equation}
+\begin{aligned}
+c_i=c_j \;\wedge\; \Big( & d_H(h_i,h_j)\le 8 \\
+ & \vee\; \big(i,j \text{ consecutive shots of class } c_i,\ |t_i-t_j|\le 10\,\mathrm{s}\big)\Big),
+\end{aligned}
+\label{eq:link}
+\end{equation}
+where $d_H(h_i,h_j)=\operatorname{popcount}(h_i\oplus h_j)$ is the Hamming distance, and the connected components of the resulting graph, found by union-find, define the groups $g(i)$. Because
+consecutive shots are chained, a group is a \emph{burst} (a run of same-class photographs taken in quick
+succession), not necessarily a set of near-copies. The two cut-offs (8 bits, 10\,s) are choices; their effect is
+shown in Table~\ref{tab:sens}. Pairs with $d_H\le8$ but different classes are not linked; they are recorded as
+\emph{cross-class near-duplicates}, which signal conflicting labels, and are not forced into the same fold.
+
+\textbf{Leak rate.} For a split into training set $\mathcal{R}$ and test set $\mathcal{T}$, the leak rate is the
+share of test images that have a member of their group (an image from the same burst) in training,
+\begin{equation}
+\mathrm{LR}=\frac{1}{|\mathcal{T}|}\sum_{i\in\mathcal{T}}\mathbf{1}\big[\exists\, j\in\mathcal{R}: g(j)=g(i)\big].
+\end{equation}
+
+\textbf{Confounds and shortcut baselines.} Association between class and capture date, device and image orientation
+is measured with Cram\'er's $V=\sqrt{\chi^2/(n\,(\min(r,k)-1))}$ \cite{cramer1946methods}, and differences in
+simple image statistics between classes with Kruskal--Wallis tests on group means \cite{kruskal1952ranks}
+(effect size $\epsilon^2$, Holm-corrected). To measure how much of the task can be solved without looking at the
+leaf, two \emph{shortcut baselines} are trained under P0 and P1: a random forest (300 trees) on capture metadata
+only (day, time of day, device, orientation) and one on 14 global image statistics (brightness, contrast,
+saturation, greenness, sharpness, entropy and an 8-bin hue histogram).
+
+\textbf{Box class IDs.} In v2 the class ID written in each box file does not follow the documented mapping: Rice
+Tungro boxes carry the Leaf Smut ID (3) and Sheath Blight boxes the Tungro ID (4). Because every image belongs to
+exactly one class folder, each box is reassigned the class of its folder; all 70,067 boxes were matched to an image.
+Image-level labels, which come from the folders, are unaffected. Box size is summarised by the geometric-mean side
+$\sqrt{wh}$ in pixels of the $1024\times1024$ image.
+
+\subsection{Evaluation protocols}\label{sec:protocol}
+Five protocols are defined (Table~\ref{tab:protocols}); all assignments are fixed with seed 42 and released.
+\begin{itemize}
+\item \textbf{P0, random.} Stratified 5-fold split at the image level, reported only to quantify inflation.
+\item \textbf{P1, burst-grouped (main protocol).} Stratified group 5-fold split: no burst group is ever divided
+between training and test. This removes bursts of up to 10\,s per link, not whole photo sessions or plants.
+\item \textbf{P2, temporal.} Images from the last capture date (3 May 2025; 1,964 images) form the test set.
+\item \textbf{P3, device.} All \texttt{YYYYMMDD}-named images (phone B; 4,656) form the test set; training uses the
+\texttt{IMG}-named images (phone A) and the 90 images with other names. Training images that share a group with a
+test image are purged (596 images). Only 237 Sheath Blight images were taken with phone A, so the P3 training set
+has almost none of this class.
+\item \textbf{P4, external.} Models trained on all of RiceLeafDiseaseBD are tested on Dhan-Shomadhan
+\cite{hossain2023dhan}, separately for field photographs (263 images) and white-background photographs (626), on
+the UCI rice leaf set \cite{prajapati2017detection} (80 images) and on the labelled part of the Rice Diseases
+Image Dataset (RDID, a public Kaggle dataset; \url{https://www.kaggle.com/datasets/minhhuy2810/rice-diseases-image-dataset}) (2,790 images). Only classes shared with RiceLeafDiseaseBD are used, and the prediction is
+restricted to them, $\hat y=\argmax_{k\in\mathcal{K}_{\mathrm{shared}}} p_k$.
+\end{itemize}
+Within every training set, 10\% of the groups are held out as an inner validation set for checkpoint selection;
+the test set is never used for model selection.
+
+\begin{table}[!htbp]
+\centering
+\caption{Evaluation protocols. Train/test sizes for P0 and P1 are for fold 0; the leak rate is the share of
+test images with a same-group image in training (so it is 0\% for grouped splits by construction; see
+Table~\ref{tab:sens} and Section~\ref{sec:discussion} for what grouping does not remove).}
+\label{tab:protocols}
+\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Protocol & Unit kept apart & Train & Test & Leak rate\\
+\midrule
+P0 random & image & 7,815 & 1,954 & 88.6\%\\
+P1 grouped & burst group & 7,831 & 1,938 & 0\%\\
+P2 temporal & capture date (3 May 2025) & 7,805 & 1,964 & 0\%\\
+P3 device & file-name convention (phone) & 4,517 & 4,656 & 0\% (596 purged)\\
+P4 external & dataset & 9,769 & 80--2,790 & --\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Models and training}\label{sec:training}
+Seven ImageNet-pretrained backbones from the \texttt{timm} library span classical and modern CNNs,
+hierarchical transformers and a self-supervised ViT: ConvNeXtV2-Tiny (FCMAE, ImageNet-22k fine-tuned)
+\cite{woo2023convnextv2}, Swin-T (ImageNet-22k) \cite{liu2021swin}, ResNet-50 \cite{he2016resnet},
+EfficientNetV2-S \cite{tan2021efficientnetv2}, DINOv2 ViT-S/14 \cite{oquab2024dinov2}, EfficientNet-B0
+\cite{tan2019efficientnet} and MobileNetV3-Large \cite{howard2019mobilenetv3}.
+
+Every model is trained with the same recipe: AdamW \cite{loshchilov2019adamw} (learning rate $10^{-4}$, weight decay
+0.05) with a one-cycle schedule (10\% warm-up), 12 epochs, batch size 32, mixed precision, label smoothing 0.1
+\cite{szegedy2016ls} and stochastic depth 0.1. Images are pre-resized once to a uniform cache and loaded at
+256\,px; training applies a random resized crop to 224\,px (scale 0.6--1, aspect 3/4--4/3), horizontal and vertical
+flips, rotation within $\pm20^\circ$ and brightness, contrast and saturation jitter of $\pm20\%$, all on the GPU.
+Evaluation uses a plain resize to 224\,px. The checkpoint with the best inner-validation macro-F1 is evaluated once
+on the test set. The seed of run $s$ on fold $f$ fixes weight initialisation of the head, batch order,
+augmentation and drop-path; kernel runs with identical seeds reproduce exactly. All experiments ran on Kaggle
+(NVIDIA Tesla T4, 16\,GB) with PyTorch and \texttt{timm}~1.0, for about 60 GPU-hours in total.
+
+\subsection{Experiments}\label{sec:experiments}
+\textbf{E1, leakage.} ConvNeXtV2-T is trained on all five P0 folds and all five P1 folds, so that every image has
+one out-of-fold prediction under each protocol. Burst images may also be easier than singletons by nature, so
+the leakage effect is estimated with a difference-in-differences \cite{angrist2009mostly} in which P1 serves as a
+placebo. Let $\mathrm{Acc}_P(\mathcal{M})$ and $\mathrm{Acc}_P(\mathcal{S})$ be the accuracy on images in
+multi-image groups and on singletons under protocol $P$. Under P1 no image from the same burst is ever in training, so the gap
+measures easiness only (the estimate assumes that this easiness gap is the same under P0):
+\begin{equation}
+\Delta_{\mathrm{leak}}=\big[\mathrm{Acc}_{P0}(\mathcal{M})-\mathrm{Acc}_{P0}(\mathcal{S})\big]
+-\big[\mathrm{Acc}_{P1}(\mathcal{M})-\mathrm{Acc}_{P1}(\mathcal{S})\big].
+\label{eq:didleak}
+\end{equation}
+
+\textbf{E2, backbone benchmark.} All seven backbones are trained on the five P1 folds (35 runs). Inference latency
+(batch 1) and throughput (batch 64) are measured on the same GPU.
+
+\textbf{E3, seed robustness.} ConvNeXtV2-T, Swin-T and ResNet-50 are retrained with two further seeds on the same
+folds and validation splits (30 additional runs).
+
+\textbf{E4, ablation.} One factor of the ConvNeXtV2-T baseline is changed at a time, over all five P1 folds: no
+augmentation, input 128\,px, input 320\,px, and the random split of E1.
+
+\textbf{E5, label noise.} (a) Every E2 model is re-scored without the 184 images involved in cross-class
+near-duplicate pairs. (b) ConvNeXtV2-T is retrained with these images removed from training and evaluated on the
+same clean test images, and the change is compared with seed-to-seed variation. (c) For these 184 images we
+also record whether each model predicts the folder label or the label of the near-duplicate partner, separately
+for images whose partner is in the training set and for images whose partner is in the same test fold. (d) Confident
+learning \cite{northcutt2021cl} is applied to the out-of-fold probabilities of an ensemble of the five large
+backbones of Table~\ref{tab:bench}.
+
+\textbf{E6, distribution shift.} ConvNeXtV2-T, Swin-T, ResNet-50 and DINOv2 ViT-S are trained under P2 and P3 and
+on all images for P4. Every P2/P3 test image also has a P1 out-of-fold prediction from a model that \emph{did} see
+its date or phone, so the cost of the shift is measured on identical images (paired design). Because P3 trains on
+fewer images than P1 and has a different class mix, a control (P1 folds with the training set subsampled to the
+per-class counts of the P3 training set, sampled by whole groups, ``P1-small'') splits the total cost into two additive parts,
+\begin{equation}
+F_{P3}-F_{P1}=\underbrace{(F_{P1\text{-small}}-F_{P1})}_{\text{less data}}+\underbrace{(F_{P3}-F_{P1\text{-small}})}_{\text{new phone}},
+\label{eq:decomp}
+\end{equation}
+all evaluated on the phone-B images. The P4 scores are compared with in-domain scores on the same classes; the two
+scores come from different images, so their bootstrap intervals are computed independently (unpaired). P2 has no
+size- or class-matched control, and its test date is half Sheath Blight (Section~\ref{sec:res-shift}).
+
+\textbf{E7, lesion-level information.} \emph{Lesion crops.} A second ConvNeXtV2-T is trained on $224\times224$
+crops cut from the full-resolution image, centred on a lesion box and three times its side (at least 96\,px);
+Healthy images receive random crops with sizes drawn from the lesion-crop distribution, so crop size gives no cue.
+At test time the softmax outputs of eight crops are averaged and late-fused with the global model,
+\begin{equation}
+\mathbf{p}=(1-w)\,\mathbf{p}_{\text{global}}+w\,\mathbf{p}_{\text{crop}},
+\label{eq:fusion}
+\end{equation}
+with $w$ selected on the other folds (nested), never on the test fold. Crops are located (a) from the expert boxes
+(oracle), (b) by a single-class YOLO11n detector \cite{yolo11} trained per fold (640\,px, 25 epochs, confidence
+$\ge0.15$), (c) as the detector's top-8 boxes at confidence 0.01, or (d) as the top-8 peaks of a learned lesion
+heatmap. The crop models and the detector come from an earlier pipeline that read the 1024\,px originals. The
+five-fold oracle crops are fused with the benchmark ConvNeXtV2-T of Table~\ref{tab:bench}; the detector and heatmap
+variants (fewer folds) are compared with that earlier pipeline's own global model on identical images.
+\emph{Box-guided training.} A small heatmap head ($3\times3$ convolution with 128 channels, GELU, $1\times1$
+convolution) on the stage-3 features of ConvNeXtV2-T ($14\times14$ at 224\,px) is trained jointly with the
+classifier,
+\begin{equation}
+\mathcal{L}=\mathrm{CE}\big(y,f(x)\big)+\lambda\,\frac{1}{|\Omega|}\sum_{u\in\Omega}\mathrm{BCE}\big(\sigma(h_u(x)),\,M_u\big),
+\qquad \lambda=0.5,
+\label{eq:boxloss}
+\end{equation}
+where $M$ is the box-coverage mask of the image, passed through the same geometric augmentation as the image;
+Healthy images have an all-zero mask and diseased images without boxes are excluded from the second term
+\cite{ross2017right}. The control is the identical network with $\lambda=0$ and the same seeds. Both are trained on
+the five P1 folds, under P3 with three seeds, and on all images for P4.
+\emph{Attention.} Grad-CAM \cite{selvaraju2017gradcam} maps of the predicted class are computed on the stage-3
+features ($14\times14$, the grid of the heatmap head) in the box-guided study and on the last stage ($7\times7$)
+in a fold-0 attention analysis of three backbones; both are scored with the pointing game
+\cite{zhang2018pointing},
+\begin{equation}
+\mathrm{PG}=\frac{1}{N}\sum_{i=1}^{N}\mathbf{1}\Big[\argmax_{u}A_i(u)\in\textstyle\bigcup_{b\in\mathcal{B}_i}b\Big],
+\label{eq:pg}
+\end{equation}
+over diseased test images with boxes; its chance level is the mean share of the image covered by boxes. In the
+fold-0 analysis we also blank the five most-attended of the 49 Grad-CAM cells (10\% of the image) and record the
+fall in the predicted-class probability, against five random cells.
+
+\subsection{Metrics and statistical analysis}\label{sec:stats}
+\textbf{Metrics.} The primary metric is macro-F1, the unweighted mean over the $K=6$ classes of
+\begin{equation}
+F_{1,k}=\frac{2\,TP_k}{2\,TP_k+FP_k+FN_k}, \qquad \text{macro-F1}=\frac1K\sum_{k=1}^K F_{1,k},
+\end{equation}
+chosen because the classes are imbalanced and accuracy hides failures on small classes. We also report accuracy,
+the multi-class Matthews correlation coefficient computed from the confusion matrix $C$,
+\begin{equation}
+\mathrm{MCC}=\frac{c\,s-\sum_k p_k t_k}{\sqrt{\big(s^2-\sum_k p_k^2\big)\big(s^2-\sum_k t_k^2\big)}},
+\end{equation}
+with $c=\operatorname{tr}C$, $s=\sum C$, $t_k$ and $p_k$ the true and predicted counts of class $k$; one-vs-rest
+macro AUC; per-class average precision; and the expected calibration error over 15 confidence bins,
+$\mathrm{ECE}=\sum_b \frac{|B_b|}{n}\,\big|\mathrm{acc}(B_b)-\mathrm{conf}(B_b)\big|$ \cite{guo2017calibration}.
+Label smoothing of 0.1 changes confidence, so ECE values are compared only descriptively.
+Unless stated otherwise, metrics are computed on the pooled out-of-fold predictions of the five P1 folds
+(9,769 images, each predicted once); the fold mean and SD are reported alongside.
+
+\textbf{Group bootstrap.} Images from the same burst are not independent, so ordinary tests and image-level
+bootstraps understate uncertainty. We resample the $G=2{,}198$ groups with replacement (the bootstrap does not
+include variation from training seeds or from the choice of folds) \cite{efron1993bootstrap,
+field2007clustered}. In replicate $b$, image $i$ receives the weight $w_i^{(b)}$ equal to the number of times its
+group was drawn, and the metric is recomputed from the weighted confusion matrix
+\begin{equation}
+C^{(b)}=\sum_{i} w_i^{(b)}\,\mathbf{e}_{y_i}\mathbf{e}_{\hat y_i}^{\top},\qquad \theta^{(b)}=M\big(C^{(b)}\big),
+\qquad b=1,\dots,B=2000 .
+\end{equation}
+The 95\% CI is the 2.5--97.5 percentile interval of $\theta^{(b)}$.
+
+\textbf{Paired comparisons.} Two systems $A$ and $B$ evaluated on the same images are compared with the same
+weights in every replicate, $\Delta^{(b)}=M(C_A^{(b)})-M(C_B^{(b)})$, which removes image difficulty from the
+comparison. The two-sided bootstrap $p$-value is
+\begin{equation}
+p=\min\!\Big(1,\;\max\!\big(2\min\{\Pr_b(\Delta^{(b)}\le0),\Pr_b(\Delta^{(b)}\ge0)\},\;1/B\big)\Big),
+\end{equation}
+so the smallest attainable value is $5\times10^{-4}$. Within each family of comparisons, $p$-values are adjusted
+with Holm's step-down method \cite{holm1979simple}: with ordered $p_{(1)}\le\dots\le p_{(m)}$,
+$\tilde p_{(k)}=\max_{j\le k}\min\{1,(m-j+1)\,p_{(j)}\}$. Difference-in-differences quantities
+(Eqs.~\ref{eq:didleak}--\ref{eq:decomp}) are bootstrapped in the same way.
+
+\textbf{Seed-consistency rule.} A bootstrap over images does not capture training randomness
+\cite{bouthillier2021variance}. Where several seeds are available, two models are called \emph{different} only if
+\begin{equation}
+\pholm(\bar\Delta)<0.05 \quad\text{and}\quad \operatorname{sign}(\Delta_s)=\operatorname{sign}(\bar\Delta)\;\;\forall s,
+\label{eq:seedrule}
+\end{equation}
+where $\Delta_s$ is the paired difference obtained with seed $s$ and $\bar\Delta$ its mean; otherwise they are
+called \emph{not different}. This means that no difference was shown, not that the models are equal; the
+confidence interval gives the size of difference that cannot be excluded. Results that rest on a single training run
+are labelled as such. McNemar tests and the fusion $p$-values in Section~\ref{sec:res-lesion} are single
+comparisons and are not Holm-adjusted.
+
+\textbf{Variance decomposition.} Run-level macro-F1 of E3 is modelled as
+$F_{mfs}=\mu+\alpha_m+\beta_f+\gamma_s+\varepsilon_{mfs}$ (model $m$, fold $f$, seed $s$), and each factor's share
+of variance is $\eta^2_x=SS_x/SS_{\mathrm{total}}$. The residual contains all interactions (for example
+model--fold) and noise. Across folds, a Friedman test \cite{friedman1937ranks} with Kendall's $W$ checks the
+stability of the ranking; rank agreement between conditions is measured with Kendall's $\tau$
+\cite{kendall1938tau}, which we report only as a description when few models are compared.
+
+%% ============================================================================
+\section{Results}\label{sec:results}
+
+\subsection{Data audit}\label{sec:res-audit}
+\textbf{Bursts dominate the dataset.} The audit found 5,006 same-class near-duplicate pairs and 136 exact
+perceptual-hash duplicates, and 55.7\% of the images were taken at most one second (the timestamp resolution)
+after the preceding image.
+The 9,769 images form 2,198 groups (mean size 4.4, largest 101); only 950 images are singletons, while 4,713
+images (48\%) sit in groups of more than ten (Fig.~\ref{fig:dataset}b). In a random split 88.6\% of test images
+have a member of their group, an image from the same burst, in training (Table~\ref{tab:protocols}). Most of these links come from
+capture time, not from the hash: only 31\% of random-split test images have a training image with
+$d_H\le8$ (Table~\ref{tab:sens}). The leak rate depends on the cut-offs: it is 74\% with a 2\,s gap and 97\% with
+a 60\,s gap, but it does not change between hash thresholds of 4 and 12 bits. A further 139 near-duplicate pairs
+carry \emph{different} class labels; they involve 184 images (1.9\%), and 136 of them have their partner in a
+different P1 fold.
+
+\begin{table}[!htbp]
+\centering
+\caption{Sensitivity of the group definition (model-free; script \texttt{audit\_checks.py}). $d_H$: Hamming
+threshold of the 64-bit hash; gap: maximum time between consecutive same-class shots that are linked; ``--'': no
+time link. Leak rate: share of P0 test images with a same-group image in training. The row in bold is the setting
+used in this paper.}
+\label{tab:sens}
+\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$d_H\le$ & Gap (s) & Groups & Singletons & Largest group & P0 leak rate\\
+\midrule
+8 & -- & 7,397 & 6,557 & 32 & 31.0\%\\
+8 & 2 & 3,799 & 2,296 & 48 & 74.2\%\\
+4 & 10 & 2,199 & 950 & 101 & 88.6\%\\
+\textbf{8} & \textbf{10} & \textbf{2,198} & \textbf{950} & \textbf{101} & \textbf{88.6\%}\\
+12 & 10 & 2,160 & 945 & 352 & 88.7\%\\
+8 & 60 & 758 & 205 & 736 & 97.4\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{What grouping does not remove.} Under P1 no test image has a same-class training image within 10\,s, by
+construction, but 81\% of P1 test images have a same-class training image captured within 60\,s, and 0.8\% have one
+with $d_H\le12$ (5.4\% when classes are ignored). P1 therefore removes bursts, not whole photo sessions, and its
+scores can still be optimistic. The model results in this paper use one grouping (8 bits, 10\,s); we did not
+retrain under the others.
+
+\textbf{Class is confounded with date and device.} Class is clearly associated with capture date
+($V=0.363$), device ($V=0.309$) and orientation ($V=0.331$; all $\pholm<10^{-6}$), a medium effect size. For example, 1,485 of the 1,722
+Sheath Blight images come from phone B, against 237 from phone A (Fig.~\ref{fig:dataset}a), and 49.7\% of the
+images of the last capture date are Sheath Blight. Image statistics also differ by class, but weakly (largest
+effect: greenness, $\epsilon^2=0.075$). Together, these cues can be used by a model: a classifier that uses no
+information about the symptoms, only capture metadata or global colour and sharpness statistics, reaches a
+macro-F1 of 0.603 (95\% CI 0.569--0.631) from metadata and 0.663 (0.632--0.685) from the image statistics under the
+random split, against a chance level of 0.177 (Fig.~\ref{fig:leakage}). Under the grouped split these fall to 0.313
+and 0.383, so most of their random-split performance comes from images of the same burst; the remainder is still well above
+chance, which shows that acquisition cues stay informative after grouping.
+
+\textbf{Lesions are tiny.} The median box side is 24--27\,px for Blast, Brown Spot and Leaf Smut and 15\,px for
+Tungro and Sheath Blight (Fig.~\ref{fig:lesion}a). After resizing to 224\,px, 69.1\% of boxes are smaller than
+8\,px, which is two cells of the $4\times4$ stem of ConvNeXt; at 384\,px it is still 56.1\%
+(Fig.~\ref{fig:lesion}b). These sizes depend on the quality of the v2 boxes (Section~\ref{sec:res-lesion}).
+
+\textbf{Grouping has a cost.} Because whole groups must stay together, the class mix of the P1 folds varies more
+than that of random folds (Cram\'er's $V$ of class by fold 0.065 vs.\ 0.001); fold sizes range from 1,756 to 2,252
+images. This is one reason why we report pooled metrics with group-bootstrap intervals rather than only fold
+means.
+
+\begin{figure}[!htbp]
+\centering
+\input{figures/tikz/fig_dataset}
+\caption{(a) Images per class by file-name convention (device). Sheath Blight is mostly photographed with phone B,
+Brown Spot mostly with phone A. (b) Images per burst-group size; numbers on the bars are the number
+of groups.}
+\label{fig:dataset}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\input{figures/tikz/fig_lesion_size}
+\caption{(a) Lesion box side ($\sqrt{wh}$ in the $1024\times1024$ image): median and inter-quartile range.
+(b) Share of boxes that remain at least 8\,px wide when the image is resized to the network input size.}
+\label{fig:lesion}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{fig_near_duplicate_examples.pdf}
+\caption{Examples of burst pairs from the six largest groups (first two images of each group; five groups are Brown
+Spot, one is Rice Tungro). Images in a group are kept together, so they never appear on both sides of a P1 split.}
+\label{fig:dupes}
+\end{figure}
+
+\subsection{Burst leakage raises macro-F1 by about 15 points}\label{sec:res-leak}
+Trained identically on all five folds, ConvNeXtV2-T reaches a pooled macro-F1 of 0.897 (0.885--0.907) under the
+random split and 0.751 (0.730--0.771) under the grouped split, an inflation of $+0.146$ (95\% CI $+0.124$ to
+$+0.168$, $\pholm=0.002$; Fig.~\ref{fig:leakage}, Fig.~\ref{fig:ablation}). Accuracy rises from 0.777 to 0.908.
+Both numbers come from one training run per protocol.
+
+The design of Eq.~\eqref{eq:didleak}, with P1 as placebo, indicates that most of this gap is leakage and not
+easier images. Under P0, images in multi-image groups are 0.198 (0.168--0.228) more accurate than singletons; under
+P1 the same gap is only 0.058 (0.022--0.095), so burst images are slightly easier by nature. The
+difference-in-differences, the leakage effect, is 0.140 (0.108--0.171, $p<0.001$) in accuracy. It measures the
+extra gain of burst images over singletons, and is of the same size as the overall rise in accuracy (0.131). The
+random-split score of 0.897 is therefore not an estimate of generalisation; the corresponding accuracy (0.908) is
+at the low end of the 91--100\% reported by the studies in Table~\ref{tab:related}.
+
+\begin{figure}[!htbp]
+\centering
+\input{figures/tikz/fig_leakage}
+\caption{Macro-F1 (95\% group-bootstrap CI) under the random (P0) and grouped (P1) split. The metadata and
+image-statistics baselines use no symptom information; under P0 they reach 0.60--0.66. Dashed: chance (stratified
+guessing, 0.177).}
+\label{fig:leakage}
+\end{figure}
+
+\subsection{Backbone benchmark}\label{sec:res-bench}
+Table~\ref{tab:bench} and Fig.~\ref{fig:bench} report the seven backbones under P1. ConvNeXtV2-T has the highest
+pooled macro-F1, 0.751 (0.730--0.771), with an MCC of 0.726. Swin-T is not significantly different from it
+($\Delta=-0.007$, CI $-0.019$ to $+0.006$, $\pholm=0.28$). In this single-seed comparison all other backbones
+are significantly worse (Section~\ref{sec:res-seeds} confirms the ResNet-50 gap over three seeds): DINOv2
+ViT-S and ResNet-50 by about 0.022 ($\pholm=0.012$), EfficientNetV2-S by 0.046, and the two mobile networks by
+0.10 ($\pholm=0.003$). The fold-wise ranking is highly consistent (Friedman $\chi^2=27.9$, $p<0.001$; Kendall's
+$W=0.93$). Validation macro-F1 stops rising after six to eight epochs for all models (Fig.~\ref{fig:curves}); this
+is partly the effect of the one-cycle schedule, which lowers the learning rate towards the end, so it does not prove
+that 12 epochs are enough for every model.
+
+Calibration error is low for all models (ECE 0.019--0.047). Among the two leaders Swin-T has the lower ECE (0.020
+vs.\ 0.039); we did not test this difference. The macro AUC is 0.93--0.94 for all five large models, so these
+models differ little in how well their scores separate the classes. In terms of cost, DINOv2 ViT-S and ResNet-50 are about twice as fast as
+the leaders (725--777 vs.\ 357--430 images/s) at a loss of about two points, and the 4M-parameter mobile models
+are 4--7 times faster at a loss of ten points (Fig.~\ref{fig:bench}b).
+
+\begin{table*}[!t]
+\centering
+\caption{Grouped five-fold cross-validation (P1, 224\,px). Macro-F1 and $\Delta$ are pooled over the 9,769
+out-of-fold predictions with 95\% group-bootstrap CIs; ``Folds'' gives the mean\,$\pm$\,SD of the five fold-level
+scores. $\Delta$ and $\pholm$ are paired against ConvNeXtV2-T. Latency: batch 1; throughput: batch 64 (Tesla T4).}
+\label{tab:bench}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrcccccccc@{}}
+\toprule
+Model & Params & Lat. & Thr. & Macro-F1 [95\% CI] & Folds & Acc & MCC & AUC & ECE & $\Delta$ [95\% CI] & $\pholm$\\
+ & (M) & (ms) & (img/s) & & & & & & & &\\
+\midrule
+ConvNeXtV2-T & 27.9 & 10.6 & 357 & \textbf{0.751} [0.730, 0.771] & 0.749$\pm$0.018 & \textbf{0.777} & \textbf{0.726} & 0.937 & 0.039 & -- & --\\
+Swin-T & 27.5 & 12.9 & 430 & 0.744 [0.723, 0.764] & 0.743$\pm$0.006 & 0.774 & 0.723 & 0.936 & 0.020 & $-0.007$ [$-0.019$, $+0.006$] & 0.282\\
+DINOv2 ViT-S/14 & 21.6 & 6.7 & 725 & 0.729 [0.709, 0.749] & 0.726$\pm$0.015 & 0.766 & 0.712 & 0.939 & 0.047 & $-0.022$ [$-0.038$, $-0.006$] & 0.012\\
+ResNet-50 & 23.5 & 6.9 & 777 & 0.728 [0.707, 0.749] & 0.726$\pm$0.006 & 0.771 & 0.719 & \textbf{0.943} & 0.040 & $-0.023$ [$-0.039$, $-0.007$] & 0.012\\
+EfficientNetV2-S & 20.2 & 20.3 & 563 & 0.705 [0.683, 0.725] & 0.704$\pm$0.012 & 0.739 & 0.680 & 0.930 & \textbf{0.019} & $-0.046$ [$-0.062$, $-0.030$] & 0.003\\
+EfficientNet-B0 & 4.0 & 9.3 & 1339 & 0.650 [0.629, 0.671] & 0.646$\pm$0.024 & 0.693 & 0.623 & 0.896 & 0.042 & $-0.101$ [$-0.120$, $-0.082$] & 0.003\\
+MobileNetV3-L & 4.2 & 7.3 & 2457 & 0.649 [0.626, 0.669] & 0.647$\pm$0.023 & 0.692 & 0.623 & 0.895 & 0.043 & $-0.103$ [$-0.123$, $-0.082$] & 0.003\\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\begin{figure}[!htbp]
+\centering
+\input{figures/tikz/fig_benchmark}
+\caption{(a) Pooled macro-F1 with 95\% group-bootstrap CIs under P1. (b) Macro-F1 against inference throughput.}
+\label{fig:bench}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\input{figures/tikz/fig_curves}
+\caption{Inner-validation macro-F1 per epoch, mean over the five P1 folds.}
+\label{fig:curves}
+\end{figure}
+
+\subsection{Class-wise performance and error analysis}\label{sec:res-class}
+Healthy, Tungro and Sheath Blight are recognised reliably (F1 0.84--0.91, AUC $\ge0.95$;
+Table~\ref{tab:classwise}). Errors concentrate among the three spot-forming diseases
+(Fig.~\ref{fig:cm}). Blast is recalled 65\% of the time and is mistaken for Brown Spot (17\%), Tungro (9\%) and
+Leaf Smut (7\%). Leaf Smut, the smallest class, has the lowest F1 (0.526) and average precision (0.479); 29\% of
+its images are predicted as Brown Spot. The pattern holds for every backbone (Fig.~\ref{fig:perclass}): Leaf Smut
+F1 ranges from 0.32 to 0.53, the widest spread of any class, while Sheath Blight is recognised by all
+(0.85--0.91). A likely reason is that these classes produce small brown lesions whose shape and margin differ at a
+scale of a few pixels at 224\,px input; we did not test this. The label-noise candidates found by confident
+learning also fall mostly between these classes (Section~\ref{sec:res-noise}).
+
+\begin{table}[!htbp]
+\centering
+\caption{Class-wise results of ConvNeXtV2-T (P1, pooled out-of-fold predictions).}
+\label{tab:classwise}
+\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Class & Precision & Recall & F1 & AUC & AP & Support\\
+\midrule
+Healthy & 0.888 & 0.851 & 0.869 & 0.974 & 0.928 & 1,575\\
+Blast & 0.672 & 0.649 & 0.660 & 0.920 & 0.663 & 1,326\\
+Brown Spot & 0.655 & 0.743 & 0.696 & 0.907 & 0.706 & 2,178\\
+Leaf Smut & 0.543 & 0.511 & 0.526 & 0.890 & 0.479 & 724\\
+Rice Tungro & 0.852 & 0.831 & 0.841 & 0.956 & 0.874 & 2,244\\
+Sheath Blight & 0.937 & 0.891 & 0.913 & 0.975 & 0.949 & 1,722\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\input{figures/tikz/fig_confusion}
+\caption{Row-normalised confusion matrix of ConvNeXtV2-T (P1, pooled over the five test folds).}
+\label{fig:cm}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\input{figures/tikz/fig_perclass}
+\caption{Per-class F1 of every backbone (P1, pooled out-of-fold). Rows are ordered by macro-F1.}
+\label{fig:perclass}
+\end{figure}
+
+\subsection{Robustness of the ranking to training seeds}\label{sec:res-seeds}
+With three seeds per model (Table~\ref{tab:seeds}, Fig.~\ref{fig:seeds}a), the seed-averaged macro-F1 is 0.745
+(SD 0.008) for ConvNeXtV2-T, 0.743 (0.004) for Swin-T and 0.718 (0.009) for ResNet-50. ConvNeXtV2-T and Swin-T
+remain not significantly different: the seed-averaged difference is $+0.002$ ($-0.008$ to $+0.012$,
+$\pholm=0.67$), and its sign changes between seeds ($+0.007$, $-0.011$, $+0.010$); a difference of up to about
+0.01 in either direction cannot be excluded. Both leaders beat ResNet-50 by about 0.025 ($\pholm=0.002$), with the
+same sign in every seed, so these differences satisfy the rule of Eq.~\eqref{eq:seedrule}. The three-seed ensembles
+of the two leaders reach 0.758 and 0.757.
+
+The single-seed difference between the two leaders ($+0.007$ in Table~\ref{tab:bench}) is of the same size as the
+seed SD of ConvNeXtV2-T (0.008), which illustrates why one training run cannot rank these two models. The
+variance decomposition (Fig.~\ref{fig:seeds}b) assigns 42\% of the variance of run-level macro-F1 to the model,
+6\% to the seed and 4\% to the fold ($F$-test for model $p<10^{-4}$; seed $p=0.11$; fold $p=0.56$), with 48\%
+residual (all interactions, such as model--fold, together with noise). Only the model effect is significant. With
+three models and three seeds these shares are rough: the model share depends on which models are compared, and seed
+variation that differs between models and folds is inside the residual.
+
+\begin{table}[!htbp]
+\centering
+\caption{Three-seed comparison on P1 (each seed: five folds, pooled). $\bar\Delta$: seed-averaged paired difference
+with 95\% group-bootstrap CI; $\Delta_s$: difference obtained with each seed. Verdict by Eq.~\eqref{eq:seedrule}.}
+\label{tab:seeds}
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Comparison & $\bar\Delta$ [95\% CI] & $\pholm$ & $\Delta_0,\Delta_1,\Delta_2$ & Same sign & Verdict\\
+\midrule
+ConvNeXtV2-T -- Swin-T & $+0.002$ [$-0.008$, $+0.012$] & 0.667 & $+0.007, -0.011, +0.010$ & no & tied\\
+ConvNeXtV2-T -- ResNet-50 & $+0.027$ [$+0.012$, $+0.042$] & 0.002 & $+0.023, +0.024, +0.034$ & yes & different\\
+Swin-T -- ResNet-50 & $+0.025$ [$+0.013$, $+0.037$] & 0.002 & $+0.016, +0.035, +0.024$ & yes & different\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\input{figures/tikz/fig_seeds}
+\caption{(a) Pooled P1 macro-F1 of each training seed. (b) Share of the variance of run-level macro-F1
+(45 runs: 3 models $\times$ 5 folds $\times$ 3 seeds) explained by model, fold and seed ($\eta^2$).}
+\label{fig:seeds}
+\end{figure}
+
+\subsection{Ablation: augmentation and resolution}\label{sec:res-ablation}
+Removing augmentation lowers macro-F1 by 0.018 ($-0.033$ to $-0.004$, $\pholm=0.033$;
+Fig.~\ref{fig:ablation}). Changing the input size has no significant effect: $-0.012$ at 128\,px ($\pholm=0.15$)
+and $-0.006$ at 320\,px ($\pholm=0.25$); the intervals (about $\pm0.012$) do not prove that the effect is zero. An
+earlier pipeline with 1024\,px originals was run twice with identical settings (GPU training is not bit-for-bit
+reproducible). Over five folds, macro-F1 at 224 and 384\,px was $0.748\pm0.010$ and $0.744\pm0.014$ in the first
+run and $0.741\pm0.018$ and $0.739\pm0.011$ in the second, so 384\,px was not better in either run. Single folds
+changed by up to 0.025 between the two runs, so the one fold-0 model at 512\,px (0.735 and 0.761, against 0.759 and
+0.751 at 224\,px) cannot show a direction. Although most lesions fall
+below 8\,px at 224\,px (Fig.~\ref{fig:lesion}b), we found no evidence that a larger input helps this
+whole-image classifier. This holds for ConvNeXtV2-T, one seed and the 12-epoch recipe, up to 384\,px (512\,px was
+tested on one fold only), and the 1024\,px images are themselves resized from the originals.
+
+\begin{figure}[!htbp]
+\centering
+\input{figures/tikz/fig_ablation}
+\caption{Ablation of the ConvNeXtV2-T baseline (P1, 224\,px, augmentation): change in pooled macro-F1 with
+paired group-bootstrap 95\% CI. One factor is changed at a time.}
+\label{fig:ablation}
+\end{figure}
+
+\subsection{Label noise}\label{sec:res-noise}
+The 184 images in cross-class near-duplicate pairs carry contradictory labels for practically identical pixels.
+Re-scoring every backbone without them raises macro-F1 by 0.006--0.007 (all $\pholm=0.004$), leaves the ranking
+unchanged (Kendall $\tau=1.00$) and leaves all conclusions of Table~\ref{tab:bench} intact (Table~\ref{tab:noise}).
+This is expected, because the 184 images are only 1.9\% of the data and every model gains about the same.
+
+Table~\ref{tab:noise} also shows that models predict the label of the near-duplicate partner (43--58\%) more often
+than the image's own folder label (25--39\%). This does \emph{not} show that the folder labels are wrong. The two
+images of a pair are not linked into one group, so for 136 of the 184 images the partner is in the training set,
+and a model that has memorised the partner predicts the partner's label. A split by partner placement shows this
+(ConvNeXtV2-T): when the partner is in training (136 images), the model predicts the partner's label for 56\% and the
+folder label for 32\%; when the partner is in the same test fold (48 images, so neither image was seen), it predicts
+the folder label for 17 and the partner's label for 11 images, and across the seven models neither label is
+preferred consistently (folder 14--24, partner 11--25 of 48). For the 136 images whose partner is in training, the
+partner's label wins for every model (61--88 against 32--51). The agreement figures are therefore a measure of
+memorisation. The pairs still show that labels conflict: two near-identical photographs cannot both carry the right
+label if the label depends only on the image. The 139 pairs share images (they form 61 connected clusters), so one
+wrong label can settle several pairs; a maximum matching of the pair graph shows that at least 70 labels (0.7\%)
+must be wrong or ambiguous.
+
+Removing the 184 images from training does not help: ConvNeXtV2-T retrained without them scores $-0.005$ on the
+clean test images ($-0.016$ to $+0.006$, $p=0.40$), within the seed range of the model (seed SD 0.009). Confident
+learning on an ensemble of five backbones flags a larger set of candidates, 905 images (9.3\%), mostly between the
+spot diseases (Brown Spot$\to$Leaf Smut 138, Leaf Smut$\to$Brown Spot 92, Blast$\to$Brown Spot 87).
+Because the same models produce the flags and the errors, the overlap between flagged images and errors is expected
+by construction and is not evidence of noise. The 184 conflicting images are too few to explain the performance
+ceiling and do not change the ranking; the effect of the 905 candidates was not tested. A plant pathologist should
+re-inspect the flagged images before any is removed from the dataset.
+
+\begin{table}[!htbp]
+\centering
+\caption{Effect of the 184 images in cross-class near-duplicate pairs (P1). ``Clean'': re-scored without them.
+Folder/Partner: share of these images predicted as their folder label or as their partner's label; this reflects
+memorisation of partners that lie in the training set (see text), not label error.}
+\label{tab:noise}
+\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Model & All & Clean & Change [95\% CI] & Folder & Partner\\
+\midrule
+ConvNeXtV2-T & 0.751 & 0.758 & $+0.007$ [$+0.005$, $+0.010$] & 0.33 & 0.47\\
+Swin-T & 0.744 & 0.750 & $+0.006$ [$+0.004$, $+0.009$] & 0.38 & 0.45\\
+DINOv2 ViT-S & 0.729 & 0.735 & $+0.006$ [$+0.003$, $+0.009$] & 0.39 & 0.48\\
+ResNet-50 & 0.728 & 0.734 & $+0.006$ [$+0.003$, $+0.009$] & 0.38 & 0.43\\
+EfficientNetV2-S & 0.705 & 0.711 & $+0.006$ [$+0.004$, $+0.009$] & 0.34 & 0.56\\
+EfficientNet-B0 & 0.650 & 0.658 & $+0.007$ [$+0.005$, $+0.010$] & 0.25 & 0.58\\
+MobileNetV3-L & 0.649 & 0.654 & $+0.006$ [$+0.003$, $+0.008$] & 0.30 & 0.57\\
+\midrule
+\multicolumn{6}{@{}l}{Retrained without them (ConvNeXtV2-T): $-0.005$ [$-0.016$, $+0.006$], $p=0.40$; seed SD 0.009}\\
+\multicolumn{6}{@{}l}{ConvNeXtV2-T, partner in training ($n=136$): folder 43, partner 76 images}\\
+\multicolumn{6}{@{}l}{ConvNeXtV2-T, partner in same test fold ($n=48$): folder 17, partner 11 images}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Distribution shift}\label{sec:res-shift}
+\textbf{Temporal shift (P2).} On the 1,964 images of the last capture date, all four models lose accuracy when that
+date is absent from training (Table~\ref{tab:shift}, Fig.~\ref{fig:shift}a): $-0.053$ for ConvNeXtV2-T up to
+$-0.111$ for Swin-T (all $\pholm=0.004$). These are single training runs; the sign is the same for all four
+architectures, but the four models are trained on the same data and are not independent evidence. Half of the test
+date is Sheath Blight (49.7\%), and no control matches the class mix, so part of the drop may reflect a change of
+class mix. The largest per-class losses are on Leaf Smut and Blast (Fig.~\ref{fig:shiftclass}).
+
+\textbf{Device shift (P3).} A new capture source (phone) is far more damaging. On the 4,656 phone-B images, macro-F1 falls from
+0.78--0.80 for the models that saw phone B to 0.31--0.55 for those trained on phone A only (seed 0: $-0.26$ to
+$-0.47$, all $\pholm=0.004$). The cost is strongly seed-dependent: three seeds of ConvNeXtV2-T give drops of
+$-0.347$, $-0.173$ and $-0.285$ (mean $-0.268$). The seed-0 differences between architectures (for instance
+Swin-T $-0.257$ against ConvNeXtV2-T $-0.347$) lie inside this seed range and are therefore not interpreted as
+differences in robustness. The decomposition of Eq.~\eqref{eq:decomp} (ConvNeXtV2-T, seed 0) attributes
+$-0.031$ ($-0.047$ to $-0.017$) to the smaller training set, with the P3 class mix, and $-0.316$ ($-0.339$ to
+$-0.293$) to the new phone. The control has the same size and class counts as the P3 training set, so the drop is
+mostly a capture-source effect and not a data-size or class-mix effect. It is one seed, and capture source is also
+tied to date and possibly to the photographer, so we cannot say which of these causes it. Per class (Fig.~\ref{fig:shiftclass}),
+Sheath Blight, which has only 237 phone-A training images, collapses for ConvNeXtV2-T and ResNet-50 ($-0.80$ and
+$-0.94$ F1) in this run, and every class loses at least 0.15 for every model, so the drop is not limited to the
+class with few training images.
+
+\textbf{External datasets (P4).} On data from other projects, macro-F1 over the shared classes falls to
+0.33--0.42 on Dhan-Shomadhan field images and 0.37--0.44 on its white-background images (chance 0.25), 0.43--0.59
+on the Rice Diseases Image Dataset (RDID; chance 0.33) and 0.30 on the UCI images, below the chance level of 0.50 for its two
+classes (Table~\ref{tab:external}, Fig.~\ref{fig:shift}b). The UCI scores fit models that put 74--75 of the 80
+images into one class (computed from accuracy and macro-F1, assuming 40 images per class); the confusion matrices
+were not saved. Every external
+score is far below the same model's in-domain score on the same classes (drops of 0.25--0.49, all
+$\pholm\le0.008$; unpaired). Swin-T is the best model on three of the four sets, but these are single training
+runs, and the order of the models changes between test sets, so we do not rank models on external data. Part of the
+drop may come from different class definitions or labelling practice between projects, which we cannot separate
+from image shift. The UCI set has only 80 images and is reported for completeness.
+
+\begin{table}[!htbp]
+\centering
+\caption{Paired cost of temporal (P2) and device (P3) shift: macro-F1 on the same test images for the model that
+saw the date/phone in training (``seen'', P1 out-of-fold) and the model that did not (``unseen''). Seed 0;
+95\% group-bootstrap CI; all $\pholm=0.004$. Bottom: decomposition of the ConvNeXtV2-T device drop
+(Eq.~\ref{eq:decomp}) and its range over three seeds.}
+\label{tab:shift}
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{P2 temporal ($n=1{,}964$)} & \multicolumn{3}{c}{P3 device ($n=4{,}656$)}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Model & Seen & Unseen & Drop [95\% CI] & Seen & Unseen & Drop [95\% CI]\\
+\midrule
+ConvNeXtV2-T & 0.775 & 0.722 & $-0.053$ [$-0.084$, $-0.022$] & 0.801 & 0.453 & $-0.347$ [$-0.371$, $-0.326$]\\
+Swin-T & 0.778 & 0.667 & $-0.111$ [$-0.147$, $-0.074$] & 0.804 & 0.547 & $-0.257$ [$-0.278$, $-0.235$]\\
+ResNet-50 & 0.734 & 0.651 & $-0.083$ [$-0.119$, $-0.049$] & 0.775 & 0.355 & $-0.420$ [$-0.444$, $-0.398$]\\
+DINOv2 ViT-S & 0.739 & 0.677 & $-0.063$ [$-0.096$, $-0.027$] & 0.784 & 0.310 & $-0.474$ [$-0.498$, $-0.449$]\\
+\midrule
+\multicolumn{7}{@{}l}{ConvNeXtV2-T, P3: less data $-0.031$ [$-0.047$, $-0.017$]; new phone $-0.316$ [$-0.339$, $-0.293$];}\\
+\multicolumn{7}{@{}l}{\quad drop over three seeds $-0.347$, $-0.173$, $-0.285$ (mean $-0.268$).}\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{External test sets (P4): macro-F1 over the classes shared with RiceLeafDiseaseBD (prediction restricted
+to them). In-domain reference: same model, P1 out-of-fold, same classes. Single training runs.}
+\label{tab:external}
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrccccc@{}}
+\toprule
+Test set & Shared classes & $n$ & Chance & ConvNeXtV2-T & Swin-T & ResNet-50 & DINOv2\\
+\midrule
+Dhan-Shomadhan field & Bl, BS, Tu, ShB & 263 & 0.25 & 0.333 & \textbf{0.415} & 0.329 & 0.336\\
+Dhan-Shomadhan white bg & Bl, BS, Tu, ShB & 626 & 0.25 & 0.375 & \textbf{0.436} & 0.416 & 0.373\\
+UCI rice leaf & BS, LS & 80 & 0.50 & \textbf{0.304} & 0.298 & 0.301 & \textbf{0.304}\\
+Rice Diseases Image Dataset (RDID) & H, Bl, BS & 2,790 & 0.33 & 0.530 & \textbf{0.594} & 0.432 & 0.545\\
+\midrule
+In domain (Dhan classes) & Bl, BS, Tu, ShB & 7,470$^{\ast}$ & & 0.819 & 0.829 & 0.820 & 0.815\\
+In domain (UCI classes) & BS, LS & -- & & 0.761 & 0.727 & 0.745 & 0.705\\
+In domain (RDID classes) & H, Bl, BS & -- & & 0.842 & 0.848 & 0.844 & 0.848\\
+\bottomrule
+\multicolumn{8}{@{}l}{\footnotesize $^{\ast}$ RiceLeafDiseaseBD images of the shared classes (P1 out-of-fold). H Healthy, Bl Blast, BS Brown Spot, LS Leaf Smut, Tu Tungro, ShB Sheath Blight.}
+\end{tabular}}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\input{figures/tikz/fig_shift}
+\caption{(a) Macro-F1 on the same test images for models that saw (light) or did not see (dark) the capture date
+(P2) or phone (P3) in training; seed 0. (b) External test sets; black dashes mark chance for each set.}
+\label{fig:shift}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\input{figures/tikz/fig_shift_class}
+\caption{Change in per-class F1 caused by temporal (P2) and device (P3) shift (unseen minus seen, same images;
+seed 0).}
+\label{fig:shiftclass}
+\end{figure}
+
+\subsection{Lesion-level information}\label{sec:res-lesion}
+\textbf{Oracle crops carry complementary information.} Expert-box lesion crops classified on their own reach only
+0.623 (0.600--0.646), because leaf-level context is lost (Table~\ref{tab:lesion}). Fused with the benchmark
+ConvNeXtV2-T (Eq.~\ref{eq:fusion}), they raise macro-F1 from 0.751 to 0.767 ($+0.016$, CI $+0.008$ to $+0.024$,
+$p<0.001$). A five-backbone ensemble without crops gives a gain of similar size ($+0.013$, CI $+0.002$ to $+0.024$,
+$p=0.027$); we did not test the two gains against each other, and their intervals overlap, so the crops may add
+little beyond what any second model adds. The oracle is an upper bound and not a realistic
+setting: expert boxes exist only for diseased images, so using them also tells the pipeline which images are
+Healthy, and the size of this effect was not measured.
+
+\textbf{Our detector does not recover the gain.} The YOLO11n detector reaches an mAP@0.5 of 0.15--0.21 (mean 0.18)
+and a box recall of about 0.20 on the v2 boxes, and finds no lesion in 56\% of test images. Fused, its crops give
+0.746 against 0.747 for the global model (folds 0--3; McNemar 85 vs.\ 83 discordant images, $p=0.94$), whereas
+expert crops give 0.774 on the same folds. Taking the detector's top-8 boxes at low confidence or the peaks of a
+learned heatmap does not help either (Table~\ref{tab:lesion}). These results are for one small detector trained for
+25 epochs on boxes that are small at 640\,px; a stronger detector might do better.
+
+\textbf{Box guidance moves attention but not accuracy.} Box-guided training (Eq.~\ref{eq:boxloss}) changes P1
+macro-F1 by $-0.007$ ($-0.019$ to $+0.004$, $\pholm=1.0$) and Leaf Smut F1 by $-0.014$ ($\pholm=1.0$). It does move
+attention onto lesions: the Grad-CAM pointing game rises from 0.363 to 0.400 ($+0.037$, $+0.018$ to $+0.058$,
+$\pholm=0.005$), and the auxiliary heatmap itself reaches 0.488, against a chance level of 0.094
+(Fig.~\ref{fig:box}a). Even the control looks at lesions far more often than chance ($+0.269$, $\pholm=0.005$).
+For robustness, the group bootstrap (which ignores seed variation) indicates a slightly larger device drop for the box-guided model
+(difference-in-differences $-0.037$, $\pholm=0.005$), but the per-seed differences are $+0.17$, $-0.12$ and $-0.17$
+(Fig.~\ref{fig:box}b): by Eq.~\eqref{eq:seedrule} the effect is inconclusive, and the bootstrap alone
+clearly understates the uncertainty of shift results. On the external sets, three of four differences are
+not significant; the fourth (RDID, $+0.061$, $\pholm=0.005$) comes from a single training run and is not
+claimed.
+
+In the examples of Fig.~\ref{fig:attention} (top row) several v2 boxes lie on background vegetation rather than on
+the diseased leaf. We did not count how often this happens, so we can say only that the box supervision may be
+noisy, which could limit the benefit. Grad-CAM of the classifier (fold 0, earlier analysis) also indicates that the
+models use lesion regions: the attention energy inside boxes is 0.170 against 0.070 expected by chance, and
+blanking the five most-attended of the 49 Grad-CAM cells (10\% of the image) lowers the predicted-class probability
+by 0.35, against 0.03 for five random cells.
+
+\begin{table}[!htbp]
+\centering
+\caption{Lesion-level information. Top: crops fused with the global ConvNeXtV2-T (Eq.~\ref{eq:fusion}, nested
+weight); crop models from the earlier 1024\,px pipeline, folds 0--4 fused with the benchmark ConvNeXtV2-T, fewer
+folds with the earlier pipeline's own global model. Bottom: box-guided training vs.\ identical control (P1, five folds, 224\,px).}
+\label{tab:lesion}
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Folds & Crop source at test time & Crops alone & Global & Global + crops\\
+\midrule
+0--4 & Expert boxes (oracle) & 0.623 & 0.751 & \textbf{0.767} ($+0.016$, $p<0.001$)\\
+0--4 & Five-backbone ensemble (no crops) & -- & 0.751 & 0.764 ($+0.013$, $p=0.027$)\\
+0--3 & Expert boxes (oracle) & 0.624 & 0.747 & 0.774\\
+0--3 & YOLO11n, confidence $\ge0.15$ & 0.567 & 0.747 & 0.746 (McNemar $p=0.94$)\\
+0--1 & YOLO11n, top-8 at confidence 0.01 & 0.583 & 0.751 & --\\
+0--1 & Peaks of a box-supervised heatmap & 0.342 & 0.751 & --\\
+\midrule
+ & & Control & Box-guided & $\Delta$ [95\% CI], $\pholm$\\
+\midrule
+0--4 & Macro-F1 & 0.751 & 0.744 & $-0.007$ [$-0.019$, $+0.004$], 1.00\\
+0--4 & Pointing game, Grad-CAM (chance 0.094) & 0.363 & 0.400 & $+0.037$ [$+0.018$, $+0.058$], 0.005\\
+0--4 & Pointing game, heatmap head & -- & 0.488 & --\\
+P3 & Device drop, 3 seeds (mean) & $-0.268$ & $-0.305$ & per seed $+0.17, -0.12, -0.17$: inconclusive\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\input{figures/tikz/fig_box}
+\caption{Box-guided training vs.\ control. (a) Pointing game by class (P1). (b) Device-shift drop (P3) for each of
+three training seeds; the sign of the difference changes between seeds.}
+\label{fig:box}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{box_attention_examples.jpg}
+\caption{One test image per disease class. Row 1: v2 lesion-box coverage mask on the $14\times14$ grid (green;
+in some images it covers background vegetation). Rows 2--3: Grad-CAM of the control and the box-guided model.
+Row 4: the auxiliary lesion heatmap.}
+\label{fig:attention}
+\end{figure}
+
+%% ============================================================================
+\section{Discussion}\label{sec:discussion}
+
+\textbf{What performance can be expected?} On RiceLeafDiseaseBD, a well-trained modern backbone reaches a
+macro-F1 of about 0.75 (accuracy about 0.78) under burst-grouped validation, that is, on images from dates and
+phones that are present in training. Healthy, Tungro and Sheath Blight are recognised reliably, and Blast, Brown
+Spot and especially Leaf Smut are confused. Grouping removes bursts but not whole photo sessions
+(Table~\ref{tab:sens}), so 0.75 is better read as an upper estimate for new scenes. On a new date the score drops by
+0.05--0.11, on a new phone by 0.17--0.47 (depending on model and seed), and on another project's images it is
+0.30--0.59. The random-split score of 0.90 is about 15 points higher than the grouped score, and the
+difference-in-differences indicates that burst copies, not easier images, cause most of this.
+
+\textbf{Which model?} ConvNeXtV2-T and Swin-T are not significantly different, either with one seed or with three;
+differences of up to about 0.01 cannot be excluded, so we do not name a single best model. Both are hierarchical
+28M-parameter models pre-trained on ImageNet-22k. Both beat ResNet-50 in every seed. ConvNeXtV2-T also beats
+EfficientNetV2-S and the mobile networks in the single-seed comparison, where the gaps of 0.05--0.10 are much larger
+than the seed SD (0.004--0.009); its 0.022 gap to DINOv2 ViT-S was not tested over seeds. Swin-T has the lower ECE
+(0.020 vs.\ 0.039), which we did not test. Where speed matters, ResNet-50 and DINOv2 ViT-S give twice the
+throughput for about two points of macro-F1.
+
+\textbf{Comparison with published work.} Prior rice studies report scores of about 0.90--0.99
+(Table~\ref{tab:related}); in the abstracts and accessible text we read, none describes how near-identical images
+were handled. Our random-split accuracy of 0.908 is at the low end
+of that range, whereas the grouped accuracy is 0.777 and the external macro-F1 is 0.30--0.59. The external result is
+of similar size to the cross-dataset fall from 0.72 to 0.44 reported for Bangladeshi rice \cite{paul2026cross},
+although the datasets and classes differ. Scores from random splits are therefore not comparable with grouped
+results, and on burst-collected data they probably overstate field performance.
+
+\textbf{Why does the model fail under shift?} Our findings are consistent with a dependence on acquisition
+conditions, but they do not prove it. Class is associated with date and phone ($V\approx0.3$); metadata alone
+gives a macro-F1 of 0.31 under the grouped split (chance 0.18); and a new phone costs far more than the matching
+loss of training data (0.316 vs.\ 0.031). Against this, capture source is tied to date and possibly to the photographer, so the
+cause cannot be isolated with these data. The models do attend to lesions (pointing game 0.36 vs.\ 0.09 chance),
+but attention on lesions was not enough for robustness: forcing more attention onto the boxes neither improved
+accuracy nor reduced the device drop. The possible noise in the v2 boxes, the small number of phones and the
+confounded class--device distribution may limit what box supervision can achieve on this dataset.
+
+\textbf{Implications for evaluation.} The study suggests a minimal checklist for field plant-disease benchmarks:
+(1) group burst images before splitting, report the leak rate, and test how it changes with the grouping rule;
+(2) run metadata-only and image-statistics baselines to expose shortcuts; (3) report pooled metrics with a
+bootstrap that resamples groups, and compare models in a paired way with multiplicity correction; (4) train at
+least three seeds before claiming that one model is better; (5) test temporal, device and external shift; and
+(6) treat single-run shift results as provisional: here three seeds of the same model differed by up to 0.17 in
+device-shift cost (SD 0.09), about eleven times the in-domain seed SD of 0.008.
+
+\textbf{Practical implications.} A farmer-facing application should expect at best about 0.75 macro-F1 under
+familiar conditions and much less on a new phone. Rejecting uncertain predictions may help: for ConvNeXtV2-T,
+accuracy rises from 0.78 on all images to 0.84 on the 80\% most confident and 0.92 on the 50\% most
+confident (no threshold was tuned). Low-confidence cases
+could then be referred to an expert. Collecting training images from several phones is a plausible way to reduce
+the device drop; this study did not test it.
+
+\textbf{Limitations and threats to validity.}
+\begin{itemize}
+\item \emph{Grouping.} Groups follow from a hash threshold and a 10\,s gap. P1 leaves 81\% of test images with a
+same-class training image captured within 60\,s, so it may still be optimistic, and the leak rate changes strongly
+with the gap (Table~\ref{tab:sens}). We did not retrain models under other groupings. Cross-class duplicate pairs
+are not linked, so 136 images have their partner in training.
+\item \emph{One dataset, few sources.} All training data come from one dataset collected in one season. The
+device label comes from file names, not from camera metadata, and it is tied to date and probably to the
+photographer; only two sources can be told apart, and one of them may include several devices.
+\item \emph{Single runs.} The temporal and device protocols each use one test set; P2 and the external results
+are single training runs, and the external results may also reflect different class definitions between projects.
+\item \emph{Labels and boxes.} The label-noise estimates have not been verified by a plant pathologist, and the v2
+boxes look noisy in the examples we inspected; the lesion-crop and box-guidance results may differ with corrected
+annotations. The oracle crops use box information that is not available at test time, including which images are
+diseased.
+\item \emph{Earlier pipeline.} The lesion-crop models and the detector were trained in an earlier pipeline
+(1024\,px originals). The detector and heatmap comparisons use that pipeline's own global baseline; they are paired
+within themselves but are not directly comparable with Table~\ref{tab:bench} to the third decimal.
+\item \emph{One recipe.} All models share one training recipe, and learning curves flatten partly because of the
+one-cycle schedule; per-model tuning could change the gaps between models.
+\end{itemize}
+
+%% ============================================================================
+\section{Conclusion}\label{sec:conclusion}
+This study presented a leakage-aware and statistically controlled benchmark for field rice leaf disease
+classification on RiceLeafDiseaseBD.
+\begin{itemize}
+\item Burst photography gives 88.6\% of random-split test images an image from the same burst group in training and
+raises macro-F1 by 0.146; a difference-in-differences control indicates that this is leakage and not easier images.
+\item Under burst-grouped five-fold cross-validation, ConvNeXtV2-T (0.751) and Swin-T (0.744) are not
+significantly different over three seeds, both beat ResNet-50 in every seed, and both are ahead of the other four
+backbones in the single-seed comparison.
+\item A new capture date lowers macro-F1 by 0.05--0.11 and a new phone by 0.17--0.47; on external datasets macro-F1
+falls to 0.30--0.59 against chance levels of 0.25--0.50.
+\item The 184 images with conflicting duplicate labels (1.9\%) do not change the ranking, and a larger input does
+not help in the range tested.
+\item Lesion detail adds 0.016 macro-F1 only with expert localisation, about as much as a model ensemble; box-guided training improves attention but
+not accuracy or robustness.
+\end{itemize}
+Future work should verify the flagged labels and boxes with plant pathologists, collect images from more phones
+and seasons, retrain under stricter groupings, and test domain-generalisation methods under the released protocol.
+
+\section*{Data and code availability}
+RiceLeafDiseaseBD v2: \url{https://doi.org/10.17632/86s4jzj2m4.2}. Groups, folds, notebooks (Kaggle kernels
+rld-01 to rld-15), the later checks (\texttt{kaggle/analysis/audit\_checks.py}, Table~\ref{tab:sens}) and the
+data behind every figure: \tbd{repository URL}.
+
+\section*{CRediT authorship contribution statement}
+\tbd{Author contributions.}
+
+\section*{Declaration of competing interest}
+The authors declare no competing interests.
+
+\section*{Acknowledgements}
+Computation was performed on Kaggle Notebooks. \tbd{Funding and other acknowledgements.}
+
+\bibliographystyle{elsarticle-num}
+\bibliography{refs}
+\end{document}

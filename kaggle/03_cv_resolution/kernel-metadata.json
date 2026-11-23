@@ -1,0 +1,17 @@
+{
+  "id": "shahiismyname/rld-03-cv-resolution",
+  "title": "RLD 03 CV Resolution",
+  "code_file": "cv_resolution.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "shahiismyname/riceleafdiseasebd-dataset"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "shahiismyname/rld-01-audit-folds"
+  ]
+}

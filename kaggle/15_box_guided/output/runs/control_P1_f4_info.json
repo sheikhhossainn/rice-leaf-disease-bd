@@ -1,0 +1,7 @@
+{
+ "variant": "control",
+ "setting": "P1_f4",
+ "n_train": 7517,
+ "best_val_f1": 0.7343517759630235,
+ "minutes": 17.430851538976032
+}

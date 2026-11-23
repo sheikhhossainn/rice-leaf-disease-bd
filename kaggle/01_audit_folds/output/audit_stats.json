@@ -1,0 +1,200 @@
+{
+ "n_images": 9769,
+ "class_counts": {
+  "Rice Tungro": 2244,
+  "Brown Spot": 2178,
+  "Sheath Blight": 1722,
+  "Healthy": 1575,
+  "Blast": 1326,
+  "Leaf Smut": 724
+ },
+ "metadata_match_rate": 1.0,
+ "device_by_class": {
+  "conv_DATE": {
+   "Blast": 561,
+   "Brown Spot": 602,
+   "Healthy": 738,
+   "Leaf Smut": 315,
+   "Rice Tungro": 955,
+   "Sheath Blight": 1485
+  },
+  "conv_IMG": {
+   "Blast": 762,
+   "Brown Spot": 1576,
+   "Healthy": 750,
+   "Leaf Smut": 409,
+   "Rice Tungro": 1289,
+   "Sheath Blight": 237
+  },
+  "other": {
+   "Blast": 3,
+   "Brown Spot": 0,
+   "Healthy": 87,
+   "Leaf Smut": 0,
+   "Rice Tungro": 0,
+   "Sheath Blight": 0
+  }
+ },
+ "near_duplicate_pairs_same_class": 5006,
+ "near_duplicate_pairs_cross_class": 139,
+ "phash_exact_duplicates": 136,
+ "n_groups": 2198,
+ "group_size_max": 101,
+ "group_size_mean": 4.44449499545041,
+ "singletons": 950,
+ "P2_split": {
+  "test": {
+   "Blast": 139,
+   "Brown Spot": 220,
+   "Healthy": 187,
+   "Leaf Smut": 102,
+   "Rice Tungro": 339,
+   "Sheath Blight": 977
+  },
+  "train": {
+   "Blast": 1187,
+   "Brown Spot": 1958,
+   "Healthy": 1388,
+   "Leaf Smut": 622,
+   "Rice Tungro": 1905,
+   "Sheath Blight": 745
+  }
+ },
+ "P3_split": {
+  "purged": {
+   "Blast": 161,
+   "Brown Spot": 190,
+   "Healthy": 3,
+   "Leaf Smut": 47,
+   "Rice Tungro": 195,
+   "Sheath Blight": 0
+  },
+  "test": {
+   "Blast": 561,
+   "Brown Spot": 602,
+   "Healthy": 738,
+   "Leaf Smut": 315,
+   "Rice Tungro": 955,
+   "Sheath Blight": 1485
+  },
+  "train": {
+   "Blast": 604,
+   "Brown Spot": 1386,
+   "Healthy": 834,
+   "Leaf Smut": 362,
+   "Rice Tungro": 1094,
+   "Sheath Blight": 237
+  }
+ },
+ "leak_rate_P0_random": 0.8860682539158452,
+ "leak_rate_P1_grouped": 0.0,
+ "P1_fold_sizes": [
+  1938,
+  1830,
+  1993,
+  1756,
+  2252
+ ],
+ "P1_fold_class_dist": {
+  "Blast": {
+   "0": 299,
+   "1": 231,
+   "2": 284,
+   "3": 271,
+   "4": 241
+  },
+  "Brown Spot": {
+   "0": 464,
+   "1": 376,
+   "2": 501,
+   "3": 284,
+   "4": 553
+  },
+  "Healthy": {
+   "0": 360,
+   "1": 297,
+   "2": 280,
+   "3": 307,
+   "4": 331
+  },
+  "Leaf Smut": {
+   "0": 134,
+   "1": 124,
+   "2": 185,
+   "3": 102,
+   "4": 179
+  },
+  "Rice Tungro": {
+   "0": 343,
+   "1": 499,
+   "2": 433,
+   "3": 425,
+   "4": 544
+  },
+  "Sheath Blight": {
+   "0": 338,
+   "1": 303,
+   "2": 310,
+   "3": 367,
+   "4": 404
+  }
+ },
+ "n_label_files": 8194,
+ "n_boxes": 70067,
+ "dataset_version_guess": "unknown",
+ "box_classid_by_folder": {
+  "0": {
+   "Blast": 0,
+   "Brown spot": 21885,
+   "Leaf smut": 0,
+   "Rice Tungro": 0,
+   "Sheath blight": 0
+  },
+  "1": {
+   "Blast": 12279,
+   "Brown spot": 0,
+   "Leaf smut": 0,
+   "Rice Tungro": 0,
+   "Sheath blight": 0
+  },
+  "3": {
+   "Blast": 0,
+   "Brown spot": 0,
+   "Leaf smut": 3885,
+   "Rice Tungro": 14762,
+   "Sheath blight": 0
+  },
+  "4": {
+   "Blast": 0,
+   "Brown spot": 0,
+   "Leaf smut": 0,
+   "Rice Tungro": 0,
+   "Sheath blight": 17256
+  }
+ },
+ "box_side_px_quantiles_by_folder": {
+  "0.1": {
+   "Blast": 10.0,
+   "Brown spot": 10.0,
+   "Leaf smut": 9.9,
+   "Rice Tungro": 9.4,
+   "Sheath blight": 9.4
+  },
+  "0.5": {
+   "Blast": 25.5,
+   "Brown spot": 27.3,
+   "Leaf smut": 24.1,
+   "Rice Tungro": 15.2,
+   "Sheath blight": 15.2
+  },
+  "0.9": {
+   "Blast": 86.9,
+   "Brown spot": 74.9,
+   "Leaf smut": 86.7,
+   "Rice Tungro": 109.6,
+   "Sheath blight": 49.2
+  }
+ },
+ "share_boxes_below_8px_at_224": 0.690981489146103,
+ "share_boxes_below_8px_at_384": 0.5608060856037792
+}

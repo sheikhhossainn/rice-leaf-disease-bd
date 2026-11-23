@@ -1,0 +1,246 @@
+{
+ "accuracy": {
+  "f1_control": 0.7510744007577251,
+  "f1_box": 0.7437891349428428,
+  "ci_control": [
+   0.7296633427883263,
+   0.7706662701498189
+  ],
+  "ci_box": [
+   0.7233544295805028,
+   0.7626696242653066
+  ]
+ },
+ "pointing_game": {
+  "Grad-CAM, control": {
+   "value": 0.36343322818086227,
+   "ci_lo": 0.33851337044909946,
+   "ci_hi": 0.38782669564942823
+  },
+  "Grad-CAM, box-guided": {
+   "value": 0.40036803364879076,
+   "ci_lo": 0.3732028784355821,
+   "ci_hi": 0.426789734934065
+  },
+  "heatmap head, box-guided": {
+   "value": 0.48830178759200843,
+   "ci_lo": 0.46069145002516315,
+   "ci_hi": 0.5148314014971538
+  },
+  "chance": {
+   "value": 0.09404171763342561,
+   "ci_lo": 0.08898147284926788,
+   "ci_hi": 0.0994286744997316
+  }
+ },
+ "device_did": {
+  "control": {
+   "f1_in": 0.800561059459525,
+   "drop": -0.2684828840704383,
+   "per_seed": [
+    -0.34748550415736074,
+    -0.17291213748424894,
+    -0.2850510105697053
+   ],
+   "ci": [
+    -0.2869894841801712,
+    -0.2515277467304891
+   ]
+  },
+  "box-guided": {
+   "f1_in": 0.79403689001091,
+   "drop": -0.3051036117499693,
+   "per_seed": [
+    -0.1745506222741794,
+    -0.28919469386861896,
+    -0.4515655191071097
+   ],
+   "ci": [
+    -0.32300222657745054,
+    -0.28696950371674507
+   ]
+  },
+  "difference (box - control)": {
+   "drop": -0.03662072767953103,
+   "per_seed": [
+    0.17293488188318135,
+    -0.11628255638437002,
+    -0.1665145085374044
+   ],
+   "ci": [
+    -0.05157830762790535,
+    -0.02162013434548244
+   ],
+   "p": 0.0005
+  }
+ },
+ "external": [
+  {
+   "dataset": "Dhan-Shomadhan field",
+   "n": 263,
+   "f1_control": 0.3330042103742531,
+   "f1_box": 0.31627870722839524,
+   "delta": -0.016725503145857856,
+   "ci_lo": -0.06464976045115697,
+   "ci_hi": 0.02940830563098223,
+   "p": 0.492,
+   "ci_control": [
+    0.28193827621334594,
+    0.38570699306763184
+   ],
+   "ci_box": [
+    0.2639934979005792,
+    0.3653782654782955
+   ]
+  },
+  {
+   "dataset": "Dhan-Shomadhan white bg",
+   "n": 626,
+   "f1_control": 0.3746246367109738,
+   "f1_box": 0.3896118322272334,
+   "delta": 0.0149871955162596,
+   "ci_lo": -0.016823560395798298,
+   "ci_hi": 0.04584053082915177,
+   "p": 0.356,
+   "ci_control": [
+    0.3408729892653926,
+    0.40517435217318
+   ],
+   "ci_box": [
+    0.35761322425291325,
+    0.4217309534640466
+   ]
+  },
+  {
+   "dataset": "UCI rice leaf",
+   "n": 80,
+   "f1_control": 0.30434782608695654,
+   "f1_box": 0.28774928774928776,
+   "delta": -0.016598538337668778,
+   "ci_lo": -0.06128061847897807,
+   "ci_hi": 0.0403815186423882,
+   "p": 0.483,
+   "ci_control": [
+    0.24528301886792453,
+    0.3548387096774194
+   ],
+   "ci_box": [
+    0.21841364464315283,
+    0.3592677345537757
+   ]
+  },
+  {
+   "dataset": "Rice Diseases (VN)",
+   "n": 2790,
+   "f1_control": 0.5300305206605304,
+   "f1_box": 0.5914547738088953,
+   "delta": 0.06142425314836497,
+   "ci_lo": 0.04392269296476993,
+   "ci_hi": 0.07899509655836277,
+   "p": 0.0005,
+   "ci_control": [
+    0.5095044005148817,
+    0.5490887422596179
+   ],
+   "ci_box": [
+    0.5709346150761028,
+    0.6095105777192554
+   ]
+  }
+ ],
+ "tests": [
+  {
+   "test": "P1 macro-F1: box-guided - control",
+   "estimate": -0.0072852658148823135,
+   "ci_lo": -0.018512277450847166,
+   "ci_hi": 0.003979911076027343,
+   "p": 0.22,
+   "p_holm": 1.0
+  },
+  {
+   "test": "P1 Leaf Smut F1: box-guided - control",
+   "estimate": -0.013739310887688205,
+   "ci_lo": -0.042987956025551465,
+   "ci_hi": 0.01658481180259808,
+   "p": 0.365,
+   "p_holm": 1.0
+  },
+  {
+   "test": "pointing game (Grad-CAM): box-guided - control",
+   "estimate": 0.03693480546792849,
+   "ci_lo": 0.01844528374578524,
+   "ci_hi": 0.05766101922818341,
+   "p": 0.0005,
+   "p_holm": 0.005
+  },
+  {
+   "test": "pointing game (Grad-CAM) control - chance",
+   "estimate": 0.26939151054743665,
+   "ci_lo": 0.24390621073556323,
+   "ci_hi": 0.29410729587544227,
+   "p": 0.0005,
+   "p_holm": 0.005
+  },
+  {
+   "test": "device-shift drop: box-guided - control (DiD, 3 seeds)",
+   "estimate": -0.03662072767953103,
+   "ci_lo": -0.05157830762790535,
+   "ci_hi": -0.02162013434548244,
+   "p": 0.0005,
+   "p_holm": 0.005
+  },
+  {
+   "test": "P3 macro-F1: box-guided - control (3 seeds)",
+   "estimate": -0.04314489712814603,
+   "ci_lo": -0.05395442853177252,
+   "ci_hi": -0.0317955596167562,
+   "p": 0.0005,
+   "p_holm": 0.005
+  },
+  {
+   "test": "external Dhan-Shomadhan field: box-guided - control",
+   "estimate": -0.016725503145857856,
+   "ci_lo": -0.06464976045115697,
+   "ci_hi": 0.02940830563098223,
+   "p": 0.492,
+   "p_holm": 1.0
+  },
+  {
+   "test": "external Dhan-Shomadhan white bg: box-guided - control",
+   "estimate": 0.0149871955162596,
+   "ci_lo": -0.016823560395798298,
+   "ci_hi": 0.04584053082915177,
+   "p": 0.356,
+   "p_holm": 1.0
+  },
+  {
+   "test": "external UCI rice leaf: box-guided - control",
+   "estimate": -0.016598538337668778,
+   "ci_lo": -0.06128061847897807,
+   "ci_hi": 0.0403815186423882,
+   "p": 0.483,
+   "p_holm": 1.0
+  },
+  {
+   "test": "external Rice Diseases (VN): box-guided - control",
+   "estimate": 0.06142425314836497,
+   "ci_lo": 0.04392269296476993,
+   "ci_hi": 0.07899509655836277,
+   "p": 0.0005,
+   "p_holm": 0.005
+  }
+ ],
+ "summary": [
+  "P1 macro-F1: box-guided - control: -0.007 (95% CI -0.019 to +0.004, Holm p = 1.000)",
+  "P1 Leaf Smut F1: box-guided - control: -0.014 (95% CI -0.043 to +0.017, Holm p = 1.000)",
+  "pointing game (Grad-CAM): box-guided - control: +0.037 (95% CI +0.018 to +0.058, Holm p = 0.005)",
+  "pointing game (Grad-CAM) control - chance: +0.269 (95% CI +0.244 to +0.294, Holm p = 0.005)",
+  "device-shift drop: box-guided - control (DiD, 3 seeds): -0.037 (95% CI -0.052 to -0.022, Holm p = 0.005)",
+  "P3 macro-F1: box-guided - control (3 seeds): -0.043 (95% CI -0.054 to -0.032, Holm p = 0.005)",
+  "external Dhan-Shomadhan field: box-guided - control: -0.017 (95% CI -0.065 to +0.029, Holm p = 1.000)",
+  "external Dhan-Shomadhan white bg: box-guided - control: +0.015 (95% CI -0.017 to +0.046, Holm p = 1.000)",
+  "external UCI rice leaf: box-guided - control: -0.017 (95% CI -0.061 to +0.040, Holm p = 1.000)",
+  "external Rice Diseases (VN): box-guided - control: +0.061 (95% CI +0.044 to +0.079, Holm p = 0.005)"
+ ],
+ "minutes": 296.57655929724376
+}

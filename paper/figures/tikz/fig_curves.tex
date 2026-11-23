@@ -1,0 +1,15 @@
+%% Inner-validation macro-F1 per epoch, mean over the five P1 folds (validation = 10% of training groups).
+\begin{tikzpicture}
+\begin{axis}[paper, width=0.62\linewidth, height=5.2cm, xlabel={Epoch}, ylabel={Validation macro-F1},
+  xmin=1, xmax=12, xtick={1,2,...,12}, ymin=0.4, ymax=0.8,
+  legend style={at={(1.03,0.5)}, anchor=west}, legend columns=1]
+\addplot[mConvNeXt, mark=*, mark size=1.2pt] table[x=epoch, y=ConvNeXtV2T] {\datadir/curves_valf1.csv};
+\addplot[mSwin, mark=square*, mark size=1.2pt] table[x=epoch, y=SwinT] {\datadir/curves_valf1.csv};
+\addplot[mResNet, mark=triangle*, mark size=1.4pt] table[x=epoch, y=ResNet50] {\datadir/curves_valf1.csv};
+\addplot[mDINO, mark=diamond*, mark size=1.4pt] table[x=epoch, y=DINOv2ViTS] {\datadir/curves_valf1.csv};
+\addplot[mEffV2, mark=o, mark size=1.2pt] table[x=epoch, y=EfficientNetV2S] {\datadir/curves_valf1.csv};
+\addplot[mEffB0, mark=x, mark size=1.6pt] table[x=epoch, y=EfficientNetB0] {\datadir/curves_valf1.csv};
+\addplot[mMobile, mark=+, mark size=1.6pt] table[x=epoch, y=MobileNetV3L] {\datadir/curves_valf1.csv};
+\legend{ConvNeXtV2-T, Swin-T, ResNet-50, DINOv2 ViT-S, EfficientNetV2-S, EfficientNet-B0, MobileNetV3-L}
+\end{axis}
+\end{tikzpicture}

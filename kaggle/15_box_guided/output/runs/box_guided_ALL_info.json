@@ -1,0 +1,7 @@
+{
+ "variant": "box-guided",
+ "setting": "ALL",
+ "n_train": 9769,
+ "best_val_f1": 0.7754766247568562,
+ "minutes": 21.219434746106465
+}

@@ -1,0 +1,8 @@
+{
+ "model": "Swin-T",
+ "setting": "P2",
+ "n_train": 7805,
+ "n_test": 1964,
+ "best_val_f1": 0.6479524008723198,
+ "minutes": 10.170450913906098
+}

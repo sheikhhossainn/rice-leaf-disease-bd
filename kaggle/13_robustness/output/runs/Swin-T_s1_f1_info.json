@@ -1,0 +1,10 @@
+{
+ "model": "Swin-T",
+ "fold": 1,
+ "seed": 1,
+ "clean": false,
+ "n_train": 7064,
+ "minutes": 9.554643154144287,
+ "best_val_f1": 0.775478388685122,
+ "test_macro_f1": 0.7346474039152576
+}

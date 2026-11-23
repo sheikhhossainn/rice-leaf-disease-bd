@@ -22,3 +22,6 @@ __pycache__/
 # credentials
 kaggle.json
 .env*
+
+paper/*.fdb_latexmk
+paper/*.fls

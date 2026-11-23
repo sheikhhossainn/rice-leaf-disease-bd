@@ -57,6 +57,7 @@ released set of groups, folds and code.
 - [Reproducing the work](#reproducing-the-work)
 - [Limitations](#limitations)
 - [How to cite](#how-to-cite)
+- [License](#license)
 - [Data and credits](#data-and-credits)
 
 ---
@@ -390,6 +391,19 @@ RiceLeafDiseaseBD v2, <https://doi.org/10.17632/86s4jzj2m4.2>.
 
 ---
 
+## License
+
+| What | Licence |
+|---|---|
+| **Code**: notebooks, `.py` sources, analysis and tool scripts | [MIT](LICENSE) |
+| **Outputs, figures, splits and groups, notes, this README** | [CC BY 4.0](LICENSE-OUTPUTS.md) |
+
+Credit the authors if you reuse the outputs. Figures that show dataset images stay attributed to the dataset's
+authors, and any external-dataset images keep their original licences. Details are in
+[`LICENSE-OUTPUTS.md`](LICENSE-OUTPUTS.md).
+
+---
+
 ## Data and credits
 
 - **Dataset:** RiceLeafDiseaseBD v2, CC BY 4.0, <https://doi.org/10.17632/86s4jzj2m4.2>. Please cite the dataset
@@ -398,5 +412,5 @@ RiceLeafDiseaseBD v2, <https://doi.org/10.17632/86s4jzj2m4.2>.
   [@Humaira022](https://github.com/Humaira022), [@mahihasan909-gif](https://github.com/mahihasan909-gif).
 - **Compute:** Kaggle Notebooks (Tesla T4).
 - **Code and derived data in this repository:** groups, folds, notebooks and figure data from this study.
-  A licence has not been chosen yet.
+  See [License](#license).
 - Third-party reference papers used while writing are not redistributed here.

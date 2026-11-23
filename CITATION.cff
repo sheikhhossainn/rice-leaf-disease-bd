@@ -12,6 +12,7 @@ authors:
   - family-names: "Usha"
     given-names: "Humaira Habib"
     affiliation: "Department of Computer Science and Engineering, East West University, Dhaka, Bangladesh"
+license: MIT
 repository-code: "https://github.com/sheikhhossainn/rice-leaf-disease-bd"
 keywords:
   - rice leaf disease

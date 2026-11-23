@@ -12,6 +12,15 @@ Department of Computer Science and Engineering, East West University, Dhaka, Ban
 
 Manuscript (draft, target journal *Smart Agricultural Technology*): [`paper/main.pdf`](paper/main.pdf) · LaTeX source: [`paper/main.tex`](paper/main.tex)
 
+> **Status:** draft manuscript, not yet peer reviewed. All numbers below come from the notebooks in this repository.
+
+**Start here**
+
+- **Just want the findings?** Read [The short version](#the-short-version) and [Results](#results).
+- **Want the full argument?** Read the [paper](paper/main.pdf).
+- **Want to reuse the splits?** Use [`folds.csv`](kaggle/01_audit_folds/output/folds.csv); see [Key terms](#key-terms).
+- **Want to rerun things?** Go to [Reproducing the work](#reproducing-the-work).
+
 ---
 
 ## The short version
@@ -40,13 +49,36 @@ released set of groups, folds and code.
 
 ## Contents
 
+- [Key terms](#key-terms)
 - [Dataset](#dataset)
 - [What we did](#what-we-did)
 - [Results](#results)
 - [Repository map: the 15 notebooks](#repository-map-the-15-notebooks)
 - [Reproducing the work](#reproducing-the-work)
 - [Limitations](#limitations)
+- [How to cite](#how-to-cite)
 - [Data and credits](#data-and-credits)
+
+---
+
+## Key terms
+
+| Term | Meaning here |
+|---|---|
+| **Burst** | A run of same-class photos taken seconds apart, usually of the same leaf |
+| **Group** | A set of images linked by near-identical pixels or a capture gap of at most 10 s. Groups are never split between train and test in P1 |
+| **Leak rate** | Share of test images that have a same-group image in the training set |
+| **Macro-F1** | F1 averaged over the six classes with equal weight, so small classes count as much as large ones |
+| **Grouped split (P1)** | Cross-validation that keeps whole groups together. This is the main protocol |
+| **Group bootstrap** | Confidence intervals made by resampling groups, not single images, because burst images are not independent |
+| **Holm correction** | Adjusts p-values when many comparisons are made at once |
+| **Difference-in-differences** | Compares a gap under two conditions, here to separate leakage from "burst images are just easier" |
+| **Pointing game** | Share of images where the most-attended Grad-CAM pixel lands inside a lesion box |
+
+**Columns of [`folds.csv`](kaggle/01_audit_folds/output/folds.csv)** (one row per image): `cls`, `label`, `stem`,
+`Original_Filename`, `Original_Width_px`, `Original_Height_px`, `dt` (capture time), `date`, `device` (capture
+source inferred from file name), `orient`, `phash` (64-bit perceptual hash), `group_id` (burst group),
+`fold_P0` and `fold_P1` (fold 0 to 4), `P2_split` and `P3_split` (train or test).
 
 ---
 
@@ -66,7 +98,9 @@ photos from rice fields in Bangladesh, 2025.
 Four external datasets are used only for testing: Dhan-Shomadhan (field and white-background photos
 separately), the UCI rice leaf set, and the Rice Diseases Image Dataset (RDID, Kaggle).
 
-Our Kaggle kernels read the dataset from `shahiismyname/riceleafdiseasebd-dataset` (v2).
+Our Kaggle kernels read the dataset from `shahiismyname/riceleafdiseasebd-dataset` (v2). Notebooks 14 and 15 also
+read the external sets from Kaggle: `aksharpujara/dhan-shomadhan-rice-leaf-diseases-dataset`,
+`vbookshelf/rice-leaf-diseases` (the UCI rice leaf images) and `minhhuy2810/rice-diseases-image-dataset` (RDID).
 
 ---
 
@@ -266,10 +300,47 @@ benchmark table to the third decimal. The paper says so explicitly.
 
 ## Reproducing the work
 
-1. Create the Kaggle dataset `riceleafdiseasebd-dataset` from RiceLeafDiseaseBD **v2**. Use v2, not v1.
-2. Run the kernels on Kaggle with a GPU and internet enabled. Each kernel's `kernel-metadata.json` lists its
-   dataset and upstream kernels, and each notebook's first cell states its inputs and outputs. Splits come from
-   01 and 10, the benchmark from 11, and 12 to 15 reuse the same training recipe.
+### How the notebooks depend on each other
+
+Arrows come from each notebook's `kernel-metadata.json` (`kernel_sources`): an arrow means the downstream kernel
+reads the upstream kernel's output. Only the main dependencies are drawn; the full list is in each metadata file.
+
+```mermaid
+flowchart LR
+    D[(RiceLeafDiseaseBD v2)] --> N01
+    N01["01 audit + folds<br/>CPU"] --> N10["10 preprocessing<br/>CPU"]
+    N01 --> N03["03 cv resolution<br/>GPU"]
+    N03 --> N04["04 lesion bench<br/>GPU"]
+    N03 --> N05["05 detector pipeline<br/>GPU"]
+    N05 --> N06["06 box supervised<br/>GPU"]
+    N03 --> N07["07 EDA<br/>CPU"]
+    N03 --> N09["09 XAI<br/>GPU"]
+    N01 --> N02["02 baseline pilot<br/>GPU"]
+    N10 --> N11["11 models<br/>GPU"]
+    N10 --> N12["12 ablation<br/>GPU"]
+    N10 --> N13["13 robustness<br/>GPU"]
+    N11 --> N13
+    N01 --> N13
+    N10 --> N14["14 domain shift<br/>GPU"]
+    N11 --> N14
+    N10 --> N15["15 box guided<br/>GPU"]
+    N11 --> N08["08 stats<br/>CPU"]
+    N04 --> N08
+    N07 --> N08
+    N10 --> N08
+    N01 --> N08
+    X[(external datasets)] --> N14
+    X --> N15
+```
+
+Notebooks 01, 07, 08 and 10 run on CPU with no internet. The rest need a GPU and internet.
+
+### Steps
+
+1. Create the Kaggle dataset `riceleafdiseasebd-dataset` from RiceLeafDiseaseBD **v2**. Use v2, not v1. Add the three
+   external datasets listed under [Dataset](#dataset) for notebooks 14 and 15.
+2. Run the kernels on Kaggle in dependency order, for example 01, 10, 11, then 12 to 15, and 08 last. Each
+   notebook begins with a description of what it does and which inputs it needs.
 3. Pull outputs with the Kaggle CLI, for example:
    ```powershell
    kaggle kernels output shahiismyname/rld-11-models -p kaggle/11_models/output
@@ -278,8 +349,17 @@ benchmark table to the third decimal. The paper says so explicitly.
    stored here, including the kernel 11 out-of-fold probabilities in `kaggle/11_models/output/runs/*.npz`.
    Run them from the `kaggle/` folder, since the scripts use relative paths.
 
-Seeds are fixed per job. GPU training is still not bit-for-bit reproducible: single folds moved by up to 0.025
-between two identical runs of the 1024 px pipeline, so expect small differences from the published numbers.
+### Environment
+
+- **Hardware:** Kaggle Tesla T4 (16 GB), about 60 GPU-hours in total.
+- **Software:** PyTorch and `timm` 1.0 on Kaggle's stock image. Notebook 05 installs `ultralytics` (YOLO11n) at
+  run time. There is no `requirements.txt` because the notebooks run on Kaggle's image; for example, notebook 11
+  prints the `timm` version it ran with.
+- **Model weights:** trained checkpoints are **not** released. Out-of-fold probabilities (`.npy`/`.npz`) and
+  per-run results are, which is enough to redo every statistic without retraining.
+- **Reproducibility:** seeds are fixed per job. GPU training is still not bit-for-bit reproducible: single folds
+  moved by up to 0.025 between two identical runs of the 1024 px pipeline, so expect small differences from the
+  published numbers.
 
 Note: the Kaggle kernels are private. The notebooks, outputs and `folds.csv` in this repository are the
 released artefacts.
@@ -299,6 +379,14 @@ released artefacts.
 - **Labels and boxes are unverified.** No plant pathologist has checked the flagged labels or the v2 boxes,
   which look noisy in places. Lesion-crop and box-guidance results may change with corrected annotations.
 - **One recipe.** All models share one training recipe, so per-model tuning could change the gaps.
+
+---
+
+## How to cite
+
+The paper is a draft. Until it is published, please cite this repository. GitHub's **Cite this repository** button
+(right sidebar) reads [`CITATION.cff`](CITATION.cff) and gives APA and BibTeX. Please also cite the dataset:
+RiceLeafDiseaseBD v2, <https://doi.org/10.17632/86s4jzj2m4.2>.
 
 ---
 

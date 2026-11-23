@@ -284,10 +284,9 @@ kernels it consumes), and an `output/` folder pulled back from Kaggle.
 
 Other folders:
 
-- [`kaggle/analysis/`](kaggle/analysis) : local CPU scripts. `audit_checks.py` builds the group-sensitivity table,
-  `analyse_cv.py` analyses the earlier pipeline's out-of-fold predictions (fusion, ensembles, confident
-  learning), and `make_paper_data.py` / `make_paper_figures.py` export the numbers and figures used in the paper. [`kaggle/08_stats/run_local.py`](kaggle/08_stats/run_local.py)
-  runs a notebook's code cells locally for testing.
+- [`kaggle/analysis/`](kaggle/analysis) : saved results of local checks run on the kernel outputs: the group-sensitivity
+  table (`group_sensitivity.csv`), label-noise candidates, fusion and ensemble results, and audit checks.
+  [`kaggle/08_stats/run_local.py`](kaggle/08_stats/run_local.py) runs a notebook's code cells locally for testing.
 - [`kaggle/src/`](kaggle/src) : worker scripts for kernels [05](kaggle/src/rld05_worker.py) and [06](kaggle/src/rld06_worker.py). Training runs in a separate process per GPU, because
   forking from Jupyter deadlocked the data loader.
 - [`paper/`](paper) : manuscript source (`main.tex`, `refs.bib`), figures and the data behind them.
@@ -346,9 +345,9 @@ Notebooks 01, 07, 08 and 10 run on CPU with no internet. The rest need a GPU and
    ```powershell
    kaggle kernels output shahiismyname/rld-11-models -p kaggle/11_models/output
    ```
-4. Regenerate paper numbers and figures with the scripts in `kaggle/analysis/`. They read the kernel outputs
-   stored here, including the kernel 11 out-of-fold probabilities in `kaggle/11_models/output/runs/*.npz`.
-   Run them from the `kaggle/` folder, since the scripts use relative paths.
+4. The kernel 11 out-of-fold probabilities are stored in `kaggle/11_models/output/runs/*.npz`, which is enough to
+   redo the statistics of notebook 08 without retraining. The scripts that built the paper's figures and
+   local checks are not included; their saved results are in [`kaggle/analysis/`](kaggle/analysis).
 
 ### Environment
 
@@ -395,7 +394,7 @@ RiceLeafDiseaseBD v2, <https://doi.org/10.17632/86s4jzj2m4.2>.
 
 | What | Licence |
 |---|---|
-| **Code**: notebooks, analysis and helper scripts | [MIT](LICENSE) |
+| **Code**: notebooks and helper scripts | [MIT](LICENSE) |
 | **Outputs, figures, splits and groups, notes, this README** | [CC BY 4.0](LICENSE-OUTPUTS.md) |
 
 Credit the authors if you reuse the outputs. Figures that show dataset images stay attributed to the dataset's

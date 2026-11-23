@@ -12,11 +12,12 @@ licence and indicate if changes were made.
 ## What this covers
 
 - Kernel outputs: `kaggle/*/output*/`, `kaggle/08_stats/kaggle_v3/` (CSV, JSON, NPY/NPZ, logs, figures)
+- Saved results of local checks in `kaggle/analysis/`
 - Frozen splits and groups, including `kaggle/01_audit_folds/output/folds.csv`
 - Figures and figure data under `paper/figures/`
 - Planning notes (`Research_Plan.md`, `Related_Work_Matrix.md`) and the README
 
-The **source code** (`.ipynb` notebooks and the scripts under `kaggle/analysis`, `kaggle/src` and `kaggle/08_stats`) is under the
+The **source code** (`.ipynb` notebooks and the scripts under `kaggle/src` and `kaggle/08_stats`) is under the
 MIT licence, see [`LICENSE`](LICENSE).
 
 ## Exceptions

@@ -96,7 +96,7 @@ photos from rice fields in Bangladesh, 2025.
   naming convention. The two conventions (`IMG_*` and `YYYYMMDD_HHMMSS`) are taken to be two phones and used
   as a "device" label. This is inferred from file names, not camera metadata.
 
-Four external datasets are used only for testing: Dhan-Shomadhan (field and white-background photos
+Four test sets from three external datasets are used only for testing: Dhan-Shomadhan (field and white-background photos
 separately), the UCI rice leaf set, and the Rice Diseases Image Dataset (RDID, Kaggle).
 
 Our Kaggle kernels read the dataset from `shahiismyname/riceleafdiseasebd-dataset` (v2). Notebooks 14 and 15 also

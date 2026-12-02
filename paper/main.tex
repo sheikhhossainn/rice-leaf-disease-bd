@@ -32,8 +32,11 @@
 statistically controlled benchmark on RiceLeafDiseaseBD}
 
 \author[1]{Sheikh Hossain Bin Bakhtiar}
+\ead{sheikh.hossain.bb@gmail.com}
 \author[1]{Sheikh Hasan Bin Bakhtiar}
+\ead{mahihasan909@gmail.com}
 \author[1]{Humaira Habib Usha}
+\ead{humairausha982@gmail.com}
 \affiliation[1]{organization={Department of Computer Science and Engineering, East West University}, city={Dhaka}, country={Bangladesh}}
 
 \begin{abstract}
@@ -45,9 +48,9 @@ groups, and in a random split 88.6\% of test images have an image from the same 
 split raises the macro-F1 of ConvNeXtV2-Tiny from 0.751 (95\% CI 0.730--0.771) to 0.897, and a
 difference-in-differences control (bursts against singletons, under both splits) indicates that leaked copies, not
 easier images, cause most of the rise. ConvNeXtV2-Tiny and Swin-T are not significantly different over three seeds,
-and both beat ResNet-50 by about 0.025 in every seed. Class is also linked to capture date and source (Cram\'er's
+and both beat ResNet-50 in every seed, by about 0.025 on average. Class is also linked to capture date and source (Cram\'er's
 $V$ 0.36 and 0.31). An unseen date lowers macro-F1 by 0.05--0.11, a new capture source (probably a different phone)
-by 0.17--0.47 depending on model and seed, and on four external datasets macro-F1 is 0.30--0.59 (chance
+by 0.17--0.47 depending on model and seed, and on four test sets from three other datasets macro-F1 is 0.30--0.59 (chance
 0.25--0.50). Lesion crops located by expert boxes add 0.016 macro-F1, but crops from our small detector do not,
 and box-guided training moves attention onto lesions without improving accuracy or robustness. Burst-grouped
 validation gives about 0.75 macro-F1, which is probably still optimistic. Groups, folds and code are released.\end{abstract}
@@ -104,11 +107,11 @@ image from the same burst group in training. Random splitting raises macro-F1 by
 compares burst images with singletons under both splits attributes about 0.14 of accuracy to leaked copies
 (Sections~\ref{sec:res-audit}--\ref{sec:res-leak}).
 \item \emph{Ranking.} Under burst-grouped five-fold validation, ConvNeXtV2-T and Swin-T are not significantly
-different over three seeds, and both beat ResNet-50 by about 0.025 in every seed. A single run cannot separate
+different over three seeds, and both beat ResNet-50 in every seed, by about 0.025 on average. A single run cannot separate
 the two leaders (Sections~\ref{sec:res-bench}--\ref{sec:res-seeds}).
 \item \emph{Shift.} A new phone costs 0.17--0.47 macro-F1, much more than the loss of training data it
-entails (0.03), and the cost varies by 0.17 between seeds of the same model. Four external datasets give
-0.30--0.59 (Section~\ref{sec:res-shift}).
+entails (0.03), and the cost varies by 0.17 between seeds of the same model. Four test sets from three external
+datasets give 0.30--0.59 (Section~\ref{sec:res-shift}).
 \item \emph{Lesion information.} Crops located by expert boxes add 0.016 macro-F1, but crops from our small
 detector do not, and box-guided training moves attention without improving accuracy or robustness
 (Section~\ref{sec:res-lesion}).
@@ -190,7 +193,7 @@ Study & Dataset (img/cls) & Method & Best result & Split & Note\\
 \cite{chakrabarty2024light} 2024 & Rice leaf & CNN--transformer fusion + LIME & F1 0.97 & n/c & Explainability focus\\
 \cite{masud2026iot} 2026 & 7,092/6 & MobileNetV2 + IoT & 99.2\% Acc & source-level & Small field test\\
 \midrule
-\textbf{This work} & RiceLeaf\-DiseaseBD 9,769/6 + 4 external sets & 7 backbones, 3 seeds; audit; shift, noise and lesion studies & mF1 0.751 [0.730, 0.771] (grouped) & grouped 5-fold, temporal, device, external & No new architecture\\
+\textbf{This work} & RiceLeaf\-DiseaseBD 9,769/6 + 4 external test sets & 7 backbones, 3 seeds; audit; shift, noise and lesion studies & mF1 0.751 [0.730, 0.771] (grouped) & grouped 5-fold, temporal, device, external & No new architecture\\
 \bottomrule
 \end{tabularx}
 \end{table*}
@@ -565,7 +568,7 @@ P1 the same gap is only 0.058 (0.022--0.095), so burst images are slightly easie
 difference-in-differences, the leakage effect, is 0.140 (0.108--0.171, $p<0.001$) in accuracy. It measures the
 extra gain of burst images over singletons, and is of the same size as the overall rise in accuracy (0.131). The
 random-split score of 0.897 is therefore not an estimate of generalisation; the corresponding accuracy (0.908) is
-at the low end of the 91--100\% reported by the studies in Table~\ref{tab:related}.
+at the low end of the roughly 90--99\% reported by the studies in Table~\ref{tab:related}.
 
 \begin{figure}[!htbp]
 \centering
@@ -1063,8 +1066,8 @@ classification on RiceLeafDiseaseBD.
 \item Burst photography gives 88.6\% of random-split test images an image from the same burst group in training and
 raises macro-F1 by 0.146; a difference-in-differences control indicates that this is leakage and not easier images.
 \item Under burst-grouped five-fold cross-validation, ConvNeXtV2-T (0.751) and Swin-T (0.744) are not
-significantly different over three seeds, both beat ResNet-50 in every seed, and both are ahead of the other four
-backbones in the single-seed comparison.
+significantly different over three seeds and both beat ResNet-50 in every seed; in the single-seed comparison
+ConvNeXtV2-T is also significantly ahead of the other four backbones.
 \item A new capture date lowers macro-F1 by 0.05--0.11 and a new phone by 0.17--0.47; on external datasets macro-F1
 falls to 0.30--0.59 against chance levels of 0.25--0.50.
 \item The 184 images with conflicting duplicate labels (1.9\%) do not change the ranking, and a larger input does
@@ -1078,7 +1081,7 @@ and seasons, retrain under stricter groupings, and test domain-generalisation me
 \section*{Data and code availability}
 RiceLeafDiseaseBD v2: \url{https://doi.org/10.17632/86s4jzj2m4.2}. Groups, folds, notebooks (Kaggle kernels
 rld-01 to rld-15), the later checks (results saved in \texttt{kaggle/analysis/}, Table~\ref{tab:sens}) and the
-data behind every figure: \tbd{repository URL}.
+data behind every figure:\newline\url{https://github.com/sheikhhossainn/rice-leaf-disease-bd}.
 
 \section*{CRediT authorship contribution statement}
 \tbd{Author contributions.}

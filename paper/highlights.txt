@@ -1,0 +1,5 @@
+In random splits, 88.6% of test images have a same-burst image in training
+Random splitting raises macro-F1 from 0.751 to 0.897 on field rice leaf images
+A new capture source lowers macro-F1 by 0.17-0.47; a new date by 0.05-0.11
+ConvNeXtV2-T and Swin-T are not significantly different over three seeds
+Box-guided training shifts attention to lesions but does not improve accuracy

@@ -8,7 +8,7 @@ GitHub contributors: [@sheikhhossainn](https://github.com/sheikhhossainn) ·
 
 Department of Computer Science and Engineering, East West University, Dhaka, Bangladesh
 
-Manuscript (draft, target journal *Smart Agricultural Technology*): [`paper/main.pdf`](paper/main.pdf) · LaTeX source: [`paper/main.tex`](paper/main.tex)
+**Faculty review version** · [Manuscript PDF](paper/main.pdf) · [LaTeX source](paper/main.tex) · [Overleaf ZIP](paper/paper_overleaf.zip)
 
 ## What changes when each capture group counts equally?
 

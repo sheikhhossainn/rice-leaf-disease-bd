@@ -11,7 +11,7 @@
   {\datadir/box_sizes.csv};
 \nextgroupplot[xlabel={Network input size (px)}, ylabel={Boxes $\ge$ 8\,px}, ymin=0, ymax=1.02,
   xmode=log, log basis x=2, xtick={128,224,384,512,1024}, xticklabels={128,224,384,512,1024},
-  yticklabel={\pgfmathparse{100*\tick}\pgfmathprintnumber{\pgfmathresult}\%}, title={(b) Lesions that survive resizing}]
+  yticklabel={\pgfmathparse{100*\tick}\pgfmathprintnumber{\pgfmathresult}\%}, title={(b) Boxes retaining an 8\,px equivalent side}]
 \addplot[cVerm, mark=*, mark size=1.5pt] table[x=size, y=share_ge8] {\datadir/box_survival.csv};
 \draw[dashed, black!50] (axis cs:224,0) -- (axis cs:224,1.02) node[pos=0.92, right, font=\tiny] {224\,px};
 \end{groupplot}

@@ -1,0 +1,1 @@
+{"model": "Swin-T", "arch": "swin_tiny_patch4_window7_224.ms_in22k_ft_in1k", "protocol": "random", "seed": 2, "smoke": false, "folds": [0, 1, 2, 3, 4], "torch": "2.11.0+cu130", "timm": "1.0.30"}

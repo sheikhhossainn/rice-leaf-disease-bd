@@ -1,0 +1,5 @@
+protocol,fit_images_min,fit_images_max,fit_groups_10s_min,fit_groups_10s_max,validation_images_min,validation_images_max,test_images_min,test_images_max,exposed_fit_10s,exposed_validation_only_10s,unexposed_10s
+group10,6822,7217,1582,1583,646,954,1756,2252,0,0,9769
+group60,6341,7851,1550,1605,544,1055,1374,2754,0,0,9769
+random,7034,7035,1878,1917,781,781,1953,1954,8565,91,1113
+random_groupval,6969,7176,1783,1807,639,846,1953,1954,7899,757,1113

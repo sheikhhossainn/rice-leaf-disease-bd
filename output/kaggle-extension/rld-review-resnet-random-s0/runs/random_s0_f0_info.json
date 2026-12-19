@@ -1,0 +1,1 @@
+{"model": "ResNet-50", "fold": 0, "split": "fold_review", "params_m": 23.520326, "latency_ms": 7.018852233886719, "throughput": 769.0299927920123, "minutes": 6.7799216111501055, "best_val_f1": 0.8064982671854516, "test_macro_f1": 0.8106091029936578}

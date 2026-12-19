@@ -1,0 +1,181 @@
+dataset,model,folder,prediction,count
+Dhan-Shomadhan field,ConvNeXtV2-T,1,1,31
+Dhan-Shomadhan field,ConvNeXtV2-T,1,2,7
+Dhan-Shomadhan field,ConvNeXtV2-T,1,4,8
+Dhan-Shomadhan field,ConvNeXtV2-T,1,5,28
+Dhan-Shomadhan field,ConvNeXtV2-T,2,1,24
+Dhan-Shomadhan field,ConvNeXtV2-T,2,2,2
+Dhan-Shomadhan field,ConvNeXtV2-T,2,4,3
+Dhan-Shomadhan field,ConvNeXtV2-T,2,5,20
+Dhan-Shomadhan field,ConvNeXtV2-T,4,1,32
+Dhan-Shomadhan field,ConvNeXtV2-T,4,2,6
+Dhan-Shomadhan field,ConvNeXtV2-T,4,4,16
+Dhan-Shomadhan field,ConvNeXtV2-T,4,5,22
+Dhan-Shomadhan field,ConvNeXtV2-T,5,1,6
+Dhan-Shomadhan field,ConvNeXtV2-T,5,2,2
+Dhan-Shomadhan field,ConvNeXtV2-T,5,4,0
+Dhan-Shomadhan field,ConvNeXtV2-T,5,5,56
+Dhan-Shomadhan white bg,ConvNeXtV2-T,1,1,32
+Dhan-Shomadhan white bg,ConvNeXtV2-T,1,2,87
+Dhan-Shomadhan white bg,ConvNeXtV2-T,1,4,57
+Dhan-Shomadhan white bg,ConvNeXtV2-T,1,5,22
+Dhan-Shomadhan white bg,ConvNeXtV2-T,2,1,23
+Dhan-Shomadhan white bg,ConvNeXtV2-T,2,2,11
+Dhan-Shomadhan white bg,ConvNeXtV2-T,2,4,21
+Dhan-Shomadhan white bg,ConvNeXtV2-T,2,5,35
+Dhan-Shomadhan white bg,ConvNeXtV2-T,4,1,2
+Dhan-Shomadhan white bg,ConvNeXtV2-T,4,2,23
+Dhan-Shomadhan white bg,ConvNeXtV2-T,4,4,67
+Dhan-Shomadhan white bg,ConvNeXtV2-T,4,5,27
+Dhan-Shomadhan white bg,ConvNeXtV2-T,5,1,1
+Dhan-Shomadhan white bg,ConvNeXtV2-T,5,2,46
+Dhan-Shomadhan white bg,ConvNeXtV2-T,5,4,15
+Dhan-Shomadhan white bg,ConvNeXtV2-T,5,5,157
+UCI rice leaf,ConvNeXtV2-T,2,2,35
+UCI rice leaf,ConvNeXtV2-T,2,3,5
+UCI rice leaf,ConvNeXtV2-T,3,2,40
+UCI rice leaf,ConvNeXtV2-T,3,3,0
+Rice Diseases (VN),ConvNeXtV2-T,0,0,1480
+Rice Diseases (VN),ConvNeXtV2-T,0,1,1
+Rice Diseases (VN),ConvNeXtV2-T,0,2,7
+Rice Diseases (VN),ConvNeXtV2-T,1,0,564
+Rice Diseases (VN),ConvNeXtV2-T,1,1,87
+Rice Diseases (VN),ConvNeXtV2-T,1,2,128
+Rice Diseases (VN),ConvNeXtV2-T,2,0,228
+Rice Diseases (VN),ConvNeXtV2-T,2,1,10
+Rice Diseases (VN),ConvNeXtV2-T,2,2,285
+Dhan-Shomadhan field,Swin-T,1,1,38
+Dhan-Shomadhan field,Swin-T,1,2,2
+Dhan-Shomadhan field,Swin-T,1,4,20
+Dhan-Shomadhan field,Swin-T,1,5,14
+Dhan-Shomadhan field,Swin-T,2,1,26
+Dhan-Shomadhan field,Swin-T,2,2,0
+Dhan-Shomadhan field,Swin-T,2,4,8
+Dhan-Shomadhan field,Swin-T,2,5,15
+Dhan-Shomadhan field,Swin-T,4,1,29
+Dhan-Shomadhan field,Swin-T,4,2,1
+Dhan-Shomadhan field,Swin-T,4,4,38
+Dhan-Shomadhan field,Swin-T,4,5,8
+Dhan-Shomadhan field,Swin-T,5,1,5
+Dhan-Shomadhan field,Swin-T,5,2,1
+Dhan-Shomadhan field,Swin-T,5,4,4
+Dhan-Shomadhan field,Swin-T,5,5,54
+Dhan-Shomadhan white bg,Swin-T,1,1,40
+Dhan-Shomadhan white bg,Swin-T,1,2,68
+Dhan-Shomadhan white bg,Swin-T,1,4,56
+Dhan-Shomadhan white bg,Swin-T,1,5,34
+Dhan-Shomadhan white bg,Swin-T,2,1,22
+Dhan-Shomadhan white bg,Swin-T,2,2,1
+Dhan-Shomadhan white bg,Swin-T,2,4,29
+Dhan-Shomadhan white bg,Swin-T,2,5,38
+Dhan-Shomadhan white bg,Swin-T,4,1,3
+Dhan-Shomadhan white bg,Swin-T,4,2,5
+Dhan-Shomadhan white bg,Swin-T,4,4,104
+Dhan-Shomadhan white bg,Swin-T,4,5,7
+Dhan-Shomadhan white bg,Swin-T,5,1,5
+Dhan-Shomadhan white bg,Swin-T,5,2,7
+Dhan-Shomadhan white bg,Swin-T,5,4,14
+Dhan-Shomadhan white bg,Swin-T,5,5,193
+UCI rice leaf,Swin-T,2,2,34
+UCI rice leaf,Swin-T,2,3,6
+UCI rice leaf,Swin-T,3,2,40
+UCI rice leaf,Swin-T,3,3,0
+Rice Diseases (VN),Swin-T,0,0,1476
+Rice Diseases (VN),Swin-T,0,1,0
+Rice Diseases (VN),Swin-T,0,2,12
+Rice Diseases (VN),Swin-T,1,0,388
+Rice Diseases (VN),Swin-T,1,1,166
+Rice Diseases (VN),Swin-T,1,2,225
+Rice Diseases (VN),Swin-T,2,0,154
+Rice Diseases (VN),Swin-T,2,1,40
+Rice Diseases (VN),Swin-T,2,2,329
+Dhan-Shomadhan field,ResNet-50,1,1,37
+Dhan-Shomadhan field,ResNet-50,1,2,3
+Dhan-Shomadhan field,ResNet-50,1,4,9
+Dhan-Shomadhan field,ResNet-50,1,5,25
+Dhan-Shomadhan field,ResNet-50,2,1,17
+Dhan-Shomadhan field,ResNet-50,2,2,1
+Dhan-Shomadhan field,ResNet-50,2,4,5
+Dhan-Shomadhan field,ResNet-50,2,5,26
+Dhan-Shomadhan field,ResNet-50,4,1,33
+Dhan-Shomadhan field,ResNet-50,4,2,7
+Dhan-Shomadhan field,ResNet-50,4,4,18
+Dhan-Shomadhan field,ResNet-50,4,5,18
+Dhan-Shomadhan field,ResNet-50,5,1,15
+Dhan-Shomadhan field,ResNet-50,5,2,1
+Dhan-Shomadhan field,ResNet-50,5,4,0
+Dhan-Shomadhan field,ResNet-50,5,5,48
+Dhan-Shomadhan white bg,ResNet-50,1,1,99
+Dhan-Shomadhan white bg,ResNet-50,1,2,44
+Dhan-Shomadhan white bg,ResNet-50,1,4,17
+Dhan-Shomadhan white bg,ResNet-50,1,5,38
+Dhan-Shomadhan white bg,ResNet-50,2,1,53
+Dhan-Shomadhan white bg,ResNet-50,2,2,6
+Dhan-Shomadhan white bg,ResNet-50,2,4,4
+Dhan-Shomadhan white bg,ResNet-50,2,5,27
+Dhan-Shomadhan white bg,ResNet-50,4,1,67
+Dhan-Shomadhan white bg,ResNet-50,4,2,4
+Dhan-Shomadhan white bg,ResNet-50,4,4,40
+Dhan-Shomadhan white bg,ResNet-50,4,5,8
+Dhan-Shomadhan white bg,ResNet-50,5,1,51
+Dhan-Shomadhan white bg,ResNet-50,5,2,3
+Dhan-Shomadhan white bg,ResNet-50,5,4,1
+Dhan-Shomadhan white bg,ResNet-50,5,5,164
+UCI rice leaf,ResNet-50,2,2,28
+UCI rice leaf,ResNet-50,2,3,12
+UCI rice leaf,ResNet-50,3,2,38
+UCI rice leaf,ResNet-50,3,3,2
+Rice Diseases (VN),ResNet-50,0,0,1482
+Rice Diseases (VN),ResNet-50,0,1,2
+Rice Diseases (VN),ResNet-50,0,2,4
+Rice Diseases (VN),ResNet-50,1,0,678
+Rice Diseases (VN),ResNet-50,1,1,68
+Rice Diseases (VN),ResNet-50,1,2,33
+Rice Diseases (VN),ResNet-50,2,0,343
+Rice Diseases (VN),ResNet-50,2,1,40
+Rice Diseases (VN),ResNet-50,2,2,140
+Dhan-Shomadhan field,DINOv2 ViT-S,1,1,43
+Dhan-Shomadhan field,DINOv2 ViT-S,1,2,3
+Dhan-Shomadhan field,DINOv2 ViT-S,1,4,8
+Dhan-Shomadhan field,DINOv2 ViT-S,1,5,20
+Dhan-Shomadhan field,DINOv2 ViT-S,2,1,29
+Dhan-Shomadhan field,DINOv2 ViT-S,2,2,1
+Dhan-Shomadhan field,DINOv2 ViT-S,2,4,7
+Dhan-Shomadhan field,DINOv2 ViT-S,2,5,12
+Dhan-Shomadhan field,DINOv2 ViT-S,4,1,49
+Dhan-Shomadhan field,DINOv2 ViT-S,4,2,8
+Dhan-Shomadhan field,DINOv2 ViT-S,4,4,13
+Dhan-Shomadhan field,DINOv2 ViT-S,4,5,6
+Dhan-Shomadhan field,DINOv2 ViT-S,5,1,12
+Dhan-Shomadhan field,DINOv2 ViT-S,5,2,3
+Dhan-Shomadhan field,DINOv2 ViT-S,5,4,0
+Dhan-Shomadhan field,DINOv2 ViT-S,5,5,49
+Dhan-Shomadhan white bg,DINOv2 ViT-S,1,1,60
+Dhan-Shomadhan white bg,DINOv2 ViT-S,1,2,88
+Dhan-Shomadhan white bg,DINOv2 ViT-S,1,4,40
+Dhan-Shomadhan white bg,DINOv2 ViT-S,1,5,10
+Dhan-Shomadhan white bg,DINOv2 ViT-S,2,1,58
+Dhan-Shomadhan white bg,DINOv2 ViT-S,2,2,12
+Dhan-Shomadhan white bg,DINOv2 ViT-S,2,4,14
+Dhan-Shomadhan white bg,DINOv2 ViT-S,2,5,6
+Dhan-Shomadhan white bg,DINOv2 ViT-S,4,1,33
+Dhan-Shomadhan white bg,DINOv2 ViT-S,4,2,17
+Dhan-Shomadhan white bg,DINOv2 ViT-S,4,4,65
+Dhan-Shomadhan white bg,DINOv2 ViT-S,4,5,4
+Dhan-Shomadhan white bg,DINOv2 ViT-S,5,1,99
+Dhan-Shomadhan white bg,DINOv2 ViT-S,5,2,20
+Dhan-Shomadhan white bg,DINOv2 ViT-S,5,4,3
+Dhan-Shomadhan white bg,DINOv2 ViT-S,5,5,97
+UCI rice leaf,DINOv2 ViT-S,2,2,35
+UCI rice leaf,DINOv2 ViT-S,2,3,5
+UCI rice leaf,DINOv2 ViT-S,3,2,40
+UCI rice leaf,DINOv2 ViT-S,3,3,0
+Rice Diseases (VN),DINOv2 ViT-S,0,0,1312
+Rice Diseases (VN),DINOv2 ViT-S,0,1,170
+Rice Diseases (VN),DINOv2 ViT-S,0,2,6
+Rice Diseases (VN),DINOv2 ViT-S,1,0,445
+Rice Diseases (VN),DINOv2 ViT-S,1,1,236
+Rice Diseases (VN),DINOv2 ViT-S,1,2,98
+Rice Diseases (VN),DINOv2 ViT-S,2,0,237
+Rice Diseases (VN),DINOv2 ViT-S,2,1,74
+Rice Diseases (VN),DINOv2 ViT-S,2,2,212

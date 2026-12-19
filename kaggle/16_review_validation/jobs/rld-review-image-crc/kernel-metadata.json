@@ -1,0 +1,15 @@
+{
+  "id": "shahiismyname/rld-review-image-crc",
+  "title": "Rld Review Image Crc",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "kernel_sources": [],
+  "dataset_sources": [
+    "shahiismyname/riceleafdiseasebd-dataset"
+  ],
+  "competition_sources": []
+}

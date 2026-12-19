@@ -1,0 +1,15 @@
+{
+  "id": "shahiismyname/rld-review-swin-random-s2",
+  "title": "Rld Review Swin Random S2",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "kernel_sources": [
+    "shahiismyname/rld-10-preprocessing"
+  ],
+  "dataset_sources": [],
+  "competition_sources": []
+}

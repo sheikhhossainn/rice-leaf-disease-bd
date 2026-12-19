@@ -1,0 +1,1 @@
+{"model": "ConvNeXtV2-T", "fold": 0, "split": "fold_review", "params_m": 27.87111, "latency_ms": 12.793548901875814, "throughput": 355.03794462827386, "minutes": 17.140785113970438, "best_val_f1": 0.707255808637497, "test_macro_f1": 0.6846679352151002}

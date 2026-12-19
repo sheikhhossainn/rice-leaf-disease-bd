@@ -1,0 +1,1 @@
+{"model": "Swin-T", "fold": 1, "split": "fold_review", "params_m": 27.523968, "latency_ms": 15.151421229044596, "throughput": 471.69526746895815, "minutes": 9.217923080921173, "best_val_f1": 0.907938862839449, "test_macro_f1": 0.9008769267829555}

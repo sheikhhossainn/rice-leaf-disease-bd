@@ -1,0 +1,40 @@
+{
+  "captured_state": "Kaggle extension state at package build",
+  "done": [
+    "rld-review-crossclass-s0",
+    "rld-review-group2-s0",
+    "rld-review-resnet-random-s0",
+    "rld-review-swin-random-s0",
+    "rld-review-crossclass-s1",
+    "rld-review-group2-s1",
+    "rld-review-crossclass-s2",
+    "rld-review-group2-s2",
+    "rld-review-resnet-random-s1",
+    "rld-review-swin-random-s1",
+    "rld-review-resnet-random-s2",
+    "rld-review-swin-random-s2"
+  ],
+  "active": [],
+  "queue": [],
+  "errors": [],
+  "completed_classification_jobs": [
+    "rld-review-crossclass-s0",
+    "rld-review-group2-s0",
+    "rld-review-resnet-random-s0",
+    "rld-review-swin-random-s0",
+    "rld-review-crossclass-s1",
+    "rld-review-group2-s1",
+    "rld-review-crossclass-s2",
+    "rld-review-group2-s2",
+    "rld-review-resnet-random-s1",
+    "rld-review-swin-random-s1",
+    "rld-review-resnet-random-s2",
+    "rld-review-swin-random-s2"
+  ],
+  "completed_count": 12,
+  "active_classification_count": 0,
+  "queued_classification_count": 0,
+  "failed_count": 0,
+  "fusion_runs_included": 0,
+  "note": "Active or queued runs are not included as completed evidence."
+}

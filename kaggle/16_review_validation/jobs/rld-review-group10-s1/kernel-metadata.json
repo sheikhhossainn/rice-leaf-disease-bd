@@ -1,0 +1,15 @@
+{
+  "id": "shahiismyname/rld-review-group10-s1",
+  "title": "Rld Review Group10 S1",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "kernel_sources": [
+    "shahiismyname/rld-10-preprocessing"
+  ],
+  "dataset_sources": [],
+  "competition_sources": []
+}

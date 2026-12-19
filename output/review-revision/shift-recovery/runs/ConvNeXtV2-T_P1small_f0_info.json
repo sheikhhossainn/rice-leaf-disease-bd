@@ -1,0 +1,8 @@
+{
+ "model": "ConvNeXtV2-T",
+ "setting": "P1small_f0",
+ "n_train": 4557,
+ "n_test": 1938,
+ "best_val_f1": 0.7691515958367109,
+ "minutes": 9.9253022869428
+}

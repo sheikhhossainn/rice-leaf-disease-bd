@@ -1,0 +1,25 @@
+model,family,motif,mechanism,checkpoint,params_m,pretraining,reason,source
+ResNet-50,Conventional CNN,residual,Residual bottleneck stages,resnet50.a1_in1k,23.5203,"Supervised
+ImageNet-1k","Established CNN
+reference",https://arxiv.org/abs/1512.03385
+ConvNeXtV2-T,Modern CNN,convnext,Depthwise convolution + GRN,convnextv2_tiny.fcmae_ft_in22k_in1k,27.8711,"FCMAE
+ImageNet-22k
+→ ImageNet-1k","Modern convolution
+with masked pretraining",https://arxiv.org/abs/2301.00808
+EfficientNetV2-S,Modern CNN,effv2,Fused-MBConv then MBConv,tf_efficientnetv2_s.in21k_ft_in1k,20.1852,"Supervised
+ImageNet-21k
+→ ImageNet-1k","Efficient modern CNN
+comparison",https://arxiv.org/abs/2104.00298
+Swin-T,Hierarchical transformer,swin,Shifted 7×7-window attention,swin_tiny_patch4_window7_224.ms_in22k_ft_in1k,27.524,"Supervised
+ImageNet-22k
+→ ImageNet-1k","Local attention with
+a multiscale hierarchy",https://arxiv.org/abs/2103.14030
+DINOv2 ViT-S,Self-supervised ViT,dinov2,Patch tokens + global attention,vit_small_patch14_dinov2.lvd142m,21.6311,"Self-supervised
+LVD-142M","Transfer from large-scale
+unlabelled pretraining",https://arxiv.org/abs/2304.07193
+EfficientNet-B0,Compact CNN,mbconv,MBConv + squeeze/excitation,efficientnet_b0.ra_in1k,4.0152,"Supervised
+ImageNet-1k","Compact accuracy/cost
+reference",https://arxiv.org/abs/1905.11946
+MobileNetV3-L,Compact CNN,mobile,Inverted residual + SE / hard-swish,mobilenetv3_large_100.ra_in1k,4.2097,"Supervised
+ImageNet-1k","Mobile-oriented
+architecture comparison",https://arxiv.org/abs/1905.02244

@@ -25,3 +25,7 @@ kaggle.json
 
 paper/*.fdb_latexmk
 paper/*.fls
+
+# Local run state, review materials, and intermediate exports.
+/output/
+/paper/supplement.*
